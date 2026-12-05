@@ -1,8 +1,8 @@
 {
   "date": "2026-12-02",
   "total_trades": 32817,
-  "total_amount": 37379729033,
-  "total_qty": 18694578.999999985,
+  "total_amount": 37385624533,
+  "total_qty": 18695092.49999999,
   "corp_count": 81,
   "market_count": 32,
   "corporations": [
@@ -69634,8 +69634,8 @@
       "lat": 37.5924,
       "lng": 127.1293,
       "trades": 595,
-      "total_qty": 251469.82,
-      "total_amount": 575980069,
+      "total_qty": 251705.82,
+      "total_amount": 579729569,
       "products": [
         {
           "name": "감귤",
@@ -69652,9 +69652,9 @@
         {
           "name": "딸기",
           "trades": 33,
-          "qty": 3204.0,
-          "amount": 55679000,
-          "avg_price_kg": 13324,
+          "qty": 3440.0,
+          "amount": 59428500,
+          "avg_price_kg": 13322,
           "price_change": {
             "d1": 13.2,
             "w1": -6.4,
@@ -70842,6 +70842,12 @@
           "amount": 4859000
         },
         {
+          "name": "충남 논산시 광석면",
+          "trades": 5,
+          "qty": 598.0,
+          "amount": 9049500
+        },
+        {
           "name": "충남 논산시 화지동",
           "trades": 5,
           "qty": 542.0,
@@ -70852,12 +70858,6 @@
           "trades": 5,
           "qty": 640.0,
           "amount": 1556000
-        },
-        {
-          "name": "충남 논산시 광석면",
-          "trades": 5,
-          "qty": 362.0,
-          "amount": 5300000
         },
         {
           "name": "제주특별자치도 북제주군 한경면",
@@ -71461,6 +71461,72 @@
         }
       ],
       "product_origins": {
+        "딸기": [
+          {
+            "name": "전남광주통합특별시 보성군",
+            "trades": 8,
+            "qty": 1731.0,
+            "lat": 34.7714,
+            "lng": 127.0802,
+            "foreign": false
+          },
+          {
+            "name": "충남 논산시 논산우체국사서함",
+            "trades": 5,
+            "qty": 133.0,
+            "lat": 36.1872,
+            "lng": 127.0987,
+            "foreign": false
+          },
+          {
+            "name": "충남 논산시 광석면",
+            "trades": 4,
+            "qty": 562.0,
+            "lat": 36.1872,
+            "lng": 127.0987,
+            "foreign": false
+          },
+          {
+            "name": "충남 논산시 가야곡면 목곡리",
+            "trades": 4,
+            "qty": 16.0,
+            "lat": 36.1872,
+            "lng": 127.0987,
+            "foreign": false
+          },
+          {
+            "name": "충남 논산시 부적면 덕평리",
+            "trades": 4,
+            "qty": 123.0,
+            "lat": 36.1872,
+            "lng": 127.0987,
+            "foreign": false
+          },
+          {
+            "name": "충남 논산시 화지동",
+            "trades": 3,
+            "qty": 272.0,
+            "lat": 36.1872,
+            "lng": 127.0987,
+            "foreign": false
+          },
+          {
+            "name": "경상남도 거창군",
+            "trades": 3,
+            "qty": 415.0,
+            "lat": 35.6867,
+            "lng": 127.9098,
+            "foreign": false
+          },
+          {
+            "name": "전남광주통합특별시 담양군",
+            "trades": 2,
+            "qty": 188.0,
+            "lat": 35.3214,
+            "lng": 126.9881,
+            "foreign": false
+          }
+        ],
         "사과": [
           {
             "name": "경북 안동시 안동우체국사서함",
@@ -72689,72 +72755,6 @@
             "foreign": false
           }
         ],
-        "딸기": [
-          {
-            "name": "전남광주통합특별시 보성군",
-            "trades": 8,
-            "qty": 1731.0,
-            "lat": 34.7714,
-            "lng": 127.0802,
-            "foreign": false
-          },
-          {
-            "name": "충남 논산시 논산우체국사서함",
-            "trades": 5,
-            "qty": 133.0,
-            "lat": 36.1872,
-            "lng": 127.0987,
-            "foreign": false
-          },
-          {
-            "name": "충남 논산시 가야곡면 목곡리",
-            "trades": 4,
-            "qty": 16.0,
-            "lat": 36.1872,
-            "lng": 127.0987,
-            "foreign": false
-          },
-          {
-            "name": "충남 논산시 부적면 덕평리",
-            "trades": 4,
-            "qty": 123.0,
-            "lat": 36.1872,
-            "lng": 127.0987,
-            "foreign": false
-          },
-          {
-            "name": "충남 논산시 광석면",
-            "trades": 4,
-            "qty": 326.0,
-            "lat": 36.1872,
-            "lng": 127.0987,
-            "foreign": false
-          },
-          {
-            "name": "충남 논산시 화지동",
-            "trades": 3,
-            "qty": 272.0,
-            "lat": 36.1872,
-            "lng": 127.0987,
-            "foreign": false
-          },
-          {
-            "name": "경상남도 거창군",
-            "trades": 3,
-            "qty": 415.0,
-            "lat": 35.6867,
-            "lng": 127.9098,
-            "foreign": false
-          },
-          {
-            "name": "전남광주통합특별시 담양군",
-            "trades": 2,
-            "qty": 188.0,
-            "lat": 35.3214,
-            "lng": 126.9881,
-            "foreign": false
-          }
-        ],
         "양배추": [
           {
             "name": "전남광주통합특별시 무안군",
@@ -73676,16 +73676,16 @@
       },
       "price_change": {
         "d1": {
-          "amount": -8.0,
-          "qty": -25.9
+          "amount": -7.4,
+          "qty": -25.8
         },
         "w1": {
-          "amount": -7.8,
-          "qty": -29.8
+          "amount": -7.2,
+          "qty": -29.7
         },
         "m1": {
-          "amount": -9.8,
-          "qty": -33.0
+          "amount": -9.2,
+          "qty": -32.9
         }
       }
     },
@@ -129929,8 +129929,8 @@
       "lat": 37.5665,
       "lng": 126.8275,
       "trades": 389,
-      "total_qty": 235033.5,
-      "total_amount": 458115250,
+      "total_qty": 235311.0,
+      "total_amount": 460261250,
       "products": [
         {
           "name": "딸기",
@@ -130482,13 +130482,13 @@
         {
           "name": "부추",
           "trades": 2,
-          "qty": 964.0,
-          "amount": 7416200,
-          "avg_price_kg": 7404,
+          "qty": 1241.5,
+          "amount": 9562200,
+          "avg_price_kg": 7438,
           "price_change": {
-            "d1": -3.4,
-            "w1": 155.8,
-            "m1": 288.3
+            "d1": -2.9,
+            "w1": 156.9,
+            "m1": 290.0
           }
         },
         {
@@ -131025,8 +131025,8 @@
         {
           "name": "경상남도 고성군",
           "trades": 2,
-          "qty": 964.0,
-          "amount": 7416200
+          "qty": 1241.5,
+          "amount": 9562200
         },
         {
           "name": "경기도 양평군",
@@ -132260,7 +132260,7 @@
           {
             "name": "경상남도 고성군",
             "trades": 2,
-            "qty": 964.0,
+            "qty": 1241.5,
             "lat": 35.0593,
             "lng": 128.3227,
             "foreign": false
@@ -132429,16 +132429,16 @@
       },
       "price_change": {
         "d1": {
-          "amount": -22.0,
-          "qty": -19.6
+          "amount": -21.6,
+          "qty": -19.5
         },
         "w1": {
-          "amount": -11.3,
-          "qty": -20.9
+          "amount": -10.8,
+          "qty": -20.8
         },
         "m1": {
-          "amount": -42.7,
-          "qty": -47.6
+          "amount": -42.4,
+          "qty": -47.5
         }
       }
     },
@@ -192242,1370 +192242,6 @@
       }
     },
     {
-      "corp": "포항농협(공)",
-      "market": "포항",
-      "market_code": "370101",
-      "lat": 36.019,
-      "lng": 129.365,
-      "trades": 229,
-      "total_qty": 110763.9,
-      "total_amount": 117398990,
-      "products": [
-        {
-          "name": "사과",
-          "trades": 56,
-          "qty": 2620.0,
-          "amount": 3623800,
-          "avg_price_kg": 1411,
-          "price_change": {
-            "d1": -22.7,
-            "w1": -44.5,
-            "m1": -53.8
-          }
-        },
-        {
-          "name": "배추",
-          "trades": 23,
-          "qty": 26553.0,
-          "amount": 14233630,
-          "avg_price_kg": 425,
-          "price_change": {
-            "d1": -8.8,
-            "w1": -46.7,
-            "m1": -46.3
-          }
-        },
-        {
-          "name": "시금치",
-          "trades": 14,
-          "qty": 645.6,
-          "amount": 4578600,
-          "avg_price_kg": 7453,
-          "price_change": {
-            "d1": -0.7,
-            "w1": 10.9,
-            "m1": 65.7
-          }
-        },
-        {
-          "name": "무",
-          "trades": 13,
-          "qty": 25109.0,
-          "amount": 11521040,
-          "avg_price_kg": 350,
-          "price_change": {
-            "d1": 38.3,
-            "w1": -10.9,
-            "m1": -20.1
-          }
-        },
-        {
-          "name": "대파",
-          "trades": 13,
-          "qty": 19505.0,
-          "amount": 22055800,
-          "avg_price_kg": 756,
-          "price_change": {
-            "d1": 12.7,
-            "w1": -36.9,
-            "m1": 1.5
-          }
-        },
-        {
-          "name": "포도",
-          "trades": 10,
-          "qty": 680.0,
-          "amount": 1781600,
-          "avg_price_kg": 2695,
-          "price_change": {
-            "d1": -14.4,
-            "w1": -3.9,
-            "m1": 25.8
-          }
-        },
-        {
-          "name": "쪽파",
-          "trades": 10,
-          "qty": 1097.2,
-          "amount": 3876150,
-          "avg_price_kg": 4271,
-          "price_change": {
-            "d1": -7.0,
-            "w1": -5.6,
-            "m1": 12.4
-          }
-        },
-        {
-          "name": "딸기",
-          "trades": 9,
-          "qty": 233.5,
-          "amount": 3245100,
-          "avg_price_kg": 12411,
-          "price_change": {
-            "d1": -2.7,
-            "w1": -43.7
-          }
-        },
-        {
-          "name": "콜라비(순무양배추)",
-          "trades": 7,
-          "qty": 629.0,
-          "amount": 410800,
-          "avg_price_kg": 659,
-          "price_change": {
-            "d1": -20.8
-          }
-        },
-        {
-          "name": "오이",
-          "trades": 6,
-          "qty": 450.0,
-          "amount": 1689900,
-          "avg_price_kg": 3792,
-          "price_change": {
-            "d1": 5.3,
-            "m1": 128.4
-          }
-        },
-        {
-          "name": "양파",
-          "trades": 6,
-          "qty": 11455.0,
-          "amount": 7227800,
-          "avg_price_kg": 820,
-          "price_change": {
-            "d1": -4.1,
-            "w1": 11.0,
-            "m1": -28.2
-          }
-        },
-        {
-          "name": "감귤",
-          "trades": 5,
-          "qty": 3180.0,
-          "amount": 5821900,
-          "avg_price_kg": 1596,
-          "price_change": {
-            "d1": -10.5,
-            "w1": -26.4,
-            "m1": -27.8
-          }
-        },
-        {
-          "name": "쌈추",
-          "trades": 5,
-          "qty": 646.0,
-          "amount": 4325000,
-          "avg_price_kg": 5280,
-          "price_change": {
-            "d1": 0.9,
-            "w1": -6.0,
-            "m1": -47.7
-          }
-        },
-        {
-          "name": "홍고추",
-          "trades": 5,
-          "qty": 215.0,
-          "amount": 1221800,
-          "avg_price_kg": 5200,
-          "price_change": {
-            "w1": 155.8,
-            "m1": 122.5
-          }
-        },
-        {
-          "name": "부추",
-          "trades": 5,
-          "qty": 383.4,
-          "amount": 1480400,
-          "avg_price_kg": 3800,
-          "price_change": {
-            "d1": 7.6,
-            "w1": 59.6,
-            "m1": 54.7
-          }
-        },
-        {
-          "name": "토마토",
-          "trades": 4,
-          "qty": 245.0,
-          "amount": 331300,
-          "avg_price_kg": 1161,
-          "price_change": {
-            "d1": -31.0,
-            "m1": -42.8
-          }
-        },
-        {
-          "name": "가지",
-          "trades": 4,
-          "qty": 265.0,
-          "amount": 466350,
-          "avg_price_kg": 1832,
-          "price_change": {
-            "d1": -10.0,
-            "w1": 17.7,
-            "m1": 47.1
-          }
-        },
-        {
-          "name": "상추",
-          "trades": 4,
-          "qty": 136.0,
-          "amount": 623300,
-          "avg_price_kg": 4538,
-          "price_change": {
-            "d1": -17.1,
-            "w1": 25.5,
-            "m1": 39.6
-          }
-        },
-        {
-          "name": "호박",
-          "trades": 3,
-          "qty": 60.0,
-          "amount": 143000,
-          "avg_price_kg": 2200,
-          "price_change": {
-            "w1": 20.2,
-            "m1": 239.5
-          }
-        },
-        {
-          "name": "풋고추",
-          "trades": 3,
-          "qty": 693.0,
-          "amount": 3381800,
-          "avg_price_kg": 4699,
-          "price_change": {
-            "d1": -6.0,
-            "w1": 78.3,
-            "m1": 67.2
-          }
-        },
-        {
-          "name": "강낭콩",
-          "trades": 2,
-          "qty": 180.0,
-          "amount": 127800,
-          "avg_price_kg": 692,
-          "price_change": {
-            "d1": -29.6,
-            "w1": -28.6
-          }
-        },
-        {
-          "name": "단감",
-          "trades": 2,
-          "qty": 60.0,
-          "amount": 116000,
-          "avg_price_kg": 1875,
-          "price_change": {
-            "w1": 7.4,
-            "m1": 53.3
-          }
-        },
-        {
-          "name": "떫은감",
-          "trades": 2,
-          "qty": 240.0,
-          "amount": 371200,
-          "avg_price_kg": 1560,
-          "price_change": {
-            "d1": -19.5,
-            "w1": 33.1,
-            "m1": 20.6
-          }
-        },
-        {
-          "name": "모과",
-          "trades": 2,
-          "qty": 80.0,
-          "amount": 52000,
-          "avg_price_kg": 600
-        },
-        {
-          "name": "브로콜리(녹색꽃양배추)",
-          "trades": 2,
-          "qty": 240.0,
-          "amount": 325800,
-          "avg_price_kg": 1814,
-          "price_change": {
-            "d1": -34.1,
-            "w1": 2.2,
-            "m1": -26.3
-          }
-        },
-        {
-          "name": "갓",
-          "trades": 2,
-          "qty": 107.2,
-          "amount": 254520,
-          "avg_price_kg": 2372,
-          "price_change": {
-            "d1": 5.2,
-            "w1": -6.1
-          }
-        },
-        {
-          "name": "봄동배추",
-          "trades": 1,
-          "qty": 240.0,
-          "amount": 247500,
-          "avg_price_kg": 1031,
-          "price_change": {
-            "d1": 23.2
-          }
-        },
-        {
-          "name": "토란",
-          "trades": 1,
-          "qty": 21.0,
-          "amount": 25500,
-          "avg_price_kg": 1214
-        },
-        {
-          "name": "비트(붉은사탕무우)",
-          "trades": 1,
-          "qty": 100.0,
-          "amount": 158000,
-          "avg_price_kg": 1580,
-          "price_change": {
-            "d1": -2.9,
-            "m1": 187.3
-          }
-        },
-        {
-          "name": "얼갈이배추",
-          "trades": 1,
-          "qty": 20.0,
-          "amount": 46500,
-          "avg_price_kg": 2325,
-          "price_change": {
-            "m1": 224.3
-          }
-        },
-        {
-          "name": "동초",
-          "trades": 1,
-          "qty": 68.0,
-          "amount": 229500,
-          "avg_price_kg": 3375,
-          "price_change": {
-            "w1": 36.3
-          }
-        },
-        {
-          "name": "방풍나물",
-          "trades": 1,
-          "qty": 72.0,
-          "amount": 903600,
-          "avg_price_kg": 12550,
-          "price_change": {
-            "d1": -1.5,
-            "w1": -18.0,
-            "m1": 2.4
-          }
-        },
-        {
-          "name": "감자",
-          "trades": 1,
-          "qty": 14000.0,
-          "amount": 21400000,
-          "avg_price_kg": 1529,
-          "price_change": {
-            "w1": 107.7,
-            "m1": 55.5
-          }
-        },
-        {
-          "name": "바나나",
-          "trades": 1,
-          "qty": 364.0,
-          "amount": 616000,
-          "avg_price_kg": 1692,
-          "price_change": {
-            "d1": 2.7,
-            "w1": 7.8,
-            "m1": 1.0
-          }
-        },
-        {
-          "name": "파인애플",
-          "trades": 1,
-          "qty": 130.0,
-          "amount": 310000,
-          "avg_price_kg": 2385,
-          "price_change": {
-            "d1": 0.0,
-            "w1": 0.0,
-            "m1": -18.4
-          }
-        },
-        {
-          "name": "레몬",
-          "trades": 1,
-          "qty": 18.0,
-          "amount": 66000,
-          "avg_price_kg": 3667
-        },
-        {
-          "name": "자몽",
-          "trades": 1,
-          "qty": 18.0,
-          "amount": 65000,
-          "avg_price_kg": 3611,
-          "price_change": {
-            "d1": 30.0
-          }
-        },
-        {
-          "name": "망고",
-          "trades": 1,
-          "qty": 5.0,
-          "amount": 45000,
-          "avg_price_kg": 9000
-        }
-      ],
-      "origins": [
-        {
-          "name": "-",
-          "trades": 51,
-          "qty": 15583.3,
-          "amount": 12214290
-        },
-        {
-          "name": "경상북도 영덕군",
-          "trades": 25,
-          "qty": 1460.0,
-          "amount": 1274100
-        },
-        {
-          "name": "경북 포항시 북구 흥해읍",
-          "trades": 15,
-          "qty": 57107.0,
-          "amount": 66089900
-        },
-        {
-          "name": "경북 포항시 북구 죽장면",
-          "trades": 12,
-          "qty": 5666.0,
-          "amount": 1842830
-        },
-        {
-          "name": "제주특별자치도 북제주군 한경면 고산리",
-          "trades": 10,
-          "qty": 909.0,
-          "amount": 696600
-        },
-        {
-          "name": "경상북도 청송군",
-          "trades": 10,
-          "qty": 400.0,
-          "amount": 973600
-        },
-        {
-          "name": "경북 포항시 북구 기북면",
-          "trades": 9,
-          "qty": 250.0,
-          "amount": 496700
-        },
-        {
-          "name": "경북 포항시 북구 죽도1동",
-          "trades": 9,
-          "qty": 481.4,
-          "amount": 3458040
-        },
-        {
-          "name": "경북 포항시 북구 기계면",
-          "trades": 7,
-          "qty": 2804.0,
-          "amount": 977000
-        },
-        {
-          "name": "경상북도 포항시",
-          "trades": 6,
-          "qty": 323.0,
-          "amount": 508000
-        },
-        {
-          "name": "필리핀",
-          "trades": 6,
-          "qty": 559.0,
-          "amount": 1288000
-        },
-        {
-          "name": "경북 영천시 영천우체국사서함",
-          "trades": 5,
-          "qty": 162.0,
-          "amount": 386500
-        },
-        {
-          "name": "경북 영양군 영양읍",
-          "trades": 5,
-          "qty": 628.0,
-          "amount": 1308400
-        },
-        {
-          "name": "제주특별자치도 제주시",
-          "trades": 5,
-          "qty": 4520.0,
-          "amount": 2695500
-        },
-        {
-          "name": "경북 경주시 현곡면 금장4리 삼성강변타운",
-          "trades": 4,
-          "qty": 310.0,
-          "amount": 1073800
-        },
-        {
-          "name": "경북 영천시 고경면",
-          "trades": 4,
-          "qty": 494.0,
-          "amount": 1209100
-        },
-        {
-          "name": "경북 포항시 북구 기계면 지가리",
-          "trades": 4,
-          "qty": 245.0,
-          "amount": 331300
-        },
-        {
-          "name": "경북 포항시 남구 연일읍",
-          "trades": 4,
-          "qty": 183.0,
-          "amount": 804500
-        },
-        {
-          "name": "제주특별자치도 제주시 삼도1동498∼502",
-          "trades": 3,
-          "qty": 2340.0,
-          "amount": 4825200
-        },
-        {
-          "name": "경북 경주시 강동면  위덕대학교",
-          "trades": 3,
-          "qty": 90.0,
-          "amount": 1339200
-        },
-        {
-          "name": "경북 경주시 안강읍 산대리 우방타운",
-          "trades": 3,
-          "qty": 118.0,
-          "amount": 629200
-        },
-        {
-          "name": "제주특별자치도 서귀포시 상효동",
-          "trades": 2,
-          "qty": 840.0,
-          "amount": 996700
-        },
-        {
-          "name": "경상북도 경주시",
-          "trades": 2,
-          "qty": 140.0,
-          "amount": 616100
-        },
-        {
-          "name": "경북 포항시 남구 구룡포읍",
-          "trades": 2,
-          "qty": 24.0,
-          "amount": 102800
-        },
-        {
-          "name": "경북 영덕군 남정면",
-          "trades": 2,
-          "qty": 13.0,
-          "amount": 61800
-        },
-        {
-          "name": "경북 영덕군 영해면",
-          "trades": 2,
-          "qty": 5.0,
-          "amount": 27300
-        },
-        {
-          "name": "경북 포항시 북구 기계면 계전리",
-          "trades": 2,
-          "qty": 320.0,
-          "amount": 81600
-        },
-        {
-          "name": "경북 영덕군 강구면",
-          "trades": 2,
-          "qty": 1308.0,
-          "amount": 841100
-        },
-        {
-          "name": "경북 영덕군 달산면",
-          "trades": 2,
-          "qty": 2419.0,
-          "amount": 866000
-        },
-        {
-          "name": "경북 포항시 남구 동해면",
-          "trades": 2,
-          "qty": 237.7,
-          "amount": 507380
-        },
-        {
-          "name": "경북 포항시 북구 송라면",
-          "trades": 2,
-          "qty": 275.9,
-          "amount": 906050
-        },
-        {
-          "name": "강원특별자치도 평창군 용평면",
-          "trades": 1,
-          "qty": 2560.0,
-          "amount": 2187400
-        },
-        {
-          "name": "경북 영덕군 창수면 가산리",
-          "trades": 1,
-          "qty": 300.0,
-          "amount": 312500
-        },
-        {
-          "name": "경북 포항시 북구 흥해읍 곡강리",
-          "trades": 1,
-          "qty": 40.0,
-          "amount": 270000
-        },
-        {
-          "name": "경북 영덕군 병곡면",
-          "trades": 1,
-          "qty": 72.0,
-          "amount": 903600
-        },
-        {
-          "name": "경북 경주시 강동면 모서리",
-          "trades": 1,
-          "qty": 18.6,
-          "amount": 186600
-        },
-        {
-          "name": "경북 포항시 남구 연일읍 괴정리",
-          "trades": 1,
-          "qty": 72.0,
-          "amount": 240000
-        },
-        {
-          "name": "경북 경주시 안강읍 산대1리",
-          "trades": 1,
-          "qty": 11.0,
-          "amount": 52800
-        },
-        {
-          "name": "중국",
-          "trades": 1,
-          "qty": 40.0,
-          "amount": 100000
-        },
-        {
-          "name": "경상북도 칠곡군",
-          "trades": 1,
-          "qty": 7435.0,
-          "amount": 3717500
-        }
-      ],
-      "product_origins": {
-        "오이": [
-          {
-            "name": "경북 경주시 현곡면 금장4리 삼성강변타운",
-            "trades": 4,
-            "qty": 310.0,
-            "lat": 35.8562,
-            "lng": 129.2247,
-            "foreign": false
-          },
-          {
-            "name": "경상북도 경주시",
-            "trades": 2,
-            "qty": 140.0,
-            "lat": 35.8562,
-            "lng": 129.2247,
-            "foreign": false
-          }
-        ],
-        "강낭콩": [
-          {
-            "name": "제주특별자치도 북제주군 한경면 고산리",
-            "trades": 2,
-            "qty": 180.0,
-            "lat": 33.489,
-            "lng": 126.4983,
-            "foreign": false
-          }
-        ],
-        "사과": [
-          {
-            "name": "경상북도 영덕군",
-            "trades": 25,
-            "qty": 1460.0,
-            "lat": 36.4151,
-            "lng": 129.3657,
-            "foreign": false
-          },
-          {
-            "name": "경상북도 청송군",
-            "trades": 10,
-            "qty": 400.0,
-            "lat": 36.436,
-            "lng": 129.0573,
-            "foreign": false
-          },
-          {
-            "name": "경북 포항시 북구 기북면",
-            "trades": 9,
-            "qty": 250.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          },
-          {
-            "name": "경북 포항시 북구 죽장면",
-            "trades": 7,
-            "qty": 290.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          }
-        ],
-        "포도": [
-          {
-            "name": "경북 영천시 영천우체국사서함",
-            "trades": 5,
-            "qty": 162.0,
-            "lat": 35.9732,
-            "lng": 128.9382,
-            "foreign": false
-          },
-          {
-            "name": "경북 영천시 고경면",
-            "trades": 4,
-            "qty": 494.0,
-            "lat": 35.9732,
-            "lng": 128.9382,
-            "foreign": false
-          },
-          {
-            "name": "필리핀",
-            "trades": 1,
-            "qty": 24.0,
-            "lat": 12.8797,
-            "lng": 121.774,
-            "foreign": true
-          }
-        ],
-        "단감": [
-          {
-            "name": "경북 포항시 북구 기계면",
-            "trades": 2,
-            "qty": 60.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          }
-        ],
-        "떫은감": [
-          {
-            "name": "경북 포항시 북구 기계면",
-            "trades": 2,
-            "qty": 240.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          }
-        ],
-        "모과": [
-          {
-            "name": "경북 포항시 북구 죽도1동",
-            "trades": 2,
-            "qty": 80.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          }
-        ],
-        "감귤": [
-          {
-            "name": "제주특별자치도 제주시 삼도1동498∼502",
-            "trades": 3,
-            "qty": 2340.0,
-            "lat": 33.5097,
-            "lng": 126.5219,
-            "foreign": false
-          },
-          {
-            "name": "제주특별자치도 서귀포시 상효동",
-            "trades": 2,
-            "qty": 840.0,
-            "lat": 33.2541,
-            "lng": 126.56,
-            "foreign": false
-          }
-        ],
-        "토마토": [
-          {
-            "name": "경북 포항시 북구 기계면 지가리",
-            "trades": 4,
-            "qty": 245.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          }
-        ],
-        "딸기": [
-          {
-            "name": "경북 포항시 북구 죽도1동",
-            "trades": 4,
-            "qty": 136.5,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          },
-          {
-            "name": "경북 경주시 강동면  위덕대학교",
-            "trades": 3,
-            "qty": 90.0,
-            "lat": 35.8562,
-            "lng": 129.2247,
-            "foreign": false
-          },
-          {
-            "name": "경북 포항시 북구 흥해읍",
-            "trades": 2,
-            "qty": 7.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          }
-        ],
-        "호박": [
-          {
-            "name": "경북 포항시 북구 흥해읍",
-            "trades": 3,
-            "qty": 60.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          }
-        ],
-        "배추": [
-          {
-            "name": "경북 포항시 북구 죽장면",
-            "trades": 4,
-            "qty": 5086.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          },
-          {
-            "name": "경북 영양군 영양읍",
-            "trades": 2,
-            "qty": 256.0,
-            "lat": 36.6668,
-            "lng": 129.1125,
-            "foreign": false
-          },
-          {
-            "name": "경상북도 포항시",
-            "trades": 2,
-            "qty": 221.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          },
-          {
-            "name": "경북 포항시 북구 기계면 계전리",
-            "trades": 2,
-            "qty": 320.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          },
-          {
-            "name": "경북 영덕군 달산면",
-            "trades": 2,
-            "qty": 2419.0,
-            "lat": 36.4151,
-            "lng": 129.3657,
-            "foreign": false
-          },
-          {
-            "name": "강원특별자치도 평창군 용평면",
-            "trades": 1,
-            "qty": 2560.0,
-            "lat": 37.3709,
-            "lng": 128.3903,
-            "foreign": false
-          },
-          {
-            "name": "경북 영덕군 창수면 가산리",
-            "trades": 1,
-            "qty": 300.0,
-            "lat": 36.4151,
-            "lng": 129.3657,
-            "foreign": false
-          },
-          {
-            "name": "경북 영덕군 강구면",
-            "trades": 1,
-            "qty": 1240.0,
-            "lat": 36.4151,
-            "lng": 129.3657,
-            "foreign": false
-          },
-          {
-            "name": "경북 포항시 북구 흥해읍",
-            "trades": 1,
-            "qty": 7200.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          }
-        ],
-        "봄동배추": [
-          {
-            "name": "경북 영양군 영양읍",
-            "trades": 1,
-            "qty": 240.0,
-            "lat": 36.6668,
-            "lng": 129.1125,
-            "foreign": false
-          }
-        ],
-        "상추": [
-          {
-            "name": "경북 영양군 영양읍",
-            "trades": 1,
-            "qty": 48.0,
-            "lat": 36.6668,
-            "lng": 129.1125,
-            "foreign": false
-          },
-          {
-            "name": "경상북도 포항시",
-            "trades": 1,
-            "qty": 40.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          },
-          {
-            "name": "경북 포항시 남구 구룡포읍",
-            "trades": 1,
-            "qty": 8.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          },
-          {
-            "name": "경북 포항시 북구 흥해읍 곡강리",
-            "trades": 1,
-            "qty": 40.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          }
-        ],
-        "쌈추": [
-          {
-            "name": "경상북도 포항시",
-            "trades": 2,
-            "qty": 46.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          },
-          {
-            "name": "경북 영양군 영양읍",
-            "trades": 1,
-            "qty": 84.0,
-            "lat": 36.6668,
-            "lng": 129.1125,
-            "foreign": false
-          },
-          {
-            "name": "경북 포항시 남구 구룡포읍",
-            "trades": 1,
-            "qty": 16.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          },
-          {
-            "name": "경북 포항시 북구 흥해읍",
-            "trades": 1,
-            "qty": 500.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          }
-        ],
-        "무": [
-          {
-            "name": "제주특별자치도 제주시",
-            "trades": 4,
-            "qty": 4320.0,
-            "lat": 33.5097,
-            "lng": 126.5219,
-            "foreign": false
-          },
-          {
-            "name": "경북 포항시 북구 기계면",
-            "trades": 3,
-            "qty": 2504.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          },
-          {
-            "name": "경북 포항시 북구 죽장면",
-            "trades": 1,
-            "qty": 290.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          },
-          {
-            "name": "경북 포항시 북구 흥해읍",
-            "trades": 1,
-            "qty": 16000.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          }
-        ],
-        "풋고추": [
-          {
-            "name": "경북 영덕군 남정면",
-            "trades": 2,
-            "qty": 13.0,
-            "lat": 36.4151,
-            "lng": 129.3657,
-            "foreign": false
-          },
-          {
-            "name": "경북 포항시 북구 흥해읍",
-            "trades": 1,
-            "qty": 680.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          }
-        ],
-        "홍고추": [
-          {
-            "name": "경북 영덕군 영해면",
-            "trades": 2,
-            "qty": 5.0,
-            "lat": 36.4151,
-            "lng": 129.3657,
-            "foreign": false
-          },
-          {
-            "name": "경북 포항시 북구 흥해읍",
-            "trades": 1,
-            "qty": 100.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          }
-        ],
-        "브로콜리(녹색꽃양배추)": [
-          {
-            "name": "제주특별자치도 제주시",
-            "trades": 1,
-            "qty": 200.0,
-            "lat": 33.5097,
-            "lng": 126.5219,
-            "foreign": false
-          },
-          {
-            "name": "중국",
-            "trades": 1,
-            "qty": 40.0,
-            "lat": 35.8617,
-            "lng": 104.1954,
-            "foreign": true
-          }
-        ],
-        "비트(붉은사탕무우)": [
-          {
-            "name": "제주특별자치도 북제주군 한경면 고산리",
-            "trades": 1,
-            "qty": 100.0,
-            "lat": 33.489,
-            "lng": 126.4983,
-            "foreign": false
-          }
-        ],
-        "콜라비(순무양배추)": [
-          {
-            "name": "제주특별자치도 북제주군 한경면 고산리",
-            "trades": 7,
-            "qty": 629.0,
-            "lat": 33.489,
-            "lng": 126.4983,
-            "foreign": false
-          }
-        ],
-        "얼갈이배추": [
-          {
-            "name": "경북 포항시 남구 연일읍",
-            "trades": 1,
-            "qty": 20.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          }
-        ],
-        "시금치": [
-          {
-            "name": "경북 경주시 안강읍 산대리 우방타운",
-            "trades": 2,
-            "qty": 64.0,
-            "lat": 35.8562,
-            "lng": 129.2247,
-            "foreign": false
-          },
-          {
-            "name": "경북 영덕군 강구면",
-            "trades": 1,
-            "qty": 68.0,
-            "lat": 36.4151,
-            "lng": 129.3657,
-            "foreign": false
-          },
-          {
-            "name": "경상북도 포항시",
-            "trades": 1,
-            "qty": 16.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          },
-          {
-            "name": "경북 경주시 강동면 모서리",
-            "trades": 1,
-            "qty": 18.6,
-            "lat": 35.8562,
-            "lng": 129.2247,
-            "foreign": false
-          },
-          {
-            "name": "경북 포항시 북구 죽도1동",
-            "trades": 1,
-            "qty": 124.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          },
-          {
-            "name": "경북 포항시 남구 연일읍",
-            "trades": 1,
-            "qty": 43.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          }
-        ],
-        "방풍나물": [
-          {
-            "name": "경북 영덕군 병곡면",
-            "trades": 1,
-            "qty": 72.0,
-            "lat": 36.4151,
-            "lng": 129.3657,
-            "foreign": false
-          }
-        ],
-        "부추": [
-          {
-            "name": "경북 포항시 남구 연일읍",
-            "trades": 2,
-            "qty": 120.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          },
-          {
-            "name": "경북 포항시 남구 연일읍 괴정리",
-            "trades": 1,
-            "qty": 72.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          },
-          {
-            "name": "경북 포항시 북구 죽도1동",
-            "trades": 1,
-            "qty": 95.4,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          }
-        ],
-        "갓": [
-          {
-            "name": "경북 경주시 안강읍 산대리 우방타운",
-            "trades": 1,
-            "qty": 54.0,
-            "lat": 35.8562,
-            "lng": 129.2247,
-            "foreign": false
-          },
-          {
-            "name": "경북 포항시 남구 동해면",
-            "trades": 1,
-            "qty": 53.2,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          }
-        ],
-        "쪽파": [
-          {
-            "name": "경북 포항시 북구 송라면",
-            "trades": 2,
-            "qty": 275.9,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          },
-          {
-            "name": "경북 포항시 북구 죽도1동",
-            "trades": 1,
-            "qty": 45.5,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          },
-          {
-            "name": "경북 포항시 남구 동해면",
-            "trades": 1,
-            "qty": 184.5,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          },
-          {
-            "name": "경북 경주시 안강읍 산대1리",
-            "trades": 1,
-            "qty": 11.0,
-            "lat": 35.8562,
-            "lng": 129.2247,
-            "foreign": false
-          },
-          {
-            "name": "경북 포항시 북구 흥해읍",
-            "trades": 1,
-            "qty": 300.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          }
-        ],
-        "감자": [
-          {
-            "name": "경북 포항시 북구 흥해읍",
-            "trades": 1,
-            "qty": 14000.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          }
-        ],
-        "바나나": [
-          {
-            "name": "필리핀",
-            "trades": 1,
-            "qty": 364.0,
-            "lat": 12.8797,
-            "lng": 121.774,
-            "foreign": true
-          }
-        ],
-        "파인애플": [
-          {
-            "name": "필리핀",
-            "trades": 1,
-            "qty": 130.0,
-            "lat": 12.8797,
-            "lng": 121.774,
-            "foreign": true
-          }
-        ],
-        "레몬": [
-          {
-            "name": "필리핀",
-            "trades": 1,
-            "qty": 18.0,
-            "lat": 12.8797,
-            "lng": 121.774,
-            "foreign": true
-          }
-        ],
-        "자몽": [
-          {
-            "name": "필리핀",
-            "trades": 1,
-            "qty": 18.0,
-            "lat": 12.8797,
-            "lng": 121.774,
-            "foreign": true
-          }
-        ],
-        "망고": [
-          {
-            "name": "필리핀",
-            "trades": 1,
-            "qty": 5.0,
-            "lat": 12.8797,
-            "lng": 121.774,
-            "foreign": true
-          }
-        ],
-        "대파": [
-          {
-            "name": "경북 포항시 북구 흥해읍",
-            "trades": 3,
-            "qty": 18260.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          }
-        ],
-        "양파": [
-          {
-            "name": "경상북도 칠곡군",
-            "trades": 1,
-            "qty": 7435.0,
-            "lat": 35.9955,
-            "lng": 128.4016,
-            "foreign": false
-          }
-        ]
-      },
-      "price_change": {
-        "d1": {
-          "amount": 95.3,
-          "qty": 116.7
-        },
-        "w1": {
-          "amount": 20.5,
-          "qty": 75.4
-        },
-        "m1": {
-          "amount": -26.1,
-          "qty": -25.0
-        }
-      }
-    },
-    {
       "corp": "부산청과㈜",
       "market": "부산엄궁",
       "market_code": "210001",
@@ -196147,6 +194783,1370 @@
         "m1": {
           "amount": 18.6,
           "qty": -3.7
+        }
+      }
+    },
+    {
+      "corp": "포항농협(공)",
+      "market": "포항",
+      "market_code": "370101",
+      "lat": 36.019,
+      "lng": 129.365,
+      "trades": 229,
+      "total_qty": 110763.9,
+      "total_amount": 117398990,
+      "products": [
+        {
+          "name": "사과",
+          "trades": 56,
+          "qty": 2620.0,
+          "amount": 3623800,
+          "avg_price_kg": 1411,
+          "price_change": {
+            "d1": -22.7,
+            "w1": -44.5,
+            "m1": -53.8
+          }
+        },
+        {
+          "name": "배추",
+          "trades": 23,
+          "qty": 26553.0,
+          "amount": 14233630,
+          "avg_price_kg": 425,
+          "price_change": {
+            "d1": -8.8,
+            "w1": -46.7,
+            "m1": -46.3
+          }
+        },
+        {
+          "name": "시금치",
+          "trades": 14,
+          "qty": 645.6,
+          "amount": 4578600,
+          "avg_price_kg": 7453,
+          "price_change": {
+            "d1": -0.7,
+            "w1": 10.9,
+            "m1": 65.7
+          }
+        },
+        {
+          "name": "무",
+          "trades": 13,
+          "qty": 25109.0,
+          "amount": 11521040,
+          "avg_price_kg": 350,
+          "price_change": {
+            "d1": 38.3,
+            "w1": -10.9,
+            "m1": -20.1
+          }
+        },
+        {
+          "name": "대파",
+          "trades": 13,
+          "qty": 19505.0,
+          "amount": 22055800,
+          "avg_price_kg": 756,
+          "price_change": {
+            "d1": 12.7,
+            "w1": -36.9,
+            "m1": 1.5
+          }
+        },
+        {
+          "name": "포도",
+          "trades": 10,
+          "qty": 680.0,
+          "amount": 1781600,
+          "avg_price_kg": 2695,
+          "price_change": {
+            "d1": -14.4,
+            "w1": -3.9,
+            "m1": 25.8
+          }
+        },
+        {
+          "name": "쪽파",
+          "trades": 10,
+          "qty": 1097.2,
+          "amount": 3876150,
+          "avg_price_kg": 4271,
+          "price_change": {
+            "d1": -7.0,
+            "w1": -5.6,
+            "m1": 12.4
+          }
+        },
+        {
+          "name": "딸기",
+          "trades": 9,
+          "qty": 233.5,
+          "amount": 3245100,
+          "avg_price_kg": 12411,
+          "price_change": {
+            "d1": -2.7,
+            "w1": -43.7
+          }
+        },
+        {
+          "name": "콜라비(순무양배추)",
+          "trades": 7,
+          "qty": 629.0,
+          "amount": 410800,
+          "avg_price_kg": 659,
+          "price_change": {
+            "d1": -20.8
+          }
+        },
+        {
+          "name": "오이",
+          "trades": 6,
+          "qty": 450.0,
+          "amount": 1689900,
+          "avg_price_kg": 3792,
+          "price_change": {
+            "d1": 5.3,
+            "m1": 128.4
+          }
+        },
+        {
+          "name": "양파",
+          "trades": 6,
+          "qty": 11455.0,
+          "amount": 7227800,
+          "avg_price_kg": 820,
+          "price_change": {
+            "d1": -4.1,
+            "w1": 11.0,
+            "m1": -28.2
+          }
+        },
+        {
+          "name": "감귤",
+          "trades": 5,
+          "qty": 3180.0,
+          "amount": 5821900,
+          "avg_price_kg": 1596,
+          "price_change": {
+            "d1": -10.5,
+            "w1": -26.4,
+            "m1": -27.8
+          }
+        },
+        {
+          "name": "쌈추",
+          "trades": 5,
+          "qty": 646.0,
+          "amount": 4325000,
+          "avg_price_kg": 5280,
+          "price_change": {
+            "d1": 0.9,
+            "w1": -6.0,
+            "m1": -47.7
+          }
+        },
+        {
+          "name": "홍고추",
+          "trades": 5,
+          "qty": 215.0,
+          "amount": 1221800,
+          "avg_price_kg": 5200,
+          "price_change": {
+            "w1": 155.8,
+            "m1": 122.5
+          }
+        },
+        {
+          "name": "부추",
+          "trades": 5,
+          "qty": 383.4,
+          "amount": 1480400,
+          "avg_price_kg": 3800,
+          "price_change": {
+            "d1": 7.6,
+            "w1": 59.6,
+            "m1": 54.7
+          }
+        },
+        {
+          "name": "토마토",
+          "trades": 4,
+          "qty": 245.0,
+          "amount": 331300,
+          "avg_price_kg": 1161,
+          "price_change": {
+            "d1": -31.0,
+            "m1": -42.8
+          }
+        },
+        {
+          "name": "가지",
+          "trades": 4,
+          "qty": 265.0,
+          "amount": 466350,
+          "avg_price_kg": 1832,
+          "price_change": {
+            "d1": -10.0,
+            "w1": 17.7,
+            "m1": 47.1
+          }
+        },
+        {
+          "name": "상추",
+          "trades": 4,
+          "qty": 136.0,
+          "amount": 623300,
+          "avg_price_kg": 4538,
+          "price_change": {
+            "d1": -17.1,
+            "w1": 25.5,
+            "m1": 39.6
+          }
+        },
+        {
+          "name": "호박",
+          "trades": 3,
+          "qty": 60.0,
+          "amount": 143000,
+          "avg_price_kg": 2200,
+          "price_change": {
+            "w1": 20.2,
+            "m1": 239.5
+          }
+        },
+        {
+          "name": "풋고추",
+          "trades": 3,
+          "qty": 693.0,
+          "amount": 3381800,
+          "avg_price_kg": 4699,
+          "price_change": {
+            "d1": -6.0,
+            "w1": 78.3,
+            "m1": 67.2
+          }
+        },
+        {
+          "name": "강낭콩",
+          "trades": 2,
+          "qty": 180.0,
+          "amount": 127800,
+          "avg_price_kg": 692,
+          "price_change": {
+            "d1": -29.6,
+            "w1": -28.6
+          }
+        },
+        {
+          "name": "단감",
+          "trades": 2,
+          "qty": 60.0,
+          "amount": 116000,
+          "avg_price_kg": 1875,
+          "price_change": {
+            "w1": 7.4,
+            "m1": 53.3
+          }
+        },
+        {
+          "name": "떫은감",
+          "trades": 2,
+          "qty": 240.0,
+          "amount": 371200,
+          "avg_price_kg": 1560,
+          "price_change": {
+            "d1": -19.5,
+            "w1": 33.1,
+            "m1": 20.6
+          }
+        },
+        {
+          "name": "모과",
+          "trades": 2,
+          "qty": 80.0,
+          "amount": 52000,
+          "avg_price_kg": 600
+        },
+        {
+          "name": "브로콜리(녹색꽃양배추)",
+          "trades": 2,
+          "qty": 240.0,
+          "amount": 325800,
+          "avg_price_kg": 1814,
+          "price_change": {
+            "d1": -34.1,
+            "w1": 2.2,
+            "m1": -26.3
+          }
+        },
+        {
+          "name": "갓",
+          "trades": 2,
+          "qty": 107.2,
+          "amount": 254520,
+          "avg_price_kg": 2372,
+          "price_change": {
+            "d1": 5.2,
+            "w1": -6.1
+          }
+        },
+        {
+          "name": "봄동배추",
+          "trades": 1,
+          "qty": 240.0,
+          "amount": 247500,
+          "avg_price_kg": 1031,
+          "price_change": {
+            "d1": 23.2
+          }
+        },
+        {
+          "name": "토란",
+          "trades": 1,
+          "qty": 21.0,
+          "amount": 25500,
+          "avg_price_kg": 1214
+        },
+        {
+          "name": "비트(붉은사탕무우)",
+          "trades": 1,
+          "qty": 100.0,
+          "amount": 158000,
+          "avg_price_kg": 1580,
+          "price_change": {
+            "d1": -2.9,
+            "m1": 187.3
+          }
+        },
+        {
+          "name": "얼갈이배추",
+          "trades": 1,
+          "qty": 20.0,
+          "amount": 46500,
+          "avg_price_kg": 2325,
+          "price_change": {
+            "m1": 224.3
+          }
+        },
+        {
+          "name": "동초",
+          "trades": 1,
+          "qty": 68.0,
+          "amount": 229500,
+          "avg_price_kg": 3375,
+          "price_change": {
+            "w1": 36.3
+          }
+        },
+        {
+          "name": "방풍나물",
+          "trades": 1,
+          "qty": 72.0,
+          "amount": 903600,
+          "avg_price_kg": 12550,
+          "price_change": {
+            "d1": -1.5,
+            "w1": -18.0,
+            "m1": 2.4
+          }
+        },
+        {
+          "name": "감자",
+          "trades": 1,
+          "qty": 14000.0,
+          "amount": 21400000,
+          "avg_price_kg": 1529,
+          "price_change": {
+            "w1": 107.7,
+            "m1": 55.5
+          }
+        },
+        {
+          "name": "바나나",
+          "trades": 1,
+          "qty": 364.0,
+          "amount": 616000,
+          "avg_price_kg": 1692,
+          "price_change": {
+            "d1": 2.7,
+            "w1": 7.8,
+            "m1": 1.0
+          }
+        },
+        {
+          "name": "파인애플",
+          "trades": 1,
+          "qty": 130.0,
+          "amount": 310000,
+          "avg_price_kg": 2385,
+          "price_change": {
+            "d1": 0.0,
+            "w1": 0.0,
+            "m1": -18.4
+          }
+        },
+        {
+          "name": "레몬",
+          "trades": 1,
+          "qty": 18.0,
+          "amount": 66000,
+          "avg_price_kg": 3667
+        },
+        {
+          "name": "자몽",
+          "trades": 1,
+          "qty": 18.0,
+          "amount": 65000,
+          "avg_price_kg": 3611,
+          "price_change": {
+            "d1": 30.0
+          }
+        },
+        {
+          "name": "망고",
+          "trades": 1,
+          "qty": 5.0,
+          "amount": 45000,
+          "avg_price_kg": 9000
+        }
+      ],
+      "origins": [
+        {
+          "name": "-",
+          "trades": 51,
+          "qty": 15583.3,
+          "amount": 12214290
+        },
+        {
+          "name": "경상북도 영덕군",
+          "trades": 25,
+          "qty": 1460.0,
+          "amount": 1274100
+        },
+        {
+          "name": "경북 포항시 북구 흥해읍",
+          "trades": 15,
+          "qty": 57107.0,
+          "amount": 66089900
+        },
+        {
+          "name": "경북 포항시 북구 죽장면",
+          "trades": 12,
+          "qty": 5666.0,
+          "amount": 1842830
+        },
+        {
+          "name": "제주특별자치도 북제주군 한경면 고산리",
+          "trades": 10,
+          "qty": 909.0,
+          "amount": 696600
+        },
+        {
+          "name": "경상북도 청송군",
+          "trades": 10,
+          "qty": 400.0,
+          "amount": 973600
+        },
+        {
+          "name": "경북 포항시 북구 기북면",
+          "trades": 9,
+          "qty": 250.0,
+          "amount": 496700
+        },
+        {
+          "name": "경북 포항시 북구 죽도1동",
+          "trades": 9,
+          "qty": 481.4,
+          "amount": 3458040
+        },
+        {
+          "name": "경북 포항시 북구 기계면",
+          "trades": 7,
+          "qty": 2804.0,
+          "amount": 977000
+        },
+        {
+          "name": "경상북도 포항시",
+          "trades": 6,
+          "qty": 323.0,
+          "amount": 508000
+        },
+        {
+          "name": "필리핀",
+          "trades": 6,
+          "qty": 559.0,
+          "amount": 1288000
+        },
+        {
+          "name": "경북 영천시 영천우체국사서함",
+          "trades": 5,
+          "qty": 162.0,
+          "amount": 386500
+        },
+        {
+          "name": "경북 영양군 영양읍",
+          "trades": 5,
+          "qty": 628.0,
+          "amount": 1308400
+        },
+        {
+          "name": "제주특별자치도 제주시",
+          "trades": 5,
+          "qty": 4520.0,
+          "amount": 2695500
+        },
+        {
+          "name": "경북 경주시 현곡면 금장4리 삼성강변타운",
+          "trades": 4,
+          "qty": 310.0,
+          "amount": 1073800
+        },
+        {
+          "name": "경북 영천시 고경면",
+          "trades": 4,
+          "qty": 494.0,
+          "amount": 1209100
+        },
+        {
+          "name": "경북 포항시 북구 기계면 지가리",
+          "trades": 4,
+          "qty": 245.0,
+          "amount": 331300
+        },
+        {
+          "name": "경북 포항시 남구 연일읍",
+          "trades": 4,
+          "qty": 183.0,
+          "amount": 804500
+        },
+        {
+          "name": "제주특별자치도 제주시 삼도1동498∼502",
+          "trades": 3,
+          "qty": 2340.0,
+          "amount": 4825200
+        },
+        {
+          "name": "경북 경주시 강동면  위덕대학교",
+          "trades": 3,
+          "qty": 90.0,
+          "amount": 1339200
+        },
+        {
+          "name": "경북 경주시 안강읍 산대리 우방타운",
+          "trades": 3,
+          "qty": 118.0,
+          "amount": 629200
+        },
+        {
+          "name": "제주특별자치도 서귀포시 상효동",
+          "trades": 2,
+          "qty": 840.0,
+          "amount": 996700
+        },
+        {
+          "name": "경상북도 경주시",
+          "trades": 2,
+          "qty": 140.0,
+          "amount": 616100
+        },
+        {
+          "name": "경북 포항시 남구 구룡포읍",
+          "trades": 2,
+          "qty": 24.0,
+          "amount": 102800
+        },
+        {
+          "name": "경북 영덕군 남정면",
+          "trades": 2,
+          "qty": 13.0,
+          "amount": 61800
+        },
+        {
+          "name": "경북 영덕군 영해면",
+          "trades": 2,
+          "qty": 5.0,
+          "amount": 27300
+        },
+        {
+          "name": "경북 포항시 북구 기계면 계전리",
+          "trades": 2,
+          "qty": 320.0,
+          "amount": 81600
+        },
+        {
+          "name": "경북 영덕군 강구면",
+          "trades": 2,
+          "qty": 1308.0,
+          "amount": 841100
+        },
+        {
+          "name": "경북 영덕군 달산면",
+          "trades": 2,
+          "qty": 2419.0,
+          "amount": 866000
+        },
+        {
+          "name": "경북 포항시 남구 동해면",
+          "trades": 2,
+          "qty": 237.7,
+          "amount": 507380
+        },
+        {
+          "name": "경북 포항시 북구 송라면",
+          "trades": 2,
+          "qty": 275.9,
+          "amount": 906050
+        },
+        {
+          "name": "강원특별자치도 평창군 용평면",
+          "trades": 1,
+          "qty": 2560.0,
+          "amount": 2187400
+        },
+        {
+          "name": "경북 영덕군 창수면 가산리",
+          "trades": 1,
+          "qty": 300.0,
+          "amount": 312500
+        },
+        {
+          "name": "경북 포항시 북구 흥해읍 곡강리",
+          "trades": 1,
+          "qty": 40.0,
+          "amount": 270000
+        },
+        {
+          "name": "경북 영덕군 병곡면",
+          "trades": 1,
+          "qty": 72.0,
+          "amount": 903600
+        },
+        {
+          "name": "경북 경주시 강동면 모서리",
+          "trades": 1,
+          "qty": 18.6,
+          "amount": 186600
+        },
+        {
+          "name": "경북 포항시 남구 연일읍 괴정리",
+          "trades": 1,
+          "qty": 72.0,
+          "amount": 240000
+        },
+        {
+          "name": "경북 경주시 안강읍 산대1리",
+          "trades": 1,
+          "qty": 11.0,
+          "amount": 52800
+        },
+        {
+          "name": "중국",
+          "trades": 1,
+          "qty": 40.0,
+          "amount": 100000
+        },
+        {
+          "name": "경상북도 칠곡군",
+          "trades": 1,
+          "qty": 7435.0,
+          "amount": 3717500
+        }
+      ],
+      "product_origins": {
+        "오이": [
+          {
+            "name": "경북 경주시 현곡면 금장4리 삼성강변타운",
+            "trades": 4,
+            "qty": 310.0,
+            "lat": 35.8562,
+            "lng": 129.2247,
+            "foreign": false
+          },
+          {
+            "name": "경상북도 경주시",
+            "trades": 2,
+            "qty": 140.0,
+            "lat": 35.8562,
+            "lng": 129.2247,
+            "foreign": false
+          }
+        ],
+        "강낭콩": [
+          {
+            "name": "제주특별자치도 북제주군 한경면 고산리",
+            "trades": 2,
+            "qty": 180.0,
+            "lat": 33.489,
+            "lng": 126.4983,
+            "foreign": false
+          }
+        ],
+        "사과": [
+          {
+            "name": "경상북도 영덕군",
+            "trades": 25,
+            "qty": 1460.0,
+            "lat": 36.4151,
+            "lng": 129.3657,
+            "foreign": false
+          },
+          {
+            "name": "경상북도 청송군",
+            "trades": 10,
+            "qty": 400.0,
+            "lat": 36.436,
+            "lng": 129.0573,
+            "foreign": false
+          },
+          {
+            "name": "경북 포항시 북구 기북면",
+            "trades": 9,
+            "qty": 250.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          },
+          {
+            "name": "경북 포항시 북구 죽장면",
+            "trades": 7,
+            "qty": 290.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          }
+        ],
+        "포도": [
+          {
+            "name": "경북 영천시 영천우체국사서함",
+            "trades": 5,
+            "qty": 162.0,
+            "lat": 35.9732,
+            "lng": 128.9382,
+            "foreign": false
+          },
+          {
+            "name": "경북 영천시 고경면",
+            "trades": 4,
+            "qty": 494.0,
+            "lat": 35.9732,
+            "lng": 128.9382,
+            "foreign": false
+          },
+          {
+            "name": "필리핀",
+            "trades": 1,
+            "qty": 24.0,
+            "lat": 12.8797,
+            "lng": 121.774,
+            "foreign": true
+          }
+        ],
+        "단감": [
+          {
+            "name": "경북 포항시 북구 기계면",
+            "trades": 2,
+            "qty": 60.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          }
+        ],
+        "떫은감": [
+          {
+            "name": "경북 포항시 북구 기계면",
+            "trades": 2,
+            "qty": 240.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          }
+        ],
+        "모과": [
+          {
+            "name": "경북 포항시 북구 죽도1동",
+            "trades": 2,
+            "qty": 80.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          }
+        ],
+        "감귤": [
+          {
+            "name": "제주특별자치도 제주시 삼도1동498∼502",
+            "trades": 3,
+            "qty": 2340.0,
+            "lat": 33.5097,
+            "lng": 126.5219,
+            "foreign": false
+          },
+          {
+            "name": "제주특별자치도 서귀포시 상효동",
+            "trades": 2,
+            "qty": 840.0,
+            "lat": 33.2541,
+            "lng": 126.56,
+            "foreign": false
+          }
+        ],
+        "토마토": [
+          {
+            "name": "경북 포항시 북구 기계면 지가리",
+            "trades": 4,
+            "qty": 245.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          }
+        ],
+        "딸기": [
+          {
+            "name": "경북 포항시 북구 죽도1동",
+            "trades": 4,
+            "qty": 136.5,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          },
+          {
+            "name": "경북 경주시 강동면  위덕대학교",
+            "trades": 3,
+            "qty": 90.0,
+            "lat": 35.8562,
+            "lng": 129.2247,
+            "foreign": false
+          },
+          {
+            "name": "경북 포항시 북구 흥해읍",
+            "trades": 2,
+            "qty": 7.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          }
+        ],
+        "호박": [
+          {
+            "name": "경북 포항시 북구 흥해읍",
+            "trades": 3,
+            "qty": 60.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          }
+        ],
+        "배추": [
+          {
+            "name": "경북 포항시 북구 죽장면",
+            "trades": 4,
+            "qty": 5086.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          },
+          {
+            "name": "경북 영양군 영양읍",
+            "trades": 2,
+            "qty": 256.0,
+            "lat": 36.6668,
+            "lng": 129.1125,
+            "foreign": false
+          },
+          {
+            "name": "경상북도 포항시",
+            "trades": 2,
+            "qty": 221.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          },
+          {
+            "name": "경북 포항시 북구 기계면 계전리",
+            "trades": 2,
+            "qty": 320.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          },
+          {
+            "name": "경북 영덕군 달산면",
+            "trades": 2,
+            "qty": 2419.0,
+            "lat": 36.4151,
+            "lng": 129.3657,
+            "foreign": false
+          },
+          {
+            "name": "강원특별자치도 평창군 용평면",
+            "trades": 1,
+            "qty": 2560.0,
+            "lat": 37.3709,
+            "lng": 128.3903,
+            "foreign": false
+          },
+          {
+            "name": "경북 영덕군 창수면 가산리",
+            "trades": 1,
+            "qty": 300.0,
+            "lat": 36.4151,
+            "lng": 129.3657,
+            "foreign": false
+          },
+          {
+            "name": "경북 영덕군 강구면",
+            "trades": 1,
+            "qty": 1240.0,
+            "lat": 36.4151,
+            "lng": 129.3657,
+            "foreign": false
+          },
+          {
+            "name": "경북 포항시 북구 흥해읍",
+            "trades": 1,
+            "qty": 7200.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          }
+        ],
+        "봄동배추": [
+          {
+            "name": "경북 영양군 영양읍",
+            "trades": 1,
+            "qty": 240.0,
+            "lat": 36.6668,
+            "lng": 129.1125,
+            "foreign": false
+          }
+        ],
+        "상추": [
+          {
+            "name": "경북 영양군 영양읍",
+            "trades": 1,
+            "qty": 48.0,
+            "lat": 36.6668,
+            "lng": 129.1125,
+            "foreign": false
+          },
+          {
+            "name": "경상북도 포항시",
+            "trades": 1,
+            "qty": 40.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          },
+          {
+            "name": "경북 포항시 남구 구룡포읍",
+            "trades": 1,
+            "qty": 8.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          },
+          {
+            "name": "경북 포항시 북구 흥해읍 곡강리",
+            "trades": 1,
+            "qty": 40.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          }
+        ],
+        "쌈추": [
+          {
+            "name": "경상북도 포항시",
+            "trades": 2,
+            "qty": 46.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          },
+          {
+            "name": "경북 영양군 영양읍",
+            "trades": 1,
+            "qty": 84.0,
+            "lat": 36.6668,
+            "lng": 129.1125,
+            "foreign": false
+          },
+          {
+            "name": "경북 포항시 남구 구룡포읍",
+            "trades": 1,
+            "qty": 16.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          },
+          {
+            "name": "경북 포항시 북구 흥해읍",
+            "trades": 1,
+            "qty": 500.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          }
+        ],
+        "무": [
+          {
+            "name": "제주특별자치도 제주시",
+            "trades": 4,
+            "qty": 4320.0,
+            "lat": 33.5097,
+            "lng": 126.5219,
+            "foreign": false
+          },
+          {
+            "name": "경북 포항시 북구 기계면",
+            "trades": 3,
+            "qty": 2504.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          },
+          {
+            "name": "경북 포항시 북구 죽장면",
+            "trades": 1,
+            "qty": 290.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          },
+          {
+            "name": "경북 포항시 북구 흥해읍",
+            "trades": 1,
+            "qty": 16000.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          }
+        ],
+        "풋고추": [
+          {
+            "name": "경북 영덕군 남정면",
+            "trades": 2,
+            "qty": 13.0,
+            "lat": 36.4151,
+            "lng": 129.3657,
+            "foreign": false
+          },
+          {
+            "name": "경북 포항시 북구 흥해읍",
+            "trades": 1,
+            "qty": 680.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          }
+        ],
+        "홍고추": [
+          {
+            "name": "경북 영덕군 영해면",
+            "trades": 2,
+            "qty": 5.0,
+            "lat": 36.4151,
+            "lng": 129.3657,
+            "foreign": false
+          },
+          {
+            "name": "경북 포항시 북구 흥해읍",
+            "trades": 1,
+            "qty": 100.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          }
+        ],
+        "브로콜리(녹색꽃양배추)": [
+          {
+            "name": "제주특별자치도 제주시",
+            "trades": 1,
+            "qty": 200.0,
+            "lat": 33.5097,
+            "lng": 126.5219,
+            "foreign": false
+          },
+          {
+            "name": "중국",
+            "trades": 1,
+            "qty": 40.0,
+            "lat": 35.8617,
+            "lng": 104.1954,
+            "foreign": true
+          }
+        ],
+        "비트(붉은사탕무우)": [
+          {
+            "name": "제주특별자치도 북제주군 한경면 고산리",
+            "trades": 1,
+            "qty": 100.0,
+            "lat": 33.489,
+            "lng": 126.4983,
+            "foreign": false
+          }
+        ],
+        "콜라비(순무양배추)": [
+          {
+            "name": "제주특별자치도 북제주군 한경면 고산리",
+            "trades": 7,
+            "qty": 629.0,
+            "lat": 33.489,
+            "lng": 126.4983,
+            "foreign": false
+          }
+        ],
+        "얼갈이배추": [
+          {
+            "name": "경북 포항시 남구 연일읍",
+            "trades": 1,
+            "qty": 20.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          }
+        ],
+        "시금치": [
+          {
+            "name": "경북 경주시 안강읍 산대리 우방타운",
+            "trades": 2,
+            "qty": 64.0,
+            "lat": 35.8562,
+            "lng": 129.2247,
+            "foreign": false
+          },
+          {
+            "name": "경북 영덕군 강구면",
+            "trades": 1,
+            "qty": 68.0,
+            "lat": 36.4151,
+            "lng": 129.3657,
+            "foreign": false
+          },
+          {
+            "name": "경상북도 포항시",
+            "trades": 1,
+            "qty": 16.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          },
+          {
+            "name": "경북 경주시 강동면 모서리",
+            "trades": 1,
+            "qty": 18.6,
+            "lat": 35.8562,
+            "lng": 129.2247,
+            "foreign": false
+          },
+          {
+            "name": "경북 포항시 북구 죽도1동",
+            "trades": 1,
+            "qty": 124.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          },
+          {
+            "name": "경북 포항시 남구 연일읍",
+            "trades": 1,
+            "qty": 43.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          }
+        ],
+        "방풍나물": [
+          {
+            "name": "경북 영덕군 병곡면",
+            "trades": 1,
+            "qty": 72.0,
+            "lat": 36.4151,
+            "lng": 129.3657,
+            "foreign": false
+          }
+        ],
+        "부추": [
+          {
+            "name": "경북 포항시 남구 연일읍",
+            "trades": 2,
+            "qty": 120.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          },
+          {
+            "name": "경북 포항시 남구 연일읍 괴정리",
+            "trades": 1,
+            "qty": 72.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          },
+          {
+            "name": "경북 포항시 북구 죽도1동",
+            "trades": 1,
+            "qty": 95.4,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          }
+        ],
+        "갓": [
+          {
+            "name": "경북 경주시 안강읍 산대리 우방타운",
+            "trades": 1,
+            "qty": 54.0,
+            "lat": 35.8562,
+            "lng": 129.2247,
+            "foreign": false
+          },
+          {
+            "name": "경북 포항시 남구 동해면",
+            "trades": 1,
+            "qty": 53.2,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          }
+        ],
+        "쪽파": [
+          {
+            "name": "경북 포항시 북구 송라면",
+            "trades": 2,
+            "qty": 275.9,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          },
+          {
+            "name": "경북 포항시 북구 죽도1동",
+            "trades": 1,
+            "qty": 45.5,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          },
+          {
+            "name": "경북 포항시 남구 동해면",
+            "trades": 1,
+            "qty": 184.5,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          },
+          {
+            "name": "경북 경주시 안강읍 산대1리",
+            "trades": 1,
+            "qty": 11.0,
+            "lat": 35.8562,
+            "lng": 129.2247,
+            "foreign": false
+          },
+          {
+            "name": "경북 포항시 북구 흥해읍",
+            "trades": 1,
+            "qty": 300.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          }
+        ],
+        "감자": [
+          {
+            "name": "경북 포항시 북구 흥해읍",
+            "trades": 1,
+            "qty": 14000.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          }
+        ],
+        "바나나": [
+          {
+            "name": "필리핀",
+            "trades": 1,
+            "qty": 364.0,
+            "lat": 12.8797,
+            "lng": 121.774,
+            "foreign": true
+          }
+        ],
+        "파인애플": [
+          {
+            "name": "필리핀",
+            "trades": 1,
+            "qty": 130.0,
+            "lat": 12.8797,
+            "lng": 121.774,
+            "foreign": true
+          }
+        ],
+        "레몬": [
+          {
+            "name": "필리핀",
+            "trades": 1,
+            "qty": 18.0,
+            "lat": 12.8797,
+            "lng": 121.774,
+            "foreign": true
+          }
+        ],
+        "자몽": [
+          {
+            "name": "필리핀",
+            "trades": 1,
+            "qty": 18.0,
+            "lat": 12.8797,
+            "lng": 121.774,
+            "foreign": true
+          }
+        ],
+        "망고": [
+          {
+            "name": "필리핀",
+            "trades": 1,
+            "qty": 5.0,
+            "lat": 12.8797,
+            "lng": 121.774,
+            "foreign": true
+          }
+        ],
+        "대파": [
+          {
+            "name": "경북 포항시 북구 흥해읍",
+            "trades": 3,
+            "qty": 18260.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          }
+        ],
+        "양파": [
+          {
+            "name": "경상북도 칠곡군",
+            "trades": 1,
+            "qty": 7435.0,
+            "lat": 35.9955,
+            "lng": 128.4016,
+            "foreign": false
+          }
+        ]
+      },
+      "price_change": {
+        "d1": {
+          "amount": 95.3,
+          "qty": 116.7
+        },
+        "w1": {
+          "amount": 20.5,
+          "qty": 75.4
+        },
+        "m1": {
+          "amount": -26.1,
+          "qty": -25.0
         }
       }
     },
@@ -207185,904 +207185,6 @@
       }
     },
     {
-      "corp": "대경사과원협포항(공)",
-      "market": "포항",
-      "market_code": "370101",
-      "lat": 36.019,
-      "lng": 129.365,
-      "trades": 199,
-      "total_qty": 36585.75,
-      "total_amount": 108509900,
-      "products": [
-        {
-          "name": "딸기",
-          "trades": 45,
-          "qty": 1891.75,
-          "amount": 24801400,
-          "avg_price_kg": 10134,
-          "price_change": {
-            "d1": -18.9,
-            "w1": -45.5,
-            "m1": -70.8
-          }
-        },
-        {
-          "name": "사과",
-          "trades": 38,
-          "qty": 7910.0,
-          "amount": 27330500,
-          "avg_price_kg": 3249,
-          "price_change": {
-            "d1": -0.3,
-            "w1": 4.3,
-            "m1": 2.4
-          }
-        },
-        {
-          "name": "감귤",
-          "trades": 28,
-          "qty": 11130.0,
-          "amount": 17348100,
-          "avg_price_kg": 1476,
-          "price_change": {
-            "d1": -15.7,
-            "w1": -25.7,
-            "m1": -9.8
-          }
-        },
-        {
-          "name": "토마토",
-          "trades": 18,
-          "qty": 1965.0,
-          "amount": 3627600,
-          "avg_price_kg": 1469,
-          "price_change": {
-            "d1": -12.8,
-            "w1": -12.0,
-            "m1": -54.9
-          }
-        },
-        {
-          "name": "배",
-          "trades": 16,
-          "qty": 3000.0,
-          "amount": 8817400,
-          "avg_price_kg": 2479,
-          "price_change": {
-            "d1": -30.3,
-            "w1": -13.7,
-            "m1": 12.0
-          }
-        },
-        {
-          "name": "포도",
-          "trades": 10,
-          "qty": 1982.0,
-          "amount": 6458200,
-          "avg_price_kg": 3555,
-          "price_change": {
-            "d1": 16.9,
-            "w1": 18.9,
-            "m1": -7.0
-          }
-        },
-        {
-          "name": "고구마",
-          "trades": 8,
-          "qty": 4660.0,
-          "amount": 7720400,
-          "avg_price_kg": 1402,
-          "price_change": {
-            "d1": -43.9,
-            "m1": 24.6
-          }
-        },
-        {
-          "name": "떫은감",
-          "trades": 5,
-          "qty": 641.0,
-          "amount": 1328800,
-          "avg_price_kg": 1819,
-          "price_change": {
-            "d1": 14.5,
-            "w1": 44.7,
-            "m1": 10.8
-          }
-        },
-        {
-          "name": "수박",
-          "trades": 5,
-          "qty": 480.0,
-          "amount": 924500,
-          "avg_price_kg": 1865,
-          "price_change": {
-            "w1": 7.7
-          }
-        },
-        {
-          "name": "방울토마토",
-          "trades": 4,
-          "qty": 327.0,
-          "amount": 2011900,
-          "avg_price_kg": 6195,
-          "price_change": {
-            "d1": 19.1,
-            "w1": -3.3,
-            "m1": 25.0
-          }
-        },
-        {
-          "name": "바나나",
-          "trades": 4,
-          "qty": 1157.0,
-          "amount": 1874000,
-          "avg_price_kg": 1808,
-          "price_change": {
-            "d1": -8.4,
-            "w1": 4.0,
-            "m1": -4.7
-          }
-        },
-        {
-          "name": "참다래(키위)",
-          "trades": 3,
-          "qty": 110.0,
-          "amount": 992000,
-          "avg_price_kg": 8667,
-          "price_change": {
-            "d1": 188.9,
-            "w1": -5.8,
-            "m1": 72.5
-          }
-        },
-        {
-          "name": "단감",
-          "trades": 2,
-          "qty": 120.0,
-          "amount": 138400,
-          "avg_price_kg": 1174,
-          "price_change": {
-            "d1": -41.2,
-            "w1": -38.4,
-            "m1": -22.9
-          }
-        },
-        {
-          "name": "배추",
-          "trades": 2,
-          "qty": 120.0,
-          "amount": 29700,
-          "avg_price_kg": 255
-        },
-        {
-          "name": "파인애플",
-          "trades": 2,
-          "qty": 110.0,
-          "amount": 320000,
-          "avg_price_kg": 2750,
-          "price_change": {
-            "d1": 0.0,
-            "w1": -11.3,
-            "m1": -32.9
-          }
-        },
-        {
-          "name": "망고",
-          "trades": 2,
-          "qty": 40.0,
-          "amount": 465000,
-          "avg_price_kg": 11633,
-          "price_change": {
-            "w1": -22.4
-          }
-        },
-        {
-          "name": "멜론",
-          "trades": 1,
-          "qty": 168.0,
-          "amount": 588000,
-          "avg_price_kg": 3500,
-          "price_change": {
-            "m1": 7.2
-          }
-        },
-        {
-          "name": "레몬",
-          "trades": 1,
-          "qty": 450.0,
-          "amount": 1050000,
-          "avg_price_kg": 2333,
-          "price_change": {
-            "w1": -6.7,
-            "m1": 68.0
-          }
-        },
-        {
-          "name": "오렌지",
-          "trades": 1,
-          "qty": 34.0,
-          "amount": 150000,
-          "avg_price_kg": 4412,
-          "price_change": {
-            "w1": 21.0,
-            "m1": 25.0
-          }
-        },
-        {
-          "name": "석류",
-          "trades": 1,
-          "qty": 10.0,
-          "amount": 104000,
-          "avg_price_kg": 10400,
-          "price_change": {
-            "w1": 0.0,
-            "m1": -1.9
-          }
-        },
-        {
-          "name": "체리",
-          "trades": 1,
-          "qty": 50.0,
-          "amount": 1080000,
-          "avg_price_kg": 21600,
-          "price_change": {
-            "w1": 17.3
-          }
-        },
-        {
-          "name": "용과",
-          "trades": 1,
-          "qty": 50.0,
-          "amount": 180000,
-          "avg_price_kg": 3600
-        },
-        {
-          "name": "기타식품",
-          "trades": 1,
-          "qty": 180.0,
-          "amount": 1170000,
-          "avg_price_kg": 6500,
-          "price_change": {
-            "d1": 28.5
-          }
-        }
-      ],
-      "origins": [
-        {
-          "name": "경북 포항시 북구 흥해읍",
-          "trades": 31,
-          "qty": 9320.25,
-          "amount": 30096000
-        },
-        {
-          "name": "제주특별자치도 서귀포시 서귀동",
-          "trades": 14,
-          "qty": 6995.0,
-          "amount": 11417400
-        },
-        {
-          "name": "경북 포항시 북구 기계면 지가리",
-          "trades": 11,
-          "qty": 1690.0,
-          "amount": 7871000
-        },
-        {
-          "name": "경북 경주시 건천읍",
-          "trades": 10,
-          "qty": 98.5,
-          "amount": 1155300
-        },
-        {
-          "name": "경북 경주시 강동면  위덕대학교",
-          "trades": 9,
-          "qty": 1385.0,
-          "amount": 2679500
-        },
-        {
-          "name": "뉴질랜드",
-          "trades": 9,
-          "qty": 305.0,
-          "amount": 3045000
-        },
-        {
-          "name": "대구광역시",
-          "trades": 8,
-          "qty": 840.0,
-          "amount": 1619000
-        },
-        {
-          "name": "경북 영천시 금호읍 교대리 금호우방타운",
-          "trades": 8,
-          "qty": 975.0,
-          "amount": 3642000
-        },
-        {
-          "name": "경북 포항시 북구 죽도동",
-          "trades": 8,
-          "qty": 690.0,
-          "amount": 1110700
-        },
-        {
-          "name": "경북 경주시 효현동",
-          "trades": 8,
-          "qty": 1117.0,
-          "amount": 15851900
-        },
-        {
-          "name": "전북특별자치도 김제시 김제우체국사서함",
-          "trades": 7,
-          "qty": 2160.0,
-          "amount": 2720400
-        },
-        {
-          "name": "제주특별자치도 서귀포시",
-          "trades": 7,
-          "qty": 3300.0,
-          "amount": 4361700
-        },
-        {
-          "name": "경북 포항시 남구 장기면",
-          "trades": 7,
-          "qty": 72.0,
-          "amount": 648400
-        },
-        {
-          "name": "경북 영덕군 지품면",
-          "trades": 6,
-          "qty": 400.0,
-          "amount": 1090200
-        },
-        {
-          "name": "경상북도 포항시",
-          "trades": 6,
-          "qty": 422.0,
-          "amount": 2077900
-        },
-        {
-          "name": "경북 영천시 임고면",
-          "trades": 6,
-          "qty": 132.0,
-          "amount": 1405000
-        },
-        {
-          "name": "필리핀",
-          "trades": 6,
-          "qty": 1267.0,
-          "amount": 2194000
-        },
-        {
-          "name": "경북 영천시 화남면",
-          "trades": 5,
-          "qty": 378.0,
-          "amount": 1178600
-        },
-        {
-          "name": "경북 경산시 하양읍 금락1리",
-          "trades": 5,
-          "qty": 305.0,
-          "amount": 522600
-        },
-        {
-          "name": "경북 포항시 북구 기북면",
-          "trades": 4,
-          "qty": 550.0,
-          "amount": 2520500
-        },
-        {
-          "name": "경북 경주시 양북면",
-          "trades": 4,
-          "qty": 225.0,
-          "amount": 392200
-        },
-        {
-          "name": "경상북도 영양군",
-          "trades": 3,
-          "qty": 795.0,
-          "amount": 2191400
-        },
-        {
-          "name": "경북 영덕군 남정면",
-          "trades": 3,
-          "qty": 388.0,
-          "amount": 1255600
-        },
-        {
-          "name": "경북 경주시 현곡면",
-          "trades": 3,
-          "qty": 267.0,
-          "amount": 1545900
-        },
-        {
-          "name": "경북 포항시 북구 기계면",
-          "trades": 3,
-          "qty": 75.0,
-          "amount": 105500
-        },
-        {
-          "name": "충남 천안시 동남구 천안우체국사서함",
-          "trades": 2,
-          "qty": 1080.0,
-          "amount": 2887900
-        },
-        {
-          "name": "경북 포항시 북구 송라면",
-          "trades": 2,
-          "qty": 120.0,
-          "amount": 29700
-        },
-        {
-          "name": "경북 김천시 김천우체국사서함",
-          "trades": 1,
-          "qty": 416.0,
-          "amount": 936600
-        },
-        {
-          "name": "경북 경주시 현곡면 금장4리 삼성강변타운",
-          "trades": 1,
-          "qty": 200.0,
-          "amount": 320000
-        },
-        {
-          "name": "전남광주통합특별시 곡성군 곡성읍",
-          "trades": 1,
-          "qty": 168.0,
-          "amount": 588000
-        },
-        {
-          "name": "칠레",
-          "trades": 1,
-          "qty": 450.0,
-          "amount": 1050000
-        }
-      ],
-      "product_origins": {
-        "고구마": [
-          {
-            "name": "전북특별자치도 김제시 김제우체국사서함",
-            "trades": 7,
-            "qty": 2160.0,
-            "lat": 35.8034,
-            "lng": 126.8809,
-            "foreign": false
-          },
-          {
-            "name": "경북 포항시 북구 흥해읍",
-            "trades": 1,
-            "qty": 2500.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          }
-        ],
-        "감귤": [
-          {
-            "name": "제주특별자치도 서귀포시 서귀동",
-            "trades": 14,
-            "qty": 6995.0,
-            "lat": 33.2541,
-            "lng": 126.56,
-            "foreign": false
-          },
-          {
-            "name": "제주특별자치도 서귀포시",
-            "trades": 7,
-            "qty": 3300.0,
-            "lat": 33.2541,
-            "lng": 126.56,
-            "foreign": false
-          },
-          {
-            "name": "대구광역시",
-            "trades": 7,
-            "qty": 835.0,
-            "lat": 35.8714,
-            "lng": 128.6014,
-            "foreign": false
-          }
-        ],
-        "사과": [
-          {
-            "name": "경북 포항시 북구 기계면 지가리",
-            "trades": 11,
-            "qty": 1690.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          },
-          {
-            "name": "경북 포항시 북구 흥해읍",
-            "trades": 9,
-            "qty": 4450.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          },
-          {
-            "name": "경북 포항시 북구 죽도동",
-            "trades": 6,
-            "qty": 570.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          },
-          {
-            "name": "경상북도 포항시",
-            "trades": 5,
-            "qty": 400.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          },
-          {
-            "name": "경북 포항시 북구 기북면",
-            "trades": 4,
-            "qty": 550.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          },
-          {
-            "name": "경북 영덕군 지품면",
-            "trades": 3,
-            "qty": 250.0,
-            "lat": 36.4151,
-            "lng": 129.3657,
-            "foreign": false
-          }
-        ],
-        "배": [
-          {
-            "name": "경북 영천시 금호읍 교대리 금호우방타운",
-            "trades": 8,
-            "qty": 975.0,
-            "lat": 35.9732,
-            "lng": 128.9382,
-            "foreign": false
-          },
-          {
-            "name": "경상북도 영양군",
-            "trades": 3,
-            "qty": 795.0,
-            "lat": 36.6668,
-            "lng": 129.1125,
-            "foreign": false
-          },
-          {
-            "name": "경북 영덕군 지품면",
-            "trades": 3,
-            "qty": 150.0,
-            "lat": 36.4151,
-            "lng": 129.3657,
-            "foreign": false
-          },
-          {
-            "name": "충남 천안시 동남구 천안우체국사서함",
-            "trades": 2,
-            "qty": 1080.0,
-            "lat": 36.8151,
-            "lng": 127.1139,
-            "foreign": false
-          }
-        ],
-        "포도": [
-          {
-            "name": "경북 영천시 화남면",
-            "trades": 5,
-            "qty": 378.0,
-            "lat": 35.9732,
-            "lng": 128.9382,
-            "foreign": false
-          },
-          {
-            "name": "경북 영덕군 남정면",
-            "trades": 3,
-            "qty": 388.0,
-            "lat": 36.4151,
-            "lng": 129.3657,
-            "foreign": false
-          },
-          {
-            "name": "경북 포항시 북구 흥해읍",
-            "trades": 1,
-            "qty": 1200.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          },
-          {
-            "name": "뉴질랜드",
-            "trades": 1,
-            "qty": 16.0,
-            "lat": -40.9006,
-            "lng": 174.886,
-            "foreign": true
-          }
-        ],
-        "단감": [
-          {
-            "name": "경북 포항시 북구 죽도동",
-            "trades": 2,
-            "qty": 120.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          }
-        ],
-        "떫은감": [
-          {
-            "name": "경북 경주시 양북면",
-            "trades": 4,
-            "qty": 225.0,
-            "lat": 35.8562,
-            "lng": 129.2247,
-            "foreign": false
-          },
-          {
-            "name": "경북 김천시 김천우체국사서함",
-            "trades": 1,
-            "qty": 416.0,
-            "lat": 36.1398,
-            "lng": 128.1134,
-            "foreign": false
-          }
-        ],
-        "수박": [
-          {
-            "name": "경북 포항시 북구 흥해읍",
-            "trades": 5,
-            "qty": 480.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          }
-        ],
-        "토마토": [
-          {
-            "name": "경북 경주시 강동면  위덕대학교",
-            "trades": 9,
-            "qty": 1385.0,
-            "lat": 35.8562,
-            "lng": 129.2247,
-            "foreign": false
-          },
-          {
-            "name": "경북 경산시 하양읍 금락1리",
-            "trades": 5,
-            "qty": 305.0,
-            "lat": 35.8251,
-            "lng": 128.7414,
-            "foreign": false
-          },
-          {
-            "name": "경북 포항시 북구 기계면",
-            "trades": 3,
-            "qty": 75.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          },
-          {
-            "name": "경북 경주시 현곡면 금장4리 삼성강변타운",
-            "trades": 1,
-            "qty": 200.0,
-            "lat": 35.8562,
-            "lng": 129.2247,
-            "foreign": false
-          }
-        ],
-        "딸기": [
-          {
-            "name": "경북 포항시 북구 흥해읍",
-            "trades": 13,
-            "qty": 450.25,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          },
-          {
-            "name": "경북 경주시 건천읍",
-            "trades": 10,
-            "qty": 98.5,
-            "lat": 35.8562,
-            "lng": 129.2247,
-            "foreign": false
-          },
-          {
-            "name": "경북 경주시 효현동",
-            "trades": 8,
-            "qty": 1117.0,
-            "lat": 35.8562,
-            "lng": 129.2247,
-            "foreign": false
-          },
-          {
-            "name": "경북 포항시 남구 장기면",
-            "trades": 7,
-            "qty": 72.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          },
-          {
-            "name": "경북 영천시 임고면",
-            "trades": 6,
-            "qty": 132.0,
-            "lat": 35.9732,
-            "lng": 128.9382,
-            "foreign": false
-          },
-          {
-            "name": "경상북도 포항시",
-            "trades": 1,
-            "qty": 22.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          }
-        ],
-        "방울토마토": [
-          {
-            "name": "경북 경주시 현곡면",
-            "trades": 3,
-            "qty": 267.0,
-            "lat": 35.8562,
-            "lng": 129.2247,
-            "foreign": false
-          },
-          {
-            "name": "경북 포항시 북구 흥해읍",
-            "trades": 1,
-            "qty": 60.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          }
-        ],
-        "배추": [
-          {
-            "name": "경북 포항시 북구 송라면",
-            "trades": 2,
-            "qty": 120.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          }
-        ],
-        "멜론": [
-          {
-            "name": "전남광주통합특별시 곡성군 곡성읍",
-            "trades": 1,
-            "qty": 168.0,
-            "lat": 35.2818,
-            "lng": 127.2923,
-            "foreign": false
-          }
-        ],
-        "참다래(키위)": [
-          {
-            "name": "뉴질랜드",
-            "trades": 2,
-            "qty": 105.0,
-            "lat": -40.9006,
-            "lng": 174.886,
-            "foreign": true
-          },
-          {
-            "name": "대구광역시",
-            "trades": 1,
-            "qty": 5.0,
-            "lat": 35.8714,
-            "lng": 128.6014,
-            "foreign": false
-          }
-        ],
-        "바나나": [
-          {
-            "name": "필리핀",
-            "trades": 4,
-            "qty": 1157.0,
-            "lat": 12.8797,
-            "lng": 121.774,
-            "foreign": true
-          }
-        ],
-        "파인애플": [
-          {
-            "name": "필리핀",
-            "trades": 2,
-            "qty": 110.0,
-            "lat": 12.8797,
-            "lng": 121.774,
-            "foreign": true
-          }
-        ],
-        "레몬": [
-          {
-            "name": "칠레",
-            "trades": 1,
-            "qty": 450.0,
-            "lat": -35.6751,
-            "lng": -71.543,
-            "foreign": true
-          }
-        ],
-        "오렌지": [
-          {
-            "name": "뉴질랜드",
-            "trades": 1,
-            "qty": 34.0,
-            "lat": -40.9006,
-            "lng": 174.886,
-            "foreign": true
-          }
-        ],
-        "석류": [
-          {
-            "name": "뉴질랜드",
-            "trades": 1,
-            "qty": 10.0,
-            "lat": -40.9006,
-            "lng": 174.886,
-            "foreign": true
-          }
-        ],
-        "망고": [
-          {
-            "name": "뉴질랜드",
-            "trades": 2,
-            "qty": 40.0,
-            "lat": -40.9006,
-            "lng": 174.886,
-            "foreign": true
-          }
-        ],
-        "체리": [
-          {
-            "name": "뉴질랜드",
-            "trades": 1,
-            "qty": 50.0,
-            "lat": -40.9006,
-            "lng": 174.886,
-            "foreign": true
-          }
-        ],
-        "용과": [
-          {
-            "name": "뉴질랜드",
-            "trades": 1,
-            "qty": 50.0,
-            "lat": -40.9006,
-            "lng": 174.886,
-            "foreign": true
-          }
-        ],
-        "기타식품": [
-          {
-            "name": "경북 포항시 북구 흥해읍",
-            "trades": 1,
-            "qty": 180.0,
-            "lat": 36.019,
-            "lng": 129.3435,
-            "foreign": false
-          }
-        ]
-      },
-      "price_change": {
-        "d1": {
-          "amount": -29.7,
-          "qty": -38.0
-        },
-        "w1": {
-          "amount": 42.1,
-          "qty": 56.5
-        },
-        "m1": {
-          "amount": -7.6,
-          "qty": -28.9
-        }
-      }
-    },
-    {
       "corp": "천안농협(공)",
       "market": "천안",
       "market_code": "340101",
@@ -210016,6 +209118,904 @@
         "m1": {
           "amount": 23.4,
           "qty": -34.7
+        }
+      }
+    },
+    {
+      "corp": "대경사과원협포항(공)",
+      "market": "포항",
+      "market_code": "370101",
+      "lat": 36.019,
+      "lng": 129.365,
+      "trades": 199,
+      "total_qty": 36585.75,
+      "total_amount": 108509900,
+      "products": [
+        {
+          "name": "딸기",
+          "trades": 45,
+          "qty": 1891.75,
+          "amount": 24801400,
+          "avg_price_kg": 10134,
+          "price_change": {
+            "d1": -18.9,
+            "w1": -45.5,
+            "m1": -70.8
+          }
+        },
+        {
+          "name": "사과",
+          "trades": 38,
+          "qty": 7910.0,
+          "amount": 27330500,
+          "avg_price_kg": 3249,
+          "price_change": {
+            "d1": -0.3,
+            "w1": 4.3,
+            "m1": 2.4
+          }
+        },
+        {
+          "name": "감귤",
+          "trades": 28,
+          "qty": 11130.0,
+          "amount": 17348100,
+          "avg_price_kg": 1476,
+          "price_change": {
+            "d1": -15.7,
+            "w1": -25.7,
+            "m1": -9.8
+          }
+        },
+        {
+          "name": "토마토",
+          "trades": 18,
+          "qty": 1965.0,
+          "amount": 3627600,
+          "avg_price_kg": 1469,
+          "price_change": {
+            "d1": -12.8,
+            "w1": -12.0,
+            "m1": -54.9
+          }
+        },
+        {
+          "name": "배",
+          "trades": 16,
+          "qty": 3000.0,
+          "amount": 8817400,
+          "avg_price_kg": 2479,
+          "price_change": {
+            "d1": -30.3,
+            "w1": -13.7,
+            "m1": 12.0
+          }
+        },
+        {
+          "name": "포도",
+          "trades": 10,
+          "qty": 1982.0,
+          "amount": 6458200,
+          "avg_price_kg": 3555,
+          "price_change": {
+            "d1": 16.9,
+            "w1": 18.9,
+            "m1": -7.0
+          }
+        },
+        {
+          "name": "고구마",
+          "trades": 8,
+          "qty": 4660.0,
+          "amount": 7720400,
+          "avg_price_kg": 1402,
+          "price_change": {
+            "d1": -43.9,
+            "m1": 24.6
+          }
+        },
+        {
+          "name": "떫은감",
+          "trades": 5,
+          "qty": 641.0,
+          "amount": 1328800,
+          "avg_price_kg": 1819,
+          "price_change": {
+            "d1": 14.5,
+            "w1": 44.7,
+            "m1": 10.8
+          }
+        },
+        {
+          "name": "수박",
+          "trades": 5,
+          "qty": 480.0,
+          "amount": 924500,
+          "avg_price_kg": 1865,
+          "price_change": {
+            "w1": 7.7
+          }
+        },
+        {
+          "name": "방울토마토",
+          "trades": 4,
+          "qty": 327.0,
+          "amount": 2011900,
+          "avg_price_kg": 6195,
+          "price_change": {
+            "d1": 19.1,
+            "w1": -3.3,
+            "m1": 25.0
+          }
+        },
+        {
+          "name": "바나나",
+          "trades": 4,
+          "qty": 1157.0,
+          "amount": 1874000,
+          "avg_price_kg": 1808,
+          "price_change": {
+            "d1": -8.4,
+            "w1": 4.0,
+            "m1": -4.7
+          }
+        },
+        {
+          "name": "참다래(키위)",
+          "trades": 3,
+          "qty": 110.0,
+          "amount": 992000,
+          "avg_price_kg": 8667,
+          "price_change": {
+            "d1": 188.9,
+            "w1": -5.8,
+            "m1": 72.5
+          }
+        },
+        {
+          "name": "단감",
+          "trades": 2,
+          "qty": 120.0,
+          "amount": 138400,
+          "avg_price_kg": 1174,
+          "price_change": {
+            "d1": -41.2,
+            "w1": -38.4,
+            "m1": -22.9
+          }
+        },
+        {
+          "name": "배추",
+          "trades": 2,
+          "qty": 120.0,
+          "amount": 29700,
+          "avg_price_kg": 255
+        },
+        {
+          "name": "파인애플",
+          "trades": 2,
+          "qty": 110.0,
+          "amount": 320000,
+          "avg_price_kg": 2750,
+          "price_change": {
+            "d1": 0.0,
+            "w1": -11.3,
+            "m1": -32.9
+          }
+        },
+        {
+          "name": "망고",
+          "trades": 2,
+          "qty": 40.0,
+          "amount": 465000,
+          "avg_price_kg": 11633,
+          "price_change": {
+            "w1": -22.4
+          }
+        },
+        {
+          "name": "멜론",
+          "trades": 1,
+          "qty": 168.0,
+          "amount": 588000,
+          "avg_price_kg": 3500,
+          "price_change": {
+            "m1": 7.2
+          }
+        },
+        {
+          "name": "레몬",
+          "trades": 1,
+          "qty": 450.0,
+          "amount": 1050000,
+          "avg_price_kg": 2333,
+          "price_change": {
+            "w1": -6.7,
+            "m1": 68.0
+          }
+        },
+        {
+          "name": "오렌지",
+          "trades": 1,
+          "qty": 34.0,
+          "amount": 150000,
+          "avg_price_kg": 4412,
+          "price_change": {
+            "w1": 21.0,
+            "m1": 25.0
+          }
+        },
+        {
+          "name": "석류",
+          "trades": 1,
+          "qty": 10.0,
+          "amount": 104000,
+          "avg_price_kg": 10400,
+          "price_change": {
+            "w1": 0.0,
+            "m1": -1.9
+          }
+        },
+        {
+          "name": "체리",
+          "trades": 1,
+          "qty": 50.0,
+          "amount": 1080000,
+          "avg_price_kg": 21600,
+          "price_change": {
+            "w1": 17.3
+          }
+        },
+        {
+          "name": "용과",
+          "trades": 1,
+          "qty": 50.0,
+          "amount": 180000,
+          "avg_price_kg": 3600
+        },
+        {
+          "name": "기타식품",
+          "trades": 1,
+          "qty": 180.0,
+          "amount": 1170000,
+          "avg_price_kg": 6500,
+          "price_change": {
+            "d1": 28.5
+          }
+        }
+      ],
+      "origins": [
+        {
+          "name": "경북 포항시 북구 흥해읍",
+          "trades": 31,
+          "qty": 9320.25,
+          "amount": 30096000
+        },
+        {
+          "name": "제주특별자치도 서귀포시 서귀동",
+          "trades": 14,
+          "qty": 6995.0,
+          "amount": 11417400
+        },
+        {
+          "name": "경북 포항시 북구 기계면 지가리",
+          "trades": 11,
+          "qty": 1690.0,
+          "amount": 7871000
+        },
+        {
+          "name": "경북 경주시 건천읍",
+          "trades": 10,
+          "qty": 98.5,
+          "amount": 1155300
+        },
+        {
+          "name": "경북 경주시 강동면  위덕대학교",
+          "trades": 9,
+          "qty": 1385.0,
+          "amount": 2679500
+        },
+        {
+          "name": "뉴질랜드",
+          "trades": 9,
+          "qty": 305.0,
+          "amount": 3045000
+        },
+        {
+          "name": "대구광역시",
+          "trades": 8,
+          "qty": 840.0,
+          "amount": 1619000
+        },
+        {
+          "name": "경북 영천시 금호읍 교대리 금호우방타운",
+          "trades": 8,
+          "qty": 975.0,
+          "amount": 3642000
+        },
+        {
+          "name": "경북 포항시 북구 죽도동",
+          "trades": 8,
+          "qty": 690.0,
+          "amount": 1110700
+        },
+        {
+          "name": "경북 경주시 효현동",
+          "trades": 8,
+          "qty": 1117.0,
+          "amount": 15851900
+        },
+        {
+          "name": "전북특별자치도 김제시 김제우체국사서함",
+          "trades": 7,
+          "qty": 2160.0,
+          "amount": 2720400
+        },
+        {
+          "name": "제주특별자치도 서귀포시",
+          "trades": 7,
+          "qty": 3300.0,
+          "amount": 4361700
+        },
+        {
+          "name": "경북 포항시 남구 장기면",
+          "trades": 7,
+          "qty": 72.0,
+          "amount": 648400
+        },
+        {
+          "name": "경북 영덕군 지품면",
+          "trades": 6,
+          "qty": 400.0,
+          "amount": 1090200
+        },
+        {
+          "name": "경상북도 포항시",
+          "trades": 6,
+          "qty": 422.0,
+          "amount": 2077900
+        },
+        {
+          "name": "경북 영천시 임고면",
+          "trades": 6,
+          "qty": 132.0,
+          "amount": 1405000
+        },
+        {
+          "name": "필리핀",
+          "trades": 6,
+          "qty": 1267.0,
+          "amount": 2194000
+        },
+        {
+          "name": "경북 영천시 화남면",
+          "trades": 5,
+          "qty": 378.0,
+          "amount": 1178600
+        },
+        {
+          "name": "경북 경산시 하양읍 금락1리",
+          "trades": 5,
+          "qty": 305.0,
+          "amount": 522600
+        },
+        {
+          "name": "경북 포항시 북구 기북면",
+          "trades": 4,
+          "qty": 550.0,
+          "amount": 2520500
+        },
+        {
+          "name": "경북 경주시 양북면",
+          "trades": 4,
+          "qty": 225.0,
+          "amount": 392200
+        },
+        {
+          "name": "경상북도 영양군",
+          "trades": 3,
+          "qty": 795.0,
+          "amount": 2191400
+        },
+        {
+          "name": "경북 영덕군 남정면",
+          "trades": 3,
+          "qty": 388.0,
+          "amount": 1255600
+        },
+        {
+          "name": "경북 경주시 현곡면",
+          "trades": 3,
+          "qty": 267.0,
+          "amount": 1545900
+        },
+        {
+          "name": "경북 포항시 북구 기계면",
+          "trades": 3,
+          "qty": 75.0,
+          "amount": 105500
+        },
+        {
+          "name": "충남 천안시 동남구 천안우체국사서함",
+          "trades": 2,
+          "qty": 1080.0,
+          "amount": 2887900
+        },
+        {
+          "name": "경북 포항시 북구 송라면",
+          "trades": 2,
+          "qty": 120.0,
+          "amount": 29700
+        },
+        {
+          "name": "경북 김천시 김천우체국사서함",
+          "trades": 1,
+          "qty": 416.0,
+          "amount": 936600
+        },
+        {
+          "name": "경북 경주시 현곡면 금장4리 삼성강변타운",
+          "trades": 1,
+          "qty": 200.0,
+          "amount": 320000
+        },
+        {
+          "name": "전남광주통합특별시 곡성군 곡성읍",
+          "trades": 1,
+          "qty": 168.0,
+          "amount": 588000
+        },
+        {
+          "name": "칠레",
+          "trades": 1,
+          "qty": 450.0,
+          "amount": 1050000
+        }
+      ],
+      "product_origins": {
+        "고구마": [
+          {
+            "name": "전북특별자치도 김제시 김제우체국사서함",
+            "trades": 7,
+            "qty": 2160.0,
+            "lat": 35.8034,
+            "lng": 126.8809,
+            "foreign": false
+          },
+          {
+            "name": "경북 포항시 북구 흥해읍",
+            "trades": 1,
+            "qty": 2500.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          }
+        ],
+        "감귤": [
+          {
+            "name": "제주특별자치도 서귀포시 서귀동",
+            "trades": 14,
+            "qty": 6995.0,
+            "lat": 33.2541,
+            "lng": 126.56,
+            "foreign": false
+          },
+          {
+            "name": "제주특별자치도 서귀포시",
+            "trades": 7,
+            "qty": 3300.0,
+            "lat": 33.2541,
+            "lng": 126.56,
+            "foreign": false
+          },
+          {
+            "name": "대구광역시",
+            "trades": 7,
+            "qty": 835.0,
+            "lat": 35.8714,
+            "lng": 128.6014,
+            "foreign": false
+          }
+        ],
+        "사과": [
+          {
+            "name": "경북 포항시 북구 기계면 지가리",
+            "trades": 11,
+            "qty": 1690.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          },
+          {
+            "name": "경북 포항시 북구 흥해읍",
+            "trades": 9,
+            "qty": 4450.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          },
+          {
+            "name": "경북 포항시 북구 죽도동",
+            "trades": 6,
+            "qty": 570.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          },
+          {
+            "name": "경상북도 포항시",
+            "trades": 5,
+            "qty": 400.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          },
+          {
+            "name": "경북 포항시 북구 기북면",
+            "trades": 4,
+            "qty": 550.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          },
+          {
+            "name": "경북 영덕군 지품면",
+            "trades": 3,
+            "qty": 250.0,
+            "lat": 36.4151,
+            "lng": 129.3657,
+            "foreign": false
+          }
+        ],
+        "배": [
+          {
+            "name": "경북 영천시 금호읍 교대리 금호우방타운",
+            "trades": 8,
+            "qty": 975.0,
+            "lat": 35.9732,
+            "lng": 128.9382,
+            "foreign": false
+          },
+          {
+            "name": "경상북도 영양군",
+            "trades": 3,
+            "qty": 795.0,
+            "lat": 36.6668,
+            "lng": 129.1125,
+            "foreign": false
+          },
+          {
+            "name": "경북 영덕군 지품면",
+            "trades": 3,
+            "qty": 150.0,
+            "lat": 36.4151,
+            "lng": 129.3657,
+            "foreign": false
+          },
+          {
+            "name": "충남 천안시 동남구 천안우체국사서함",
+            "trades": 2,
+            "qty": 1080.0,
+            "lat": 36.8151,
+            "lng": 127.1139,
+            "foreign": false
+          }
+        ],
+        "포도": [
+          {
+            "name": "경북 영천시 화남면",
+            "trades": 5,
+            "qty": 378.0,
+            "lat": 35.9732,
+            "lng": 128.9382,
+            "foreign": false
+          },
+          {
+            "name": "경북 영덕군 남정면",
+            "trades": 3,
+            "qty": 388.0,
+            "lat": 36.4151,
+            "lng": 129.3657,
+            "foreign": false
+          },
+          {
+            "name": "경북 포항시 북구 흥해읍",
+            "trades": 1,
+            "qty": 1200.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          },
+          {
+            "name": "뉴질랜드",
+            "trades": 1,
+            "qty": 16.0,
+            "lat": -40.9006,
+            "lng": 174.886,
+            "foreign": true
+          }
+        ],
+        "단감": [
+          {
+            "name": "경북 포항시 북구 죽도동",
+            "trades": 2,
+            "qty": 120.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          }
+        ],
+        "떫은감": [
+          {
+            "name": "경북 경주시 양북면",
+            "trades": 4,
+            "qty": 225.0,
+            "lat": 35.8562,
+            "lng": 129.2247,
+            "foreign": false
+          },
+          {
+            "name": "경북 김천시 김천우체국사서함",
+            "trades": 1,
+            "qty": 416.0,
+            "lat": 36.1398,
+            "lng": 128.1134,
+            "foreign": false
+          }
+        ],
+        "수박": [
+          {
+            "name": "경북 포항시 북구 흥해읍",
+            "trades": 5,
+            "qty": 480.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          }
+        ],
+        "토마토": [
+          {
+            "name": "경북 경주시 강동면  위덕대학교",
+            "trades": 9,
+            "qty": 1385.0,
+            "lat": 35.8562,
+            "lng": 129.2247,
+            "foreign": false
+          },
+          {
+            "name": "경북 경산시 하양읍 금락1리",
+            "trades": 5,
+            "qty": 305.0,
+            "lat": 35.8251,
+            "lng": 128.7414,
+            "foreign": false
+          },
+          {
+            "name": "경북 포항시 북구 기계면",
+            "trades": 3,
+            "qty": 75.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          },
+          {
+            "name": "경북 경주시 현곡면 금장4리 삼성강변타운",
+            "trades": 1,
+            "qty": 200.0,
+            "lat": 35.8562,
+            "lng": 129.2247,
+            "foreign": false
+          }
+        ],
+        "딸기": [
+          {
+            "name": "경북 포항시 북구 흥해읍",
+            "trades": 13,
+            "qty": 450.25,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          },
+          {
+            "name": "경북 경주시 건천읍",
+            "trades": 10,
+            "qty": 98.5,
+            "lat": 35.8562,
+            "lng": 129.2247,
+            "foreign": false
+          },
+          {
+            "name": "경북 경주시 효현동",
+            "trades": 8,
+            "qty": 1117.0,
+            "lat": 35.8562,
+            "lng": 129.2247,
+            "foreign": false
+          },
+          {
+            "name": "경북 포항시 남구 장기면",
+            "trades": 7,
+            "qty": 72.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          },
+          {
+            "name": "경북 영천시 임고면",
+            "trades": 6,
+            "qty": 132.0,
+            "lat": 35.9732,
+            "lng": 128.9382,
+            "foreign": false
+          },
+          {
+            "name": "경상북도 포항시",
+            "trades": 1,
+            "qty": 22.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          }
+        ],
+        "방울토마토": [
+          {
+            "name": "경북 경주시 현곡면",
+            "trades": 3,
+            "qty": 267.0,
+            "lat": 35.8562,
+            "lng": 129.2247,
+            "foreign": false
+          },
+          {
+            "name": "경북 포항시 북구 흥해읍",
+            "trades": 1,
+            "qty": 60.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          }
+        ],
+        "배추": [
+          {
+            "name": "경북 포항시 북구 송라면",
+            "trades": 2,
+            "qty": 120.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          }
+        ],
+        "멜론": [
+          {
+            "name": "전남광주통합특별시 곡성군 곡성읍",
+            "trades": 1,
+            "qty": 168.0,
+            "lat": 35.2818,
+            "lng": 127.2923,
+            "foreign": false
+          }
+        ],
+        "참다래(키위)": [
+          {
+            "name": "뉴질랜드",
+            "trades": 2,
+            "qty": 105.0,
+            "lat": -40.9006,
+            "lng": 174.886,
+            "foreign": true
+          },
+          {
+            "name": "대구광역시",
+            "trades": 1,
+            "qty": 5.0,
+            "lat": 35.8714,
+            "lng": 128.6014,
+            "foreign": false
+          }
+        ],
+        "바나나": [
+          {
+            "name": "필리핀",
+            "trades": 4,
+            "qty": 1157.0,
+            "lat": 12.8797,
+            "lng": 121.774,
+            "foreign": true
+          }
+        ],
+        "파인애플": [
+          {
+            "name": "필리핀",
+            "trades": 2,
+            "qty": 110.0,
+            "lat": 12.8797,
+            "lng": 121.774,
+            "foreign": true
+          }
+        ],
+        "레몬": [
+          {
+            "name": "칠레",
+            "trades": 1,
+            "qty": 450.0,
+            "lat": -35.6751,
+            "lng": -71.543,
+            "foreign": true
+          }
+        ],
+        "오렌지": [
+          {
+            "name": "뉴질랜드",
+            "trades": 1,
+            "qty": 34.0,
+            "lat": -40.9006,
+            "lng": 174.886,
+            "foreign": true
+          }
+        ],
+        "석류": [
+          {
+            "name": "뉴질랜드",
+            "trades": 1,
+            "qty": 10.0,
+            "lat": -40.9006,
+            "lng": 174.886,
+            "foreign": true
+          }
+        ],
+        "망고": [
+          {
+            "name": "뉴질랜드",
+            "trades": 2,
+            "qty": 40.0,
+            "lat": -40.9006,
+            "lng": 174.886,
+            "foreign": true
+          }
+        ],
+        "체리": [
+          {
+            "name": "뉴질랜드",
+            "trades": 1,
+            "qty": 50.0,
+            "lat": -40.9006,
+            "lng": 174.886,
+            "foreign": true
+          }
+        ],
+        "용과": [
+          {
+            "name": "뉴질랜드",
+            "trades": 1,
+            "qty": 50.0,
+            "lat": -40.9006,
+            "lng": 174.886,
+            "foreign": true
+          }
+        ],
+        "기타식품": [
+          {
+            "name": "경북 포항시 북구 흥해읍",
+            "trades": 1,
+            "qty": 180.0,
+            "lat": 36.019,
+            "lng": 129.3435,
+            "foreign": false
+          }
+        ]
+      },
+      "price_change": {
+        "d1": {
+          "amount": -29.7,
+          "qty": -38.0
+        },
+        "w1": {
+          "amount": 42.1,
+          "qty": 56.5
+        },
+        "m1": {
+          "amount": -7.6,
+          "qty": -28.9
         }
       }
     },
@@ -230962,8 +230962,8 @@
     {
       "market": "구리",
       "trades": 1375,
-      "total_qty": 946065.92,
-      "total_amount": 1892382922,
+      "total_qty": 946301.92,
+      "total_amount": 1896132422,
       "corp_count": 3
     },
     {
@@ -230976,8 +230976,8 @@
     {
       "market": "서울강서",
       "trades": 1055,
-      "total_qty": 775898.7499999999,
-      "total_amount": 1327634160,
+      "total_qty": 776176.2499999999,
+      "total_amount": 1329780160,
       "corp_count": 3
     },
     {
@@ -231507,19 +231507,6 @@
       "foreign": false
     },
     {
-      "origin": "서울 종로구 신영동246∼287",
-      "origin_lat": 37.5665,
-      "origin_lng": 126.978,
-      "dest_corp": "㈜호남청과",
-      "dest_market": "광주서부",
-      "dest_lat": 35.192,
-      "dest_lng": 126.808,
-      "trades": 69,
-      "qty": 2610.9999999999995,
-      "amount": 11422780,
-      "foreign": false
-    },
-    {
       "origin": "경기도",
       "origin_lat": 37.4138,
       "origin_lng": 127.5183,
@@ -231530,6 +231517,19 @@
       "trades": 69,
       "qty": 5137.099999999999,
       "amount": 16717810,
+      "foreign": false
+    },
+    {
+      "origin": "서울 종로구 신영동246∼287",
+      "origin_lat": 37.5665,
+      "origin_lng": 126.978,
+      "dest_corp": "㈜호남청과",
+      "dest_market": "광주서부",
+      "dest_lat": 35.192,
+      "dest_lng": 126.808,
+      "trades": 69,
+      "qty": 2610.9999999999995,
+      "amount": 11422780,
       "foreign": false
     },
     {
@@ -231637,19 +231637,6 @@
       "foreign": false
     },
     {
-      "origin": "경상북도 청송군",
-      "origin_lat": 36.436,
-      "origin_lng": 129.0573,
-      "dest_corp": "울산원협(공)",
-      "dest_market": "울산",
-      "dest_lat": 35.5469,
-      "dest_lng": 129.257,
-      "trades": 59,
-      "qty": 6230.0,
-      "amount": 20045700,
-      "foreign": false
-    },
-    {
       "origin": "전북특별자치도 정읍시 농소동",
       "origin_lat": 35.5699,
       "origin_lng": 126.856,
@@ -231660,6 +231647,19 @@
       "trades": 59,
       "qty": 4818.0,
       "amount": 8178180,
+      "foreign": false
+    },
+    {
+      "origin": "경상북도 청송군",
+      "origin_lat": 36.436,
+      "origin_lng": 129.0573,
+      "dest_corp": "울산원협(공)",
+      "dest_market": "울산",
+      "dest_lat": 35.5469,
+      "dest_lng": 129.257,
+      "trades": 59,
+      "qty": 6230.0,
+      "amount": 20045700,
       "foreign": false
     },
     {
@@ -231702,29 +231702,16 @@
       "foreign": false
     },
     {
-      "origin": "서울특별시",
-      "origin_lat": 37.5665,
-      "origin_lng": 126.978,
-      "dest_corp": "충북원협청주(공)",
-      "dest_market": "청주",
-      "dest_lat": 36.6424,
-      "dest_lng": 127.489,
+      "origin": "경북 봉화군 법전면",
+      "origin_lat": 36.893,
+      "origin_lng": 128.7324,
+      "dest_corp": "농협반여(공)",
+      "dest_market": "부산반여",
+      "dest_lat": 35.1956,
+      "dest_lng": 129.0942,
       "trades": 55,
-      "qty": 2442.4,
-      "amount": 11361359,
-      "foreign": false
-    },
-    {
-      "origin": "경남 창원시 창원우체국사서함",
-      "origin_lat": 35.2272,
-      "origin_lng": 128.6811,
-      "dest_corp": "창원원협(공)",
-      "dest_market": "창원내서",
-      "dest_lat": 35.21,
-      "dest_lng": 128.5562,
-      "trades": 55,
-      "qty": 15660.6,
-      "amount": 17421700,
+      "qty": 15868.0,
+      "amount": 19277800,
       "foreign": false
     },
     {
@@ -231741,16 +231728,29 @@
       "foreign": false
     },
     {
-      "origin": "경북 봉화군 법전면",
-      "origin_lat": 36.893,
-      "origin_lng": 128.7324,
-      "dest_corp": "농협반여(공)",
-      "dest_market": "부산반여",
-      "dest_lat": 35.1956,
-      "dest_lng": 129.0942,
+      "origin": "경남 창원시 창원우체국사서함",
+      "origin_lat": 35.2272,
+      "origin_lng": 128.6811,
+      "dest_corp": "창원원협(공)",
+      "dest_market": "창원내서",
+      "dest_lat": 35.21,
+      "dest_lng": 128.5562,
       "trades": 55,
-      "qty": 15868.0,
-      "amount": 19277800,
+      "qty": 15660.6,
+      "amount": 17421700,
+      "foreign": false
+    },
+    {
+      "origin": "서울특별시",
+      "origin_lat": 37.5665,
+      "origin_lng": 126.978,
+      "dest_corp": "충북원협청주(공)",
+      "dest_market": "청주",
+      "dest_lat": 36.6424,
+      "dest_lng": 127.489,
+      "trades": 55,
+      "qty": 2442.4,
+      "amount": 11361359,
       "foreign": false
     },
     {
@@ -231764,6 +231764,19 @@
       "trades": 54,
       "qty": 651.0500000000001,
       "amount": 3318649,
+      "foreign": false
+    },
+    {
+      "origin": "서울특별시",
+      "origin_lat": 37.5665,
+      "origin_lng": 126.978,
+      "dest_corp": "합동청과㈜",
+      "dest_market": "원주",
+      "dest_lat": 37.3422,
+      "dest_lng": 127.9202,
+      "trades": 53,
+      "qty": 12932.0,
+      "amount": 23622470,
       "foreign": false
     },
     {
@@ -231793,19 +231806,6 @@
       "foreign": false
     },
     {
-      "origin": "서울특별시",
-      "origin_lat": 37.5665,
-      "origin_lng": 126.978,
-      "dest_corp": "합동청과㈜",
-      "dest_market": "원주",
-      "dest_lat": 37.3422,
-      "dest_lng": 127.9202,
-      "trades": 53,
-      "qty": 12932.0,
-      "amount": 23622470,
-      "foreign": false
-    },
-    {
       "origin": "중국",
       "origin_lat": 35.8617,
       "origin_lng": 104.1954,
@@ -231832,19 +231832,6 @@
       "foreign": false
     },
     {
-      "origin": "서울 송파구 가락동",
-      "origin_lat": 37.5665,
-      "origin_lng": 126.978,
-      "dest_corp": "충북원협청주(공)",
-      "dest_market": "청주",
-      "dest_lat": 36.6424,
-      "dest_lng": 127.489,
-      "trades": 49,
-      "qty": 1576.0,
-      "amount": 8640483,
-      "foreign": false
-    },
-    {
       "origin": "전북특별자치도 정읍시 수성동",
       "origin_lat": 35.5699,
       "origin_lng": 126.856,
@@ -231858,16 +231845,16 @@
       "foreign": false
     },
     {
-      "origin": "서울특별시 서울 중구",
+      "origin": "서울 송파구 가락동",
       "origin_lat": 37.5665,
       "origin_lng": 126.978,
-      "dest_corp": "울산중앙청과시장㈜",
-      "dest_market": "울산",
-      "dest_lat": 35.5469,
-      "dest_lng": 129.257,
-      "trades": 48,
-      "qty": 5153.7,
-      "amount": 22005890,
+      "dest_corp": "충북원협청주(공)",
+      "dest_market": "청주",
+      "dest_lat": 36.6424,
+      "dest_lng": 127.489,
+      "trades": 49,
+      "qty": 1576.0,
+      "amount": 8640483,
       "foreign": false
     },
     {
@@ -231884,6 +231871,19 @@
       "foreign": false
     },
     {
+      "origin": "서울특별시 서울 중구",
+      "origin_lat": 37.5665,
+      "origin_lng": 126.978,
+      "dest_corp": "울산중앙청과시장㈜",
+      "dest_market": "울산",
+      "dest_lat": 35.5469,
+      "dest_lng": 129.257,
+      "trades": 48,
+      "qty": 5153.7,
+      "amount": 22005890,
+      "foreign": false
+    },
+    {
       "origin": "서울특별시",
       "origin_lat": 37.5665,
       "origin_lng": 126.978,
@@ -231897,19 +231897,6 @@
       "foreign": false
     },
     {
-      "origin": "경남 창원시 가음동",
-      "origin_lat": 35.2272,
-      "origin_lng": 128.6811,
-      "dest_corp": "㈜창원청과시장",
-      "dest_market": "창원팔용",
-      "dest_lat": 35.2332,
-      "dest_lng": 128.6575,
-      "trades": 46,
-      "qty": 7671.0,
-      "amount": 14271200,
-      "foreign": false
-    },
-    {
       "origin": "서울특별시 송파구",
       "origin_lat": 37.5665,
       "origin_lng": 126.978,
@@ -231920,6 +231907,19 @@
       "trades": 46,
       "qty": 2317.0,
       "amount": 9194910,
+      "foreign": false
+    },
+    {
+      "origin": "경남 창원시 가음동",
+      "origin_lat": 35.2272,
+      "origin_lng": 128.6811,
+      "dest_corp": "㈜창원청과시장",
+      "dest_market": "창원팔용",
+      "dest_lat": 35.2332,
+      "dest_lng": 128.6575,
+      "trades": 46,
+      "qty": 7671.0,
+      "amount": 14271200,
       "foreign": false
     },
     {
@@ -231975,6 +231975,19 @@
       "foreign": false
     },
     {
+      "origin": "부산광역시",
+      "origin_lat": 35.1796,
+      "origin_lng": 129.0756,
+      "dest_corp": "동부청과㈜",
+      "dest_market": "부산반여",
+      "dest_lat": 35.1956,
+      "dest_lng": 129.0942,
+      "trades": 42,
+      "qty": 8845.099999999999,
+      "amount": 19488830,
+      "foreign": false
+    },
+    {
       "origin": "경기 포천시 군내면",
       "origin_lat": 37.8949,
       "origin_lng": 127.2003,
@@ -231998,19 +232011,6 @@
       "trades": 42,
       "qty": 2355.3999999999996,
       "amount": 4761600,
-      "foreign": false
-    },
-    {
-      "origin": "부산광역시",
-      "origin_lat": 35.1796,
-      "origin_lng": 129.0756,
-      "dest_corp": "동부청과㈜",
-      "dest_market": "부산반여",
-      "dest_lat": 35.1956,
-      "dest_lng": 129.0942,
-      "trades": 42,
-      "qty": 8845.099999999999,
-      "amount": 19488830,
       "foreign": false
     },
     {
@@ -232196,19 +232196,6 @@
       "foreign": false
     },
     {
-      "origin": "경기도",
-      "origin_lat": 37.4138,
-      "origin_lng": 127.5183,
-      "dest_corp": "㈜경인농산",
-      "dest_market": "인천삼산",
-      "dest_lat": 37.5088,
-      "dest_lng": 126.722,
-      "trades": 38,
-      "qty": 6971.7,
-      "amount": 14569000,
-      "foreign": false
-    },
-    {
       "origin": "전남광주통합특별시 나주시 산포면 산제리",
       "origin_lat": 35.0157,
       "origin_lng": 126.7108,
@@ -232232,6 +232219,19 @@
       "trades": 38,
       "qty": 6571.5,
       "amount": 17481300,
+      "foreign": false
+    },
+    {
+      "origin": "경기도",
+      "origin_lat": 37.4138,
+      "origin_lng": 127.5183,
+      "dest_corp": "㈜경인농산",
+      "dest_market": "인천삼산",
+      "dest_lat": 37.5088,
+      "dest_lng": 126.722,
+      "trades": 38,
+      "qty": 6971.7,
+      "amount": 14569000,
       "foreign": false
     },
     {
@@ -232261,19 +232261,6 @@
       "foreign": false
     },
     {
-      "origin": "중국",
-      "origin_lat": 35.8617,
-      "origin_lng": 104.1954,
-      "dest_corp": "㈜부평농산",
-      "dest_market": "인천삼산",
-      "dest_lat": 37.5088,
-      "dest_lng": 126.722,
-      "trades": 37,
-      "qty": 4334.2,
-      "amount": 10636500,
-      "foreign": true
-    },
-    {
       "origin": "서울특별시",
       "origin_lat": 37.5665,
       "origin_lng": 126.978,
@@ -232287,6 +232274,19 @@
       "foreign": false
     },
     {
+      "origin": "중국",
+      "origin_lat": 35.8617,
+      "origin_lng": 104.1954,
+      "dest_corp": "㈜부평농산",
+      "dest_market": "인천삼산",
+      "dest_lat": 37.5088,
+      "dest_lng": 126.722,
+      "trades": 37,
+      "qty": 4334.2,
+      "amount": 10636500,
+      "foreign": true
+    },
+    {
       "origin": "전남광주통합특별시 광주 남구",
       "origin_lat": 35.1595,
       "origin_lng": 126.8526,
@@ -232298,19 +232298,6 @@
       "qty": 9651.0,
       "amount": 30674300,
       "foreign": false
-    },
-    {
-      "origin": "중국",
-      "origin_lat": 35.8617,
-      "origin_lng": 104.1954,
-      "dest_corp": "㈜대인농산",
-      "dest_market": "인천남촌",
-      "dest_lat": 37.4292,
-      "dest_lng": 126.7312,
-      "trades": 36,
-      "qty": 6892.0,
-      "amount": 13845920,
-      "foreign": true
     },
     {
       "origin": "서울 송파구 서울송파우체국사서함",
@@ -232337,6 +232324,19 @@
       "qty": 7090.5,
       "amount": 23952410,
       "foreign": false
+    },
+    {
+      "origin": "중국",
+      "origin_lat": 35.8617,
+      "origin_lng": 104.1954,
+      "dest_corp": "㈜대인농산",
+      "dest_market": "인천남촌",
+      "dest_lat": 37.4292,
+      "dest_lng": 126.7312,
+      "trades": 36,
+      "qty": 6892.0,
+      "amount": 13845920,
+      "foreign": true
     },
     {
       "origin": "경상남도 김해시",
@@ -232378,19 +232378,6 @@
       "foreign": false
     },
     {
-      "origin": "강원특별자치도 강릉시 홍제동",
-      "origin_lat": 37.7519,
-      "origin_lng": 128.8761,
-      "dest_corp": "㈜강릉농산물",
-      "dest_market": "강릉",
-      "dest_lat": 37.7519,
-      "dest_lng": 128.8961,
-      "trades": 34,
-      "qty": 14355.2,
-      "amount": 12900120,
-      "foreign": false
-    },
-    {
       "origin": "제주특별자치도",
       "origin_lat": 33.489,
       "origin_lng": 126.4983,
@@ -232417,6 +232404,19 @@
       "foreign": false
     },
     {
+      "origin": "충북 영동군 상촌면 관기리",
+      "origin_lat": 36.1748,
+      "origin_lng": 127.7765,
+      "dest_corp": "농협반여(공)",
+      "dest_market": "부산반여",
+      "dest_lat": 35.1956,
+      "dest_lng": 129.0942,
+      "trades": 34,
+      "qty": 842.0999999999999,
+      "amount": 5582133,
+      "foreign": false
+    },
+    {
       "origin": "충북 충주시 충주우체국사서함",
       "origin_lat": 36.991,
       "origin_lng": 127.9259,
@@ -232430,16 +232430,16 @@
       "foreign": false
     },
     {
-      "origin": "충북 영동군 상촌면 관기리",
-      "origin_lat": 36.1748,
-      "origin_lng": 127.7765,
-      "dest_corp": "농협반여(공)",
-      "dest_market": "부산반여",
-      "dest_lat": 35.1956,
-      "dest_lng": 129.0942,
+      "origin": "강원특별자치도 강릉시 홍제동",
+      "origin_lat": 37.7519,
+      "origin_lng": 128.8761,
+      "dest_corp": "㈜강릉농산물",
+      "dest_market": "강릉",
+      "dest_lat": 37.7519,
+      "dest_lng": 128.8961,
       "trades": 34,
-      "qty": 842.0999999999999,
-      "amount": 5582133,
+      "qty": 14355.2,
+      "amount": 12900120,
       "foreign": false
     },
     {
@@ -232495,19 +232495,6 @@
       "foreign": false
     },
     {
-      "origin": "전남광주통합특별시 광산구",
-      "origin_lat": 0,
-      "origin_lng": 0,
-      "dest_corp": "㈜호남청과",
-      "dest_market": "광주서부",
-      "dest_lat": 35.192,
-      "dest_lng": 126.808,
-      "trades": 32,
-      "qty": 5437.0,
-      "amount": 12391300,
-      "foreign": false
-    },
-    {
       "origin": "경상남도 진주시",
       "origin_lat": 35.1798,
       "origin_lng": 128.1076,
@@ -232557,6 +232544,19 @@
       "trades": 32,
       "qty": 18995.3,
       "amount": 38235320,
+      "foreign": false
+    },
+    {
+      "origin": "전남광주통합특별시 광산구",
+      "origin_lat": 0,
+      "origin_lng": 0,
+      "dest_corp": "㈜호남청과",
+      "dest_market": "광주서부",
+      "dest_lat": 35.192,
+      "dest_lng": 126.808,
+      "trades": 32,
+      "qty": 5437.0,
+      "amount": 12391300,
       "foreign": false
     },
     {
@@ -232651,19 +232651,6 @@
       "foreign": false
     },
     {
-      "origin": "제주특별자치도 제주시",
-      "origin_lat": 33.5097,
-      "origin_lng": 126.5219,
-      "dest_corp": "농협강서(공)",
-      "dest_market": "서울강서",
-      "dest_lat": 37.5665,
-      "dest_lng": 126.8275,
-      "trades": 30,
-      "qty": 16485.5,
-      "amount": 28087500,
-      "foreign": false
-    },
-    {
       "origin": "서울특별시",
       "origin_lat": 37.5665,
       "origin_lng": 126.978,
@@ -232677,29 +232664,16 @@
       "foreign": false
     },
     {
-      "origin": "전남광주통합특별시",
-      "origin_lat": 0,
-      "origin_lng": 0,
-      "dest_corp": "㈜호남청과",
-      "dest_market": "광주서부",
-      "dest_lat": 35.192,
-      "dest_lng": 126.808,
+      "origin": "경상남도",
+      "origin_lat": 35.4606,
+      "origin_lng": 128.2132,
+      "dest_corp": "동부청과㈜",
+      "dest_market": "부산반여",
+      "dest_lat": 35.1956,
+      "dest_lng": 129.0942,
       "trades": 30,
-      "qty": 7923.0,
-      "amount": 15252000,
-      "foreign": false
-    },
-    {
-      "origin": "울산 울주군 청량면",
-      "origin_lat": 35.5384,
-      "origin_lng": 129.3114,
-      "dest_corp": "울산원협(공)",
-      "dest_market": "울산",
-      "dest_lat": 35.5469,
-      "dest_lng": 129.257,
-      "trades": 30,
-      "qty": 9552.0,
-      "amount": 13573200,
+      "qty": 5181.5,
+      "amount": 12508100,
       "foreign": false
     },
     {
@@ -232716,16 +232690,42 @@
       "foreign": false
     },
     {
-      "origin": "경상남도",
-      "origin_lat": 35.4606,
-      "origin_lng": 128.2132,
-      "dest_corp": "동부청과㈜",
-      "dest_market": "부산반여",
-      "dest_lat": 35.1956,
-      "dest_lng": 129.0942,
+      "origin": "전남광주통합특별시",
+      "origin_lat": 0,
+      "origin_lng": 0,
+      "dest_corp": "㈜호남청과",
+      "dest_market": "광주서부",
+      "dest_lat": 35.192,
+      "dest_lng": 126.808,
       "trades": 30,
-      "qty": 5181.5,
-      "amount": 12508100,
+      "qty": 7923.0,
+      "amount": 15252000,
+      "foreign": false
+    },
+    {
+      "origin": "제주특별자치도 제주시",
+      "origin_lat": 33.5097,
+      "origin_lng": 126.5219,
+      "dest_corp": "농협강서(공)",
+      "dest_market": "서울강서",
+      "dest_lat": 37.5665,
+      "dest_lng": 126.8275,
+      "trades": 30,
+      "qty": 16485.5,
+      "amount": 28087500,
+      "foreign": false
+    },
+    {
+      "origin": "울산 울주군 청량면",
+      "origin_lat": 35.5384,
+      "origin_lng": 129.3114,
+      "dest_corp": "울산원협(공)",
+      "dest_market": "울산",
+      "dest_lat": 35.5469,
+      "dest_lng": 129.257,
+      "trades": 30,
+      "qty": 9552.0,
+      "amount": 13573200,
       "foreign": false
     },
     {
@@ -232755,19 +232755,6 @@
       "foreign": false
     },
     {
-      "origin": "경상북도 군위군",
-      "origin_lat": 36.2427,
-      "origin_lng": 128.5727,
-      "dest_corp": "효성청과㈜",
-      "dest_market": "대구북부",
-      "dest_lat": 35.935,
-      "dest_lng": 128.567,
-      "trades": 29,
-      "qty": 17415.0,
-      "amount": 26902800,
-      "foreign": false
-    },
-    {
       "origin": "전남광주통합특별시 순천시 해룡면",
       "origin_lat": 34.9506,
       "origin_lng": 127.4872,
@@ -232778,6 +232765,19 @@
       "trades": 29,
       "qty": 2676.0,
       "amount": 5260500,
+      "foreign": false
+    },
+    {
+      "origin": "경상북도 군위군",
+      "origin_lat": 36.2427,
+      "origin_lng": 128.5727,
+      "dest_corp": "효성청과㈜",
+      "dest_market": "대구북부",
+      "dest_lat": 35.935,
+      "dest_lng": 128.567,
+      "trades": 29,
+      "qty": 17415.0,
+      "amount": 26902800,
       "foreign": false
     },
     {
@@ -232807,19 +232807,6 @@
       "foreign": false
     },
     {
-      "origin": "경기도 이천시",
-      "origin_lat": 37.272,
-      "origin_lng": 127.435,
-      "dest_corp": "대전청과㈜",
-      "dest_market": "대전오정",
-      "dest_lat": 36.3862,
-      "dest_lng": 127.426,
-      "trades": 28,
-      "qty": 2419.5999999999995,
-      "amount": 7419731,
-      "foreign": false
-    },
-    {
       "origin": "전남광주통합특별시 장성군 남면",
       "origin_lat": 35.3019,
       "origin_lng": 126.7847,
@@ -232833,16 +232820,29 @@
       "foreign": false
     },
     {
-      "origin": "울산광역시",
-      "origin_lat": 35.5384,
-      "origin_lng": 129.3114,
-      "dest_corp": "울산원협(공)",
-      "dest_market": "울산",
-      "dest_lat": 35.5469,
-      "dest_lng": 129.257,
+      "origin": "서울 송파구 가락1동  가락농수산물시장",
+      "origin_lat": 37.5665,
+      "origin_lng": 126.978,
+      "dest_corp": "경기청과㈜",
+      "dest_market": "수원",
+      "dest_lat": 37.279,
+      "dest_lng": 127.015,
       "trades": 28,
-      "qty": 6148.9400000000005,
-      "amount": 8890120,
+      "qty": 974.0,
+      "amount": 2308375,
+      "foreign": false
+    },
+    {
+      "origin": "경기도 이천시",
+      "origin_lat": 37.272,
+      "origin_lng": 127.435,
+      "dest_corp": "대전청과㈜",
+      "dest_market": "대전오정",
+      "dest_lat": 36.3862,
+      "dest_lng": 127.426,
+      "trades": 28,
+      "qty": 2419.5999999999995,
+      "amount": 7419731,
       "foreign": false
     },
     {
@@ -232872,6 +232872,32 @@
       "foreign": false
     },
     {
+      "origin": "충남 천안시 신당동",
+      "origin_lat": 36.8151,
+      "origin_lng": 127.1139,
+      "dest_corp": "천안농협(공)",
+      "dest_market": "천안",
+      "dest_lat": 36.8065,
+      "dest_lng": 127.1522,
+      "trades": 28,
+      "qty": 3601.0,
+      "amount": 11480700,
+      "foreign": false
+    },
+    {
+      "origin": "울산광역시",
+      "origin_lat": 35.5384,
+      "origin_lng": 129.3114,
+      "dest_corp": "울산원협(공)",
+      "dest_market": "울산",
+      "dest_lat": 35.5469,
+      "dest_lng": 129.257,
+      "trades": 28,
+      "qty": 6148.9400000000005,
+      "amount": 8890120,
+      "foreign": false
+    },
+    {
       "origin": "중국",
       "origin_lat": 35.8617,
       "origin_lng": 104.1954,
@@ -232898,19 +232924,6 @@
       "foreign": false
     },
     {
-      "origin": "서울 송파구 가락1동  가락농수산물시장",
-      "origin_lat": 37.5665,
-      "origin_lng": 126.978,
-      "dest_corp": "경기청과㈜",
-      "dest_market": "수원",
-      "dest_lat": 37.279,
-      "dest_lng": 127.015,
-      "trades": 28,
-      "qty": 974.0,
-      "amount": 2308375,
-      "foreign": false
-    },
-    {
       "origin": "충청남도 홍성군",
       "origin_lat": 36.601,
       "origin_lng": 126.66,
@@ -232921,19 +232934,6 @@
       "trades": 28,
       "qty": 14051.0,
       "amount": 59564900,
-      "foreign": false
-    },
-    {
-      "origin": "충남 천안시 신당동",
-      "origin_lat": 36.8151,
-      "origin_lng": 127.1139,
-      "dest_corp": "천안농협(공)",
-      "dest_market": "천안",
-      "dest_lat": 36.8065,
-      "dest_lng": 127.1522,
-      "trades": 28,
-      "qty": 3601.0,
-      "amount": 11480700,
       "foreign": false
     },
     {
@@ -233106,19 +233106,6 @@
       "foreign": false
     },
     {
-      "origin": "제주특별자치도 서귀포시",
-      "origin_lat": 33.2541,
-      "origin_lng": 126.56,
-      "dest_corp": "농협강서(공)",
-      "dest_market": "서울강서",
-      "dest_lat": 37.5665,
-      "dest_lng": 126.8275,
-      "trades": 26,
-      "qty": 42262.0,
-      "amount": 69089000,
-      "foreign": false
-    },
-    {
       "origin": "경상남도 창녕군",
       "origin_lat": 35.5444,
       "origin_lng": 128.4914,
@@ -233129,6 +233116,19 @@
       "trades": 26,
       "qty": 26922.0,
       "amount": 41812650,
+      "foreign": false
+    },
+    {
+      "origin": "전남광주통합특별시 광산구 송정동",
+      "origin_lat": 0,
+      "origin_lng": 0,
+      "dest_corp": "광주중앙청과㈜",
+      "dest_market": "광주각화",
+      "dest_lat": 35.15,
+      "dest_lng": 126.852,
+      "trades": 26,
+      "qty": 4521.0,
+      "amount": 17188900,
       "foreign": false
     },
     {
@@ -233145,16 +233145,16 @@
       "foreign": true
     },
     {
-      "origin": "전남광주통합특별시 광산구 송정동",
-      "origin_lat": 0,
-      "origin_lng": 0,
-      "dest_corp": "광주중앙청과㈜",
-      "dest_market": "광주각화",
-      "dest_lat": 35.15,
-      "dest_lng": 126.852,
+      "origin": "제주특별자치도 서귀포시",
+      "origin_lat": 33.2541,
+      "origin_lng": 126.56,
+      "dest_corp": "농협강서(공)",
+      "dest_market": "서울강서",
+      "dest_lat": 37.5665,
+      "dest_lng": 126.8275,
       "trades": 26,
-      "qty": 4521.0,
-      "amount": 17188900,
+      "qty": 42262.0,
+      "amount": 69089000,
       "foreign": false
     },
     {
@@ -233262,6 +233262,19 @@
       "foreign": false
     },
     {
+      "origin": "중국",
+      "origin_lat": 35.8617,
+      "origin_lng": 104.1954,
+      "dest_corp": "안양농산물㈜",
+      "dest_market": "안양",
+      "dest_lat": 37.3943,
+      "dest_lng": 126.9568,
+      "trades": 25,
+      "qty": 4222.0,
+      "amount": 8020900,
+      "foreign": true
+    },
+    {
       "origin": "충청남도 논산시",
       "origin_lat": 36.1872,
       "origin_lng": 127.0987,
@@ -233286,19 +233299,6 @@
       "qty": 6105.5,
       "amount": 10259350,
       "foreign": true
-    },
-    {
-      "origin": "경상북도 영덕군",
-      "origin_lat": 36.4151,
-      "origin_lng": 129.3657,
-      "dest_corp": "포항농협(공)",
-      "dest_market": "포항",
-      "dest_lat": 36.019,
-      "dest_lng": 129.365,
-      "trades": 25,
-      "qty": 1460.0,
-      "amount": 1274100,
-      "foreign": false
     },
     {
       "origin": "인천 부평구 청천동",
@@ -233353,6 +233353,32 @@
       "foreign": true
     },
     {
+      "origin": "부산광역시 부산 강서구",
+      "origin_lat": 35.1796,
+      "origin_lng": 129.0756,
+      "dest_corp": "부산청과㈜",
+      "dest_market": "부산엄궁",
+      "dest_lat": 35.143,
+      "dest_lng": 128.978,
+      "trades": 25,
+      "qty": 60530.6,
+      "amount": 76648180,
+      "foreign": false
+    },
+    {
+      "origin": "경상북도 영덕군",
+      "origin_lat": 36.4151,
+      "origin_lng": 129.3657,
+      "dest_corp": "포항농협(공)",
+      "dest_market": "포항",
+      "dest_lat": 36.019,
+      "dest_lng": 129.365,
+      "trades": 25,
+      "qty": 1460.0,
+      "amount": 1274100,
+      "foreign": false
+    },
+    {
       "origin": "경북 김천시 모암동",
       "origin_lat": 36.1398,
       "origin_lng": 128.1134,
@@ -233376,32 +233402,6 @@
       "trades": 25,
       "qty": 7794.0,
       "amount": 16067600,
-      "foreign": false
-    },
-    {
-      "origin": "중국",
-      "origin_lat": 35.8617,
-      "origin_lng": 104.1954,
-      "dest_corp": "안양농산물㈜",
-      "dest_market": "안양",
-      "dest_lat": 37.3943,
-      "dest_lng": 126.9568,
-      "trades": 25,
-      "qty": 4222.0,
-      "amount": 8020900,
-      "foreign": true
-    },
-    {
-      "origin": "부산광역시 부산 강서구",
-      "origin_lat": 35.1796,
-      "origin_lng": 129.0756,
-      "dest_corp": "부산청과㈜",
-      "dest_market": "부산엄궁",
-      "dest_lat": 35.143,
-      "dest_lng": 128.978,
-      "trades": 25,
-      "qty": 60530.6,
-      "amount": 76648180,
       "foreign": false
     },
     {
@@ -233457,45 +233457,6 @@
       "foreign": false
     },
     {
-      "origin": "전남광주통합특별시 해남군",
-      "origin_lat": 34.5735,
-      "origin_lng": 126.5993,
-      "dest_corp": "㈜호남청과",
-      "dest_market": "광주서부",
-      "dest_lat": 35.192,
-      "dest_lng": 126.808,
-      "trades": 24,
-      "qty": 28440.5,
-      "amount": 27704600,
-      "foreign": false
-    },
-    {
-      "origin": "전남광주통합특별시 나주시 나주우체국사서함",
-      "origin_lat": 35.0157,
-      "origin_lng": 126.7108,
-      "dest_corp": "농협광주(공)",
-      "dest_market": "광주서부",
-      "dest_lat": 35.192,
-      "dest_lng": 126.808,
-      "trades": 24,
-      "qty": 11746.0,
-      "amount": 18733500,
-      "foreign": false
-    },
-    {
-      "origin": "서울특별시",
-      "origin_lat": 37.5665,
-      "origin_lng": 126.978,
-      "dest_corp": "진주중앙청과㈜",
-      "dest_market": "진주",
-      "dest_lat": 35.1798,
-      "dest_lng": 128.1076,
-      "trades": 24,
-      "qty": 943.95,
-      "amount": 2166800,
-      "foreign": false
-    },
-    {
       "origin": "전남광주통합특별시 해남군 해남읍 기동리",
       "origin_lat": 34.5735,
       "origin_lng": 126.5993,
@@ -233533,6 +233494,45 @@
       "qty": 11299.0,
       "amount": 16006000,
       "foreign": true
+    },
+    {
+      "origin": "전남광주통합특별시 해남군",
+      "origin_lat": 34.5735,
+      "origin_lng": 126.5993,
+      "dest_corp": "㈜호남청과",
+      "dest_market": "광주서부",
+      "dest_lat": 35.192,
+      "dest_lng": 126.808,
+      "trades": 24,
+      "qty": 28440.5,
+      "amount": 27704600,
+      "foreign": false
+    },
+    {
+      "origin": "전남광주통합특별시 나주시 나주우체국사서함",
+      "origin_lat": 35.0157,
+      "origin_lng": 126.7108,
+      "dest_corp": "농협광주(공)",
+      "dest_market": "광주서부",
+      "dest_lat": 35.192,
+      "dest_lng": 126.808,
+      "trades": 24,
+      "qty": 11746.0,
+      "amount": 18733500,
+      "foreign": false
+    },
+    {
+      "origin": "서울특별시",
+      "origin_lat": 37.5665,
+      "origin_lng": 126.978,
+      "dest_corp": "진주중앙청과㈜",
+      "dest_market": "진주",
+      "dest_lat": 35.1798,
+      "dest_lng": 128.1076,
+      "trades": 24,
+      "qty": 943.95,
+      "amount": 2166800,
+      "foreign": false
     },
     {
       "origin": "충청남도 부여군",
@@ -233613,32 +233613,6 @@
       "foreign": false
     },
     {
-      "origin": "경기 남양주시 진건읍",
-      "origin_lat": 37.6367,
-      "origin_lng": 127.2165,
-      "dest_corp": "안산농산물㈜",
-      "dest_market": "안산",
-      "dest_lat": 37.3139,
-      "dest_lng": 126.8308,
-      "trades": 23,
-      "qty": 2252.0,
-      "amount": 8064976,
-      "foreign": false
-    },
-    {
-      "origin": "경기도 고양시",
-      "origin_lat": 37.6584,
-      "origin_lng": 126.832,
-      "dest_corp": "서부청과㈜",
-      "dest_market": "서울강서",
-      "dest_lat": 37.5665,
-      "dest_lng": 126.8275,
-      "trades": 23,
-      "qty": 12837.65,
-      "amount": 22284150,
-      "foreign": false
-    },
-    {
       "origin": "경상북도 고령군",
       "origin_lat": 35.7262,
       "origin_lng": 128.2627,
@@ -233652,55 +233626,29 @@
       "foreign": false
     },
     {
-      "origin": "전남광주통합특별시 광양시",
-      "origin_lat": 34.9407,
-      "origin_lng": 127.6956,
-      "dest_corp": "인천원협삼산(공)",
-      "dest_market": "인천삼산",
-      "dest_lat": 37.5088,
-      "dest_lng": 126.722,
-      "trades": 23,
-      "qty": 3820.0,
-      "amount": 12737000,
-      "foreign": false
-    },
-    {
-      "origin": "경상북도 경주시",
-      "origin_lat": 35.8562,
-      "origin_lng": 129.2247,
-      "dest_corp": "포항청과㈜",
-      "dest_market": "포항",
-      "dest_lat": 36.019,
-      "dest_lng": 129.365,
-      "trades": 23,
-      "qty": 1934.3,
-      "amount": 9053300,
-      "foreign": false
-    },
-    {
-      "origin": "서울특별시 서울 중구",
+      "origin": "서울 송파구 가락동",
       "origin_lat": 37.5665,
       "origin_lng": 126.978,
-      "dest_corp": "마산청과시장㈜",
-      "dest_market": "창원내서",
-      "dest_lat": 35.21,
-      "dest_lng": 128.5562,
+      "dest_corp": "수원청과물㈜",
+      "dest_market": "수원",
+      "dest_lat": 37.279,
+      "dest_lng": 127.015,
       "trades": 23,
-      "qty": 144.60000000000002,
-      "amount": 667850,
+      "qty": 431.3,
+      "amount": 1954910,
       "foreign": false
     },
     {
-      "origin": "경상북도 경주시",
-      "origin_lat": 35.8562,
-      "origin_lng": 129.2247,
-      "dest_corp": "울산중앙청과시장㈜",
-      "dest_market": "울산",
-      "dest_lat": 35.5469,
-      "dest_lng": 129.257,
+      "origin": "경기 남양주시 진건읍",
+      "origin_lat": 37.6367,
+      "origin_lng": 127.2165,
+      "dest_corp": "안산농산물㈜",
+      "dest_market": "안산",
+      "dest_lat": 37.3139,
+      "dest_lng": 126.8308,
       "trades": 23,
-      "qty": 7616.0,
-      "amount": 3246200,
+      "qty": 2252.0,
+      "amount": 8064976,
       "foreign": false
     },
     {
@@ -233717,993 +233665,1045 @@
       "foreign": false
     },
     {
-      "origin": "서울 송파구 가락동",
-      "origin_lat": 37.5665,
-      "origin_lng": 126.978,
-      "dest_corp": "수원청과물㈜",
-      "dest_market": "수원",
-      "dest_lat": 37.279,
-      "dest_lng": 127.015,
+      "origin": "경기도 고양시",
+      "origin_lat": 37.6584,
+      "origin_lng": 126.832,
+      "dest_corp": "서부청과㈜",
+      "dest_market": "서울강서",
+      "dest_lat": 37.5665,
+      "dest_lng": 126.8275,
       "trades": 23,
-      "qty": 431.3,
-      "amount": 1954910,
+      "qty": 12837.65,
+      "amount": 22284150,
+      "foreign": false
+    },
+    {
+      "origin": "경상북도 경주시",
+      "origin_lat": 35.8562,
+      "origin_lng": 129.2247,
+      "dest_corp": "울산중앙청과시장㈜",
+      "dest_market": "울산",
+      "dest_lat": 35.5469,
+      "dest_lng": 129.257,
+      "trades": 23,
+      "qty": 7616.0,
+      "amount": 3246200,
+      "foreign": false
+    },
+    {
+      "origin": "전남광주통합특별시 광양시",
+      "origin_lat": 34.9407,
+      "origin_lng": 127.6956,
+      "dest_corp": "인천원협삼산(공)",
+      "dest_market": "인천삼산",
+      "dest_lat": 37.5088,
+      "dest_lng": 126.722,
+      "trades": 23,
+      "qty": 3820.0,
+      "amount": 12737000,
+      "foreign": false
+    },
+    {
+      "origin": "경상남도 김해시",
+      "origin_lat": 35.2341,
+      "origin_lng": 128.8891,
+      "dest_corp": "부산청과㈜",
+      "dest_market": "부산엄궁",
+      "dest_lat": 35.143,
+      "dest_lng": 128.978,
+      "trades": 23,
+      "qty": 14351.0,
+      "amount": 41916380,
+      "foreign": false
+    },
+    {
+      "origin": "경상북도 경주시",
+      "origin_lat": 35.8562,
+      "origin_lng": 129.2247,
+      "dest_corp": "포항청과㈜",
+      "dest_market": "포항",
+      "dest_lat": 36.019,
+      "dest_lng": 129.365,
+      "trades": 23,
+      "qty": 1934.3,
+      "amount": 9053300,
       "foreign": false
     }
   ],
   "price_map": {
     "사과": {
-      "안산": 2532,
-      "강릉": 1975,
-      "서울강서": 2450,
-      "대구북부": 2790,
-      "춘천": 3226,
       "순천": 3018,
-      "광주서부": 2427,
-      "청주": 2990,
-      "진주": 3195,
-      "대전오정": 3244,
-      "인천삼산": 1919,
+      "대구북부": 2790,
+      "원주": 3822,
       "광주각화": 2268,
-      "포항": 2145,
-      "창원내서": 2328,
-      "울산": 2662,
-      "안동": 2149,
-      "대전노은": 2691,
-      "전주": 3270,
-      "정읍": 2860,
-      "충주": 3654,
-      "창원팔용": 2477,
-      "인천남촌": 2594,
       "수원": 4965,
-      "구미": 2552,
-      "구리": 3317,
+      "전주": 3270,
+      "춘천": 3226,
+      "대전오정": 3244,
+      "대전노은": 2691,
+      "안산": 2532,
       "안양": 2522,
       "부산반여": 2166,
+      "안동": 2149,
+      "창원팔용": 2477,
+      "광주서부": 2427,
       "익산": 6300,
-      "부산엄궁": 1852,
-      "서울가락": 3585,
+      "서울강서": 2450,
       "천안": 3241,
-      "원주": 3822
+      "정읍": 2860,
+      "울산": 2662,
+      "진주": 3195,
+      "충주": 3654,
+      "인천삼산": 1919,
+      "인천남촌": 2594,
+      "부산엄궁": 1852,
+      "포항": 2145,
+      "구미": 2552,
+      "강릉": 1975,
+      "구리": 3317,
+      "창원내서": 2328,
+      "서울가락": 3585,
+      "청주": 2990
     },
     "딸기": {
-      "안산": 12744,
-      "강릉": 15381,
-      "서울강서": 15205,
-      "대구북부": 15645,
-      "춘천": 19375,
       "순천": 13466,
-      "광주서부": 16353,
-      "청주": 14248,
-      "진주": 13458,
-      "대전오정": 12789,
-      "인천삼산": 12781,
+      "대구북부": 15645,
+      "원주": 17203,
       "광주각화": 16312,
-      "포항": 11313,
-      "창원내서": 13093,
-      "울산": 15701,
-      "안동": 13737,
-      "대전노은": 15146,
-      "전주": 11299,
-      "정읍": 17224,
-      "충주": 14937,
-      "창원팔용": 13972,
-      "인천남촌": 14230,
       "수원": 14827,
-      "구미": 13379,
-      "구리": 15954,
+      "전주": 11299,
+      "춘천": 19375,
+      "대전오정": 12789,
+      "대전노은": 15146,
+      "안산": 12744,
       "안양": 15062,
       "부산반여": 14500,
+      "안동": 13737,
+      "창원팔용": 13972,
+      "광주서부": 16353,
       "익산": 13468,
-      "부산엄궁": 15892,
-      "서울가락": 14912,
+      "서울강서": 15205,
       "천안": 13971,
-      "원주": 17203
+      "정읍": 17224,
+      "울산": 15701,
+      "진주": 13458,
+      "충주": 14937,
+      "인천삼산": 12781,
+      "인천남촌": 14230,
+      "부산엄궁": 15892,
+      "포항": 11313,
+      "구미": 13379,
+      "강릉": 15381,
+      "구리": 15954,
+      "창원내서": 13093,
+      "서울가락": 14912,
+      "청주": 14248
     },
     "호박": {
-      "안산": 2756,
-      "강릉": 3180,
-      "서울강서": 1977,
-      "대구북부": 1836,
-      "춘천": 2999,
       "순천": 2194,
-      "광주서부": 1983,
-      "청주": 2405,
-      "진주": 1731,
-      "대전오정": 2280,
-      "인천삼산": 2273,
+      "대구북부": 1836,
+      "원주": 3331,
       "광주각화": 2016,
-      "포항": 2200,
-      "창원내서": 1777,
-      "울산": 2019,
-      "대전노은": 1522,
-      "전주": 2067,
-      "정읍": 2911,
-      "충주": 2931,
-      "창원팔용": 1589,
-      "인천남촌": 2338,
       "수원": 2069,
-      "구미": 144,
-      "구리": 2298,
+      "전주": 2067,
+      "춘천": 2999,
+      "대전오정": 2280,
+      "대전노은": 1522,
+      "안산": 2756,
       "안양": 2603,
       "부산반여": 1614,
+      "창원팔용": 1589,
+      "광주서부": 1983,
       "익산": 2442,
-      "부산엄궁": 1781,
-      "서울가락": 1785,
+      "서울강서": 1977,
       "천안": 2641,
-      "원주": 3331
+      "정읍": 2911,
+      "울산": 2019,
+      "진주": 1731,
+      "충주": 2931,
+      "인천삼산": 2273,
+      "인천남촌": 2338,
+      "부산엄궁": 1781,
+      "포항": 2200,
+      "구미": 144,
+      "강릉": 3180,
+      "구리": 2298,
+      "창원내서": 1777,
+      "서울가락": 1785,
+      "청주": 2405
     },
     "감귤": {
-      "안산": 1678,
-      "강릉": 1780,
-      "서울강서": 1862,
-      "대구북부": 2169,
-      "춘천": 2539,
       "순천": 1898,
-      "광주서부": 1888,
-      "청주": 1852,
-      "진주": 1588,
-      "대전오정": 1735,
-      "인천삼산": 1703,
+      "대구북부": 2169,
+      "원주": 3373,
       "광주각화": 1826,
-      "포항": 1623,
-      "창원내서": 1535,
-      "울산": 1939,
-      "안동": 1605,
-      "대전노은": 1869,
-      "전주": 1985,
-      "정읍": 2178,
-      "충주": 1662,
-      "창원팔용": 1508,
-      "인천남촌": 1712,
       "수원": 1379,
-      "구미": 1768,
-      "구리": 1925,
+      "전주": 1985,
+      "춘천": 2539,
+      "대전오정": 1735,
+      "대전노은": 1869,
+      "안산": 1678,
       "안양": 1630,
       "부산반여": 1739,
+      "안동": 1605,
+      "창원팔용": 1508,
+      "광주서부": 1888,
       "익산": 1957,
-      "부산엄궁": 1770,
-      "서울가락": 3557,
+      "서울강서": 1862,
       "천안": 1738,
-      "원주": 3373
+      "정읍": 2178,
+      "울산": 1939,
+      "진주": 1588,
+      "충주": 1662,
+      "인천삼산": 1703,
+      "인천남촌": 1712,
+      "부산엄궁": 1770,
+      "포항": 1623,
+      "구미": 1768,
+      "강릉": 1780,
+      "구리": 1925,
+      "창원내서": 1535,
+      "서울가락": 3557,
+      "청주": 1852
     },
     "오이": {
-      "안산": 3841,
-      "강릉": 5040,
-      "서울강서": 3299,
-      "대구북부": 3083,
-      "춘천": 7488,
       "순천": 2833,
-      "광주서부": 2993,
-      "청주": 4042,
-      "진주": 3375,
-      "대전오정": 3389,
-      "인천삼산": 3547,
+      "대구북부": 3083,
+      "원주": 5394,
       "광주각화": 2891,
-      "포항": 3792,
-      "창원내서": 2121,
-      "울산": 3118,
-      "대전노은": 3005,
-      "전주": 3142,
-      "정읍": 3466,
-      "충주": 4769,
-      "창원팔용": 5251,
-      "인천남촌": 3226,
       "수원": 3805,
-      "구리": 3510,
+      "전주": 3142,
+      "춘천": 7488,
+      "대전오정": 3389,
+      "대전노은": 3005,
+      "안산": 3841,
       "안양": 3599,
       "부산반여": 2859,
+      "창원팔용": 5251,
+      "광주서부": 2993,
       "익산": 2437,
-      "부산엄궁": 2933,
-      "서울가락": 3424,
+      "서울강서": 3299,
       "천안": 2879,
-      "원주": 5394
+      "정읍": 3466,
+      "울산": 3118,
+      "진주": 3375,
+      "충주": 4769,
+      "인천삼산": 3547,
+      "인천남촌": 3226,
+      "부산엄궁": 2933,
+      "포항": 3792,
+      "강릉": 5040,
+      "구리": 3510,
+      "창원내서": 2121,
+      "서울가락": 3424,
+      "청주": 4042
     },
     "풋고추": {
-      "안산": 4163,
-      "강릉": 5209,
-      "서울강서": 3566,
-      "대구북부": 3329,
-      "춘천": 5507,
       "순천": 3827,
-      "광주서부": 4357,
-      "청주": 3642,
-      "진주": 3737,
-      "대전오정": 3146,
-      "인천삼산": 3081,
+      "대구북부": 3329,
+      "원주": 4265,
       "광주각화": 3724,
-      "포항": 4699,
-      "창원내서": 4085,
-      "울산": 4333,
-      "대전노은": 3294,
-      "전주": 4927,
-      "정읍": 5312,
-      "충주": 4424,
-      "창원팔용": 4186,
-      "인천남촌": 3125,
       "수원": 3369,
-      "구미": 4600,
-      "구리": 3644,
+      "전주": 4927,
+      "춘천": 5507,
+      "대전오정": 3146,
+      "대전노은": 3294,
+      "안산": 4163,
       "안양": 3698,
       "부산반여": 3305,
+      "창원팔용": 4186,
+      "광주서부": 4357,
       "익산": 5159,
-      "부산엄궁": 2766,
-      "서울가락": 3343,
+      "서울강서": 3566,
       "천안": 3289,
-      "원주": 4265
+      "정읍": 5312,
+      "울산": 4333,
+      "진주": 3737,
+      "충주": 4424,
+      "인천삼산": 3081,
+      "인천남촌": 3125,
+      "부산엄궁": 2766,
+      "포항": 4699,
+      "구미": 4600,
+      "강릉": 5209,
+      "구리": 3644,
+      "창원내서": 4085,
+      "서울가락": 3343,
+      "청주": 3642
     },
     "떫은감": {
-      "안산": 1192,
-      "강릉": 1818,
-      "서울강서": 1265,
-      "대구북부": 1259,
-      "춘천": 1700,
       "순천": 588,
-      "광주서부": 788,
-      "청주": 1025,
-      "진주": 889,
-      "대전오정": 1357,
-      "인천삼산": 1313,
+      "대구북부": 1259,
+      "원주": 1165,
       "광주각화": 1267,
-      "포항": 1728,
-      "창원내서": 1336,
-      "울산": 1338,
-      "안동": 1415,
-      "대전노은": 1523,
-      "전주": 809,
-      "정읍": 765,
-      "충주": 1491,
-      "창원팔용": 1339,
-      "인천남촌": 1465,
       "수원": 1482,
-      "구미": 1180,
-      "구리": 1687,
+      "전주": 809,
+      "춘천": 1700,
+      "대전오정": 1357,
+      "대전노은": 1523,
+      "안산": 1192,
       "안양": 1331,
       "부산반여": 1136,
+      "안동": 1415,
+      "창원팔용": 1339,
+      "광주서부": 788,
       "익산": 790,
-      "부산엄궁": 1118,
-      "서울가락": 1406,
+      "서울강서": 1265,
       "천안": 1646,
-      "원주": 1165
+      "정읍": 765,
+      "울산": 1338,
+      "진주": 889,
+      "충주": 1491,
+      "인천삼산": 1313,
+      "인천남촌": 1465,
+      "부산엄궁": 1118,
+      "포항": 1728,
+      "구미": 1180,
+      "강릉": 1818,
+      "구리": 1687,
+      "창원내서": 1336,
+      "서울가락": 1406,
+      "청주": 1025
     },
     "배추": {
-      "안산": 825,
-      "강릉": 1366,
-      "서울강서": 612,
-      "대구북부": 1015,
-      "춘천": 6495,
       "순천": 701,
-      "광주서부": 995,
-      "청주": 2463,
-      "진주": 1323,
-      "대전오정": 1352,
-      "인천삼산": 991,
+      "대구북부": 1015,
+      "원주": 296,
       "광주각화": 819,
-      "포항": 411,
-      "창원내서": 902,
-      "울산": 1942,
-      "대전노은": 1543,
-      "전주": 510,
-      "정읍": 346,
-      "충주": 948,
-      "창원팔용": 843,
-      "인천남촌": 1122,
       "수원": 905,
-      "구미": 269,
-      "구리": 8903,
+      "전주": 510,
+      "춘천": 6495,
+      "대전오정": 1352,
+      "대전노은": 1543,
+      "안산": 825,
       "안양": 3693,
       "부산반여": 11655,
+      "창원팔용": 843,
+      "광주서부": 995,
       "익산": 689,
-      "부산엄궁": 11402,
-      "서울가락": 1870,
+      "서울강서": 612,
       "천안": 813,
-      "원주": 296
+      "정읍": 346,
+      "울산": 1942,
+      "진주": 1323,
+      "충주": 948,
+      "인천삼산": 991,
+      "인천남촌": 1122,
+      "부산엄궁": 11402,
+      "포항": 411,
+      "구미": 269,
+      "강릉": 1366,
+      "구리": 8903,
+      "창원내서": 902,
+      "서울가락": 1870,
+      "청주": 2463
     },
     "시금치": {
-      "안산": 5690,
-      "강릉": 4996,
-      "서울강서": 3618,
-      "대구북부": 4288,
-      "춘천": 5808,
       "순천": 5273,
-      "광주서부": 5183,
-      "청주": 5545,
-      "진주": 5065,
-      "대전오정": 4496,
-      "인천삼산": 2957,
+      "대구북부": 4288,
+      "원주": 2467,
       "광주각화": 4315,
-      "포항": 7453,
-      "창원내서": 5030,
-      "울산": 4495,
-      "대전노은": 5380,
-      "전주": 3343,
-      "정읍": 4003,
-      "충주": 4907,
-      "창원팔용": 7986,
-      "인천남촌": 3468,
       "수원": 3357,
-      "구미": 2504,
-      "구리": 4459,
+      "전주": 3343,
+      "춘천": 5808,
+      "대전오정": 4496,
+      "대전노은": 5380,
+      "안산": 5690,
       "안양": 4815,
       "부산반여": 4945,
+      "창원팔용": 7986,
+      "광주서부": 5183,
       "익산": 3279,
-      "부산엄궁": 4073,
-      "서울가락": 4123,
+      "서울강서": 3618,
       "천안": 3919,
-      "원주": 2467
+      "정읍": 4003,
+      "울산": 4495,
+      "진주": 5065,
+      "충주": 4907,
+      "인천삼산": 2957,
+      "인천남촌": 3468,
+      "부산엄궁": 4073,
+      "포항": 7453,
+      "구미": 2504,
+      "강릉": 4996,
+      "구리": 4459,
+      "창원내서": 5030,
+      "서울가락": 4123,
+      "청주": 5545
     },
     "토마토": {
-      "안산": 2545,
-      "강릉": 2360,
-      "서울강서": 1846,
-      "대구북부": 1934,
-      "춘천": 2678,
       "순천": 2491,
-      "광주서부": 2275,
-      "진주": 1998,
-      "대전오정": 2438,
-      "인천삼산": 2203,
+      "대구북부": 1934,
       "광주각화": 1718,
-      "포항": 1413,
-      "창원내서": 1645,
-      "울산": 2780,
-      "안동": 1314,
-      "대전노은": 2103,
-      "전주": 1848,
-      "정읍": 3927,
-      "창원팔용": 1941,
-      "인천남촌": 2239,
       "수원": 1973,
-      "구미": 1896,
-      "구리": 2249,
+      "전주": 1848,
+      "춘천": 2678,
+      "대전오정": 2438,
+      "대전노은": 2103,
+      "안산": 2545,
       "안양": 2438,
       "부산반여": 2082,
+      "안동": 1314,
+      "창원팔용": 1941,
+      "광주서부": 2275,
       "익산": 1988,
+      "서울강서": 1846,
+      "천안": 2400,
+      "정읍": 3927,
+      "울산": 2780,
+      "진주": 1998,
+      "인천삼산": 2203,
+      "인천남촌": 2239,
       "부산엄궁": 1769,
-      "서울가락": 1931,
-      "천안": 2400
+      "포항": 1413,
+      "구미": 1896,
+      "강릉": 2360,
+      "구리": 2249,
+      "창원내서": 1645,
+      "서울가락": 1931
     },
     "상추": {
-      "안산": 4338,
-      "강릉": 5110,
-      "서울강서": 3311,
-      "대구북부": 4382,
-      "춘천": 5758,
       "순천": 5118,
-      "광주서부": 4587,
-      "청주": 4033,
-      "진주": 4886,
-      "대전오정": 4526,
-      "인천삼산": 3956,
+      "대구북부": 4382,
+      "원주": 5650,
       "광주각화": 3731,
-      "포항": 4538,
-      "창원내서": 6302,
-      "울산": 6515,
-      "안동": 1750,
-      "대전노은": 3709,
-      "전주": 3262,
-      "정읍": 3922,
-      "충주": 4562,
-      "창원팔용": 8013,
-      "인천남촌": 3169,
       "수원": 4638,
-      "구미": 4207,
-      "구리": 3791,
+      "전주": 3262,
+      "춘천": 5758,
+      "대전오정": 4526,
+      "대전노은": 3709,
+      "안산": 4338,
       "안양": 4160,
       "부산반여": 3796,
+      "안동": 1750,
+      "창원팔용": 8013,
+      "광주서부": 4587,
       "익산": 4164,
-      "부산엄궁": 4173,
-      "서울가락": 3711,
+      "서울강서": 3311,
       "천안": 3497,
-      "원주": 5650
+      "정읍": 3922,
+      "울산": 6515,
+      "진주": 4886,
+      "충주": 4562,
+      "인천삼산": 3956,
+      "인천남촌": 3169,
+      "부산엄궁": 4173,
+      "포항": 4538,
+      "구미": 4207,
+      "강릉": 5110,
+      "구리": 3791,
+      "창원내서": 6302,
+      "서울가락": 3711,
+      "청주": 4033
     },
     "표고버섯": {
-      "안산": 2793,
-      "강릉": 7117,
-      "서울강서": 5202,
-      "대구북부": 16852,
-      "춘천": 9055,
       "순천": 5994,
-      "광주서부": 7060,
-      "청주": 6737,
-      "진주": 6521,
-      "대전오정": 5986,
-      "인천삼산": 4222,
+      "대구북부": 16852,
+      "원주": 7805,
       "광주각화": 4679,
-      "창원내서": 8000,
-      "울산": 7479,
-      "대전노은": 8382,
-      "전주": 6251,
-      "정읍": 2703,
-      "충주": 5420,
-      "창원팔용": 8625,
-      "인천남촌": 4235,
       "수원": 6989,
-      "구미": 5367,
-      "구리": 5788,
+      "전주": 6251,
+      "춘천": 9055,
+      "대전오정": 5986,
+      "대전노은": 8382,
+      "안산": 2793,
       "안양": 5701,
       "부산반여": 10640,
+      "창원팔용": 8625,
+      "광주서부": 7060,
       "익산": 5492,
-      "부산엄궁": 6039,
-      "서울가락": 5825,
+      "서울강서": 5202,
       "천안": 4760,
-      "원주": 7805
+      "정읍": 2703,
+      "울산": 7479,
+      "진주": 6521,
+      "충주": 5420,
+      "인천삼산": 4222,
+      "인천남촌": 4235,
+      "부산엄궁": 6039,
+      "구미": 5367,
+      "강릉": 7117,
+      "구리": 5788,
+      "창원내서": 8000,
+      "서울가락": 5825,
+      "청주": 6737
     },
     "방울토마토": {
-      "안산": 3954,
-      "강릉": 3978,
-      "서울강서": 3203,
-      "대구북부": 3406,
-      "춘천": 4333,
       "순천": 4578,
-      "광주서부": 2843,
-      "청주": 3730,
-      "진주": 2908,
-      "대전오정": 3314,
-      "인천삼산": 3583,
+      "대구북부": 3406,
+      "원주": 3200,
       "광주각화": 1956,
-      "포항": 5197,
-      "창원내서": 3084,
-      "울산": 4192,
-      "대전노은": 3472,
-      "전주": 2726,
-      "정읍": 4300,
-      "충주": 4983,
-      "창원팔용": 3058,
-      "인천남촌": 3608,
       "수원": 3832,
-      "구미": 4244,
-      "구리": 3717,
+      "전주": 2726,
+      "춘천": 4333,
+      "대전오정": 3314,
+      "대전노은": 3472,
+      "안산": 3954,
       "안양": 3308,
       "부산반여": 2671,
+      "창원팔용": 3058,
+      "광주서부": 2843,
       "익산": 3271,
-      "부산엄궁": 2821,
-      "서울가락": 3046,
+      "서울강서": 3203,
       "천안": 3353,
-      "원주": 3200
+      "정읍": 4300,
+      "울산": 4192,
+      "진주": 2908,
+      "충주": 4983,
+      "인천삼산": 3583,
+      "인천남촌": 3608,
+      "부산엄궁": 2821,
+      "포항": 5197,
+      "구미": 4244,
+      "강릉": 3978,
+      "구리": 3717,
+      "창원내서": 3084,
+      "서울가락": 3046,
+      "청주": 3730
     },
     "단감": {
-      "안산": 1945,
-      "강릉": 2511,
-      "서울강서": 1917,
-      "대구북부": 1921,
-      "춘천": 2650,
       "순천": 1049,
-      "광주서부": 1077,
-      "청주": 2603,
-      "진주": 1142,
-      "대전오정": 1762,
-      "인천삼산": 1617,
+      "대구북부": 1921,
+      "원주": 1596,
       "광주각화": 888,
-      "포항": 1327,
-      "창원내서": 997,
-      "울산": 1943,
-      "안동": 1557,
-      "대전노은": 2221,
-      "전주": 1671,
-      "정읍": 940,
-      "충주": 1788,
-      "창원팔용": 2419,
-      "인천남촌": 1194,
       "수원": 2273,
-      "구미": 3962,
-      "구리": 2271,
+      "전주": 1671,
+      "춘천": 2650,
+      "대전오정": 1762,
+      "대전노은": 2221,
+      "안산": 1945,
       "안양": 2087,
       "부산반여": 1525,
-      "부산엄궁": 1876,
-      "서울가락": 2151,
+      "안동": 1557,
+      "창원팔용": 2419,
+      "광주서부": 1077,
+      "서울강서": 1917,
       "천안": 2134,
-      "원주": 1596
+      "정읍": 940,
+      "울산": 1943,
+      "진주": 1142,
+      "충주": 1788,
+      "인천삼산": 1617,
+      "인천남촌": 1194,
+      "부산엄궁": 1876,
+      "포항": 1327,
+      "구미": 3962,
+      "강릉": 2511,
+      "구리": 2271,
+      "창원내서": 997,
+      "서울가락": 2151,
+      "청주": 2603
     },
     "고구마": {
-      "안산": 2690,
-      "강릉": 3113,
-      "서울강서": 1837,
-      "대구북부": 2036,
-      "춘천": 2981,
       "순천": 1602,
-      "광주서부": 1804,
-      "청주": 2039,
-      "진주": 1457,
-      "대전오정": 2401,
-      "인천삼산": 1554,
+      "대구북부": 2036,
+      "원주": 2670,
       "광주각화": 1739,
-      "포항": 1402,
-      "창원내서": 1883,
-      "울산": 2113,
-      "안동": 2041,
-      "대전노은": 2166,
-      "전주": 2107,
-      "정읍": 2372,
-      "충주": 2920,
-      "창원팔용": 2132,
-      "인천남촌": 1833,
       "수원": 1800,
-      "구리": 2035,
+      "전주": 2107,
+      "춘천": 2981,
+      "대전오정": 2401,
+      "대전노은": 2166,
+      "안산": 2690,
       "안양": 1561,
       "부산반여": 1416,
+      "안동": 2041,
+      "창원팔용": 2132,
+      "광주서부": 1804,
       "익산": 1842,
-      "부산엄궁": 2016,
-      "서울가락": 1871,
+      "서울강서": 1837,
       "천안": 1712,
-      "원주": 2670
+      "정읍": 2372,
+      "울산": 2113,
+      "진주": 1457,
+      "충주": 2920,
+      "인천삼산": 1554,
+      "인천남촌": 1833,
+      "부산엄궁": 2016,
+      "포항": 1402,
+      "강릉": 3113,
+      "구리": 2035,
+      "창원내서": 1883,
+      "서울가락": 1871,
+      "청주": 2039
     },
     "배": {
-      "안산": 1255,
-      "강릉": 5333,
-      "서울강서": 1798,
-      "대구북부": 2293,
-      "춘천": 2467,
       "순천": 1671,
-      "광주서부": 2553,
-      "청주": 2056,
-      "진주": 1977,
-      "대전오정": 2177,
-      "인천삼산": 1402,
+      "대구북부": 2293,
+      "원주": 2589,
       "광주각화": 1903,
-      "포항": 2408,
-      "창원내서": 2448,
-      "울산": 2712,
-      "안동": 1829,
-      "대전노은": 2088,
-      "전주": 1939,
-      "정읍": 1990,
-      "충주": 1567,
-      "창원팔용": 2257,
-      "인천남촌": 2291,
       "수원": 2362,
-      "구미": 2465,
-      "구리": 2432,
+      "전주": 1939,
+      "춘천": 2467,
+      "대전오정": 2177,
+      "대전노은": 2088,
+      "안산": 1255,
       "안양": 1855,
       "부산반여": 2450,
+      "안동": 1829,
+      "창원팔용": 2257,
+      "광주서부": 2553,
       "익산": 2294,
-      "부산엄궁": 2112,
-      "서울가락": 2186,
+      "서울강서": 1798,
       "천안": 3662,
-      "원주": 2589
+      "정읍": 1990,
+      "울산": 2712,
+      "진주": 1977,
+      "충주": 1567,
+      "인천삼산": 1402,
+      "인천남촌": 2291,
+      "부산엄궁": 2112,
+      "포항": 2408,
+      "구미": 2465,
+      "강릉": 5333,
+      "구리": 2432,
+      "창원내서": 2448,
+      "서울가락": 2186,
+      "청주": 2056
     },
     "새송이버섯": {
-      "안산": 3740,
-      "강릉": 4266,
-      "서울강서": 2728,
-      "대구북부": 2371,
-      "춘천": 3422,
       "순천": 2650,
-      "광주서부": 2638,
-      "청주": 2970,
-      "진주": 1967,
-      "대전오정": 3053,
-      "인천삼산": 2635,
+      "대구북부": 2371,
+      "원주": 3225,
       "광주각화": 2818,
-      "창원내서": 2069,
-      "울산": 3354,
-      "대전노은": 2887,
-      "전주": 2913,
-      "정읍": 4122,
-      "충주": 11630,
-      "창원팔용": 2570,
-      "인천남촌": 2551,
       "수원": 3439,
-      "구리": 2938,
+      "전주": 2913,
+      "춘천": 3422,
+      "대전오정": 3053,
+      "대전노은": 2887,
+      "안산": 3740,
       "안양": 3295,
       "부산반여": 2554,
+      "창원팔용": 2570,
+      "광주서부": 2638,
       "익산": 3410,
-      "부산엄궁": 2463,
-      "서울가락": 2319,
+      "서울강서": 2728,
       "천안": 2892,
-      "원주": 3225
+      "정읍": 4122,
+      "울산": 3354,
+      "진주": 1967,
+      "충주": 11630,
+      "인천삼산": 2635,
+      "인천남촌": 2551,
+      "부산엄궁": 2463,
+      "강릉": 4266,
+      "구리": 2938,
+      "창원내서": 2069,
+      "서울가락": 2319,
+      "청주": 2970
     },
     "쪽파": {
-      "안산": 3939,
-      "강릉": 6667,
-      "서울강서": 3444,
-      "대구북부": 3019,
-      "춘천": 4907,
       "순천": 2567,
-      "광주서부": 2706,
-      "청주": 5550,
-      "진주": 6150,
-      "대전오정": 4970,
-      "인천삼산": 3124,
+      "대구북부": 3019,
+      "원주": 4699,
       "광주각화": 2524,
-      "포항": 4271,
-      "창원내서": 2515,
-      "울산": 3662,
-      "대전노은": 5357,
-      "전주": 2690,
-      "정읍": 2481,
-      "충주": 4874,
-      "창원팔용": 5337,
-      "인천남촌": 3855,
       "수원": 4278,
-      "구미": 2615,
-      "구리": 4179,
+      "전주": 2690,
+      "춘천": 4907,
+      "대전오정": 4970,
+      "대전노은": 5357,
+      "안산": 3939,
       "안양": 2408,
       "부산반여": 3275,
+      "창원팔용": 5337,
+      "광주서부": 2706,
       "익산": 3538,
-      "부산엄궁": 2483,
-      "서울가락": 4306,
+      "서울강서": 3444,
       "천안": 4460,
-      "원주": 4699
+      "정읍": 2481,
+      "울산": 3662,
+      "진주": 6150,
+      "충주": 4874,
+      "인천삼산": 3124,
+      "인천남촌": 3855,
+      "부산엄궁": 2483,
+      "포항": 4271,
+      "구미": 2615,
+      "강릉": 6667,
+      "구리": 4179,
+      "창원내서": 2515,
+      "서울가락": 4306,
+      "청주": 5550
     },
     "갓": {
-      "안산": 2086,
-      "강릉": 1520,
-      "서울강서": 1034,
-      "대구북부": 2167,
-      "춘천": 1825,
       "순천": 1713,
-      "광주서부": 1824,
-      "청주": 800,
-      "진주": 5012,
-      "대전오정": 1267,
-      "인천삼산": 1131,
+      "대구북부": 2167,
       "광주각화": 1599,
-      "포항": 2372,
-      "창원내서": 3398,
-      "울산": 3170,
-      "대전노은": 3026,
-      "전주": 1507,
-      "정읍": 1797,
-      "충주": 1065,
-      "창원팔용": 7936,
-      "인천남촌": 1298,
       "수원": 2358,
-      "구미": 1175,
-      "구리": 1060,
+      "전주": 1507,
+      "춘천": 1825,
+      "대전오정": 1267,
+      "대전노은": 3026,
+      "안산": 2086,
       "안양": 1758,
       "부산반여": 2256,
+      "창원팔용": 7936,
+      "광주서부": 1824,
       "익산": 1940,
+      "서울강서": 1034,
+      "천안": 1116,
+      "정읍": 1797,
+      "울산": 3170,
+      "진주": 5012,
+      "충주": 1065,
+      "인천삼산": 1131,
+      "인천남촌": 1298,
       "부산엄궁": 2821,
+      "포항": 2372,
+      "구미": 1175,
+      "강릉": 1520,
+      "구리": 1060,
+      "창원내서": 3398,
       "서울가락": 1133,
-      "천안": 1116
+      "청주": 800
     },
     "깻잎": {
-      "안산": 8919,
-      "강릉": 9251,
-      "서울강서": 6989,
-      "대구북부": 5207,
-      "춘천": 12787,
       "순천": 9087,
-      "광주서부": 12059,
-      "청주": 13083,
-      "진주": 8100,
-      "대전오정": 7522,
-      "인천삼산": 6515,
+      "대구북부": 5207,
+      "원주": 6284,
       "광주각화": 6429,
-      "창원내서": 5082,
-      "울산": 7529,
-      "대전노은": 8961,
-      "전주": 6466,
-      "정읍": 13103,
-      "충주": 8862,
-      "창원팔용": 6870,
-      "인천남촌": 7297,
       "수원": 10197,
-      "구미": 9000,
-      "구리": 8649,
+      "전주": 6466,
+      "춘천": 12787,
+      "대전오정": 7522,
+      "대전노은": 8961,
+      "안산": 8919,
       "안양": 9102,
       "부산반여": 5396,
+      "창원팔용": 6870,
+      "광주서부": 12059,
       "익산": 11979,
-      "부산엄궁": 5229,
-      "서울가락": 7278,
+      "서울강서": 6989,
       "천안": 9027,
-      "원주": 6284
+      "정읍": 13103,
+      "울산": 7529,
+      "진주": 8100,
+      "충주": 8862,
+      "인천삼산": 6515,
+      "인천남촌": 7297,
+      "부산엄궁": 5229,
+      "구미": 9000,
+      "강릉": 9251,
+      "구리": 8649,
+      "창원내서": 5082,
+      "서울가락": 7278,
+      "청주": 13083
     },
     "파프리카": {
-      "안산": 3719,
-      "강릉": 3898,
-      "서울강서": 2506,
-      "대구북부": 3276,
-      "춘천": 3542,
       "순천": 1000,
-      "광주서부": 4105,
-      "청주": 4401,
-      "진주": 2729,
-      "대전오정": 4418,
-      "인천삼산": 2260,
+      "대구북부": 3276,
       "광주각화": 3745,
-      "창원내서": 2740,
-      "울산": 2675,
-      "대전노은": 2967,
-      "전주": 3309,
-      "정읍": 5213,
-      "충주": 3866,
-      "창원팔용": 4015,
-      "인천남촌": 2460,
       "수원": 2780,
-      "구리": 3177,
+      "전주": 3309,
+      "춘천": 3542,
+      "대전오정": 4418,
+      "대전노은": 2967,
+      "안산": 3719,
       "안양": 3172,
       "부산반여": 2857,
+      "창원팔용": 4015,
+      "광주서부": 4105,
       "익산": 3444,
+      "서울강서": 2506,
+      "천안": 2730,
+      "정읍": 5213,
+      "울산": 2675,
+      "진주": 2729,
+      "충주": 3866,
+      "인천삼산": 2260,
+      "인천남촌": 2460,
       "부산엄궁": 3390,
+      "강릉": 3898,
+      "구리": 3177,
+      "창원내서": 2740,
       "서울가락": 2475,
-      "천안": 2730
+      "청주": 4401
     },
     "포도": {
-      "안산": 5542,
-      "강릉": 3708,
-      "서울강서": 2980,
-      "대구북부": 4923,
-      "춘천": 6323,
       "순천": 4297,
-      "광주서부": 3608,
-      "청주": 4861,
-      "진주": 4304,
-      "대전오정": 4483,
-      "인천삼산": 2872,
+      "대구북부": 4923,
       "광주각화": 4197,
-      "포항": 3357,
-      "창원내서": 3554,
-      "울산": 3715,
-      "안동": 2841,
-      "대전노은": 3531,
-      "전주": 4523,
-      "정읍": 5229,
-      "충주": 3774,
-      "창원팔용": 3939,
-      "인천남촌": 3792,
       "수원": 3345,
-      "구미": 2762,
-      "구리": 3951,
+      "전주": 4523,
+      "춘천": 6323,
+      "대전오정": 4483,
+      "대전노은": 3531,
+      "안산": 5542,
       "안양": 4733,
       "부산반여": 3552,
+      "안동": 2841,
+      "창원팔용": 3939,
+      "광주서부": 3608,
       "익산": 3769,
+      "서울강서": 2980,
+      "천안": 3455,
+      "정읍": 5229,
+      "울산": 3715,
+      "진주": 4304,
+      "충주": 3774,
+      "인천삼산": 2872,
+      "인천남촌": 3792,
       "부산엄궁": 3495,
+      "포항": 3357,
+      "구미": 2762,
+      "강릉": 3708,
+      "구리": 3951,
+      "창원내서": 3554,
       "서울가락": 3619,
-      "천안": 3455
+      "청주": 4861
     },
     "대파": {
-      "안산": 1743,
-      "강릉": 1039,
-      "서울강서": 840,
-      "대구북부": 1130,
-      "춘천": 2098,
       "순천": 1889,
-      "광주서부": 1503,
-      "청주": 794,
-      "진주": 4790,
-      "대전오정": 1198,
-      "인천삼산": 1397,
+      "대구북부": 1130,
+      "원주": 1069,
       "광주각화": 1200,
-      "포항": 756,
-      "창원내서": 1458,
-      "울산": 1502,
-      "대전노은": 1097,
-      "전주": 1412,
-      "정읍": 1415,
-      "충주": 951,
-      "창원팔용": 1253,
-      "인천남촌": 1317,
       "수원": 1493,
-      "구미": 998,
-      "구리": 1337,
+      "전주": 1412,
+      "춘천": 2098,
+      "대전오정": 1198,
+      "대전노은": 1097,
+      "안산": 1743,
       "안양": 1684,
       "부산반여": 1726,
+      "창원팔용": 1253,
+      "광주서부": 1503,
       "익산": 1198,
-      "부산엄궁": 1396,
-      "서울가락": 1275,
+      "서울강서": 840,
       "천안": 1029,
-      "원주": 1069
+      "정읍": 1415,
+      "울산": 1502,
+      "진주": 4790,
+      "충주": 951,
+      "인천삼산": 1397,
+      "인천남촌": 1317,
+      "부산엄궁": 1396,
+      "포항": 756,
+      "구미": 998,
+      "강릉": 1039,
+      "구리": 1337,
+      "창원내서": 1458,
+      "서울가락": 1275,
+      "청주": 794
     },
     "얼갈이배추": {
-      "안산": 2032,
-      "강릉": 2541,
-      "서울강서": 1210,
-      "대구북부": 1265,
-      "춘천": 3945,
       "순천": 1312,
-      "광주서부": 2654,
-      "청주": 2903,
-      "진주": 3390,
-      "대전오정": 1289,
-      "인천삼산": 1416,
+      "대구북부": 1265,
+      "원주": 3178,
       "광주각화": 1689,
-      "포항": 2325,
-      "창원내서": 2438,
-      "울산": 2485,
-      "대전노은": 2215,
-      "전주": 2852,
-      "정읍": 1961,
-      "충주": 2501,
-      "창원팔용": 1417,
-      "인천남촌": 1476,
       "수원": 1786,
-      "구리": 1574,
+      "전주": 2852,
+      "춘천": 3945,
+      "대전오정": 1289,
+      "대전노은": 2215,
+      "안산": 2032,
       "안양": 1362,
       "부산반여": 1746,
+      "창원팔용": 1417,
+      "광주서부": 2654,
       "익산": 2861,
-      "부산엄궁": 1706,
-      "서울가락": 1279,
+      "서울강서": 1210,
       "천안": 1615,
-      "원주": 3178
+      "정읍": 1961,
+      "울산": 2485,
+      "진주": 3390,
+      "충주": 2501,
+      "인천삼산": 1416,
+      "인천남촌": 1476,
+      "부산엄궁": 1706,
+      "포항": 2325,
+      "강릉": 2541,
+      "구리": 1574,
+      "창원내서": 2438,
+      "서울가락": 1279,
+      "청주": 2903
     },
     "무": {
-      "안산": 3375,
-      "강릉": 2593,
-      "서울강서": 335,
-      "대구북부": 331,
-      "춘천": 569,
       "순천": 432,
-      "광주서부": 432,
-      "청주": 411,
-      "진주": 354,
-      "대전오정": 276,
-      "인천삼산": 585,
+      "대구북부": 331,
+      "원주": 545,
       "광주각화": 457,
-      "포항": 351,
-      "창원내서": 287,
-      "울산": 313,
-      "대전노은": 728,
-      "전주": 271,
-      "정읍": 632,
-      "충주": 590,
-      "창원팔용": 194,
-      "인천남촌": 1467,
       "수원": 414,
-      "구미": 1149,
-      "구리": 489,
+      "전주": 271,
+      "춘천": 569,
+      "대전오정": 276,
+      "대전노은": 728,
+      "안산": 3375,
       "안양": 433,
       "부산반여": 298,
+      "창원팔용": 194,
+      "광주서부": 432,
       "익산": 1346,
-      "부산엄궁": 383,
-      "서울가락": 458,
+      "서울강서": 335,
       "천안": 670,
-      "원주": 545
+      "정읍": 632,
+      "울산": 313,
+      "진주": 354,
+      "충주": 590,
+      "인천삼산": 585,
+      "인천남촌": 1467,
+      "부산엄궁": 383,
+      "포항": 351,
+      "구미": 1149,
+      "강릉": 2593,
+      "구리": 489,
+      "창원내서": 287,
+      "서울가락": 458,
+      "청주": 411
     },
     "만감": {
-      "강릉": 5167,
-      "서울강서": 4025,
-      "대구북부": 4031,
       "순천": 5153,
-      "광주서부": 4002,
-      "청주": 2847,
-      "진주": 1396,
-      "대전오정": 4571,
-      "인천삼산": 4075,
+      "대구북부": 4031,
       "광주각화": 2136,
-      "창원내서": 3500,
-      "울산": 4002,
-      "안동": 3189,
-      "대전노은": 2774,
-      "전주": 3171,
-      "정읍": 3628,
-      "충주": 2451,
-      "인천남촌": 2606,
       "수원": 4378,
-      "구미": 2220,
-      "구리": 3168,
+      "전주": 3171,
+      "대전오정": 4571,
+      "대전노은": 2774,
       "안양": 2976,
       "부산반여": 4409,
+      "안동": 3189,
+      "광주서부": 4002,
       "익산": 3716,
+      "서울강서": 4025,
+      "천안": 2567,
+      "정읍": 3628,
+      "울산": 4002,
+      "진주": 1396,
+      "충주": 2451,
+      "인천삼산": 4075,
+      "인천남촌": 2606,
       "부산엄궁": 2926,
+      "구미": 2220,
+      "강릉": 5167,
+      "구리": 3168,
+      "창원내서": 3500,
       "서울가락": 3566,
-      "천안": 2567
+      "청주": 2847
     },
     "가지": {
-      "안산": 3024,
-      "강릉": 2842,
-      "서울강서": 2801,
-      "대구북부": 2874,
-      "춘천": 3705,
       "순천": 3614,
-      "광주서부": 2757,
-      "청주": 3156,
-      "진주": 2447,
-      "대전오정": 3086,
-      "인천삼산": 2620,
+      "대구북부": 2874,
+      "원주": 3460,
       "광주각화": 2962,
-      "포항": 1832,
-      "창원내서": 2025,
-      "울산": 2368,
-      "대전노은": 3107,
-      "전주": 3028,
-      "정읍": 3033,
-      "충주": 2910,
-      "창원팔용": 2800,
-      "인천남촌": 2338,
       "수원": 2690,
-      "구리": 2500,
+      "전주": 3028,
+      "춘천": 3705,
+      "대전오정": 3086,
+      "대전노은": 3107,
+      "안산": 3024,
       "안양": 2494,
       "부산반여": 2000,
+      "창원팔용": 2800,
+      "광주서부": 2757,
       "익산": 3956,
-      "부산엄궁": 2278,
-      "서울가락": 2008,
+      "서울강서": 2801,
       "천안": 2402,
-      "원주": 3460
+      "정읍": 3033,
+      "울산": 2368,
+      "진주": 2447,
+      "충주": 2910,
+      "인천삼산": 2620,
+      "인천남촌": 2338,
+      "부산엄궁": 2278,
+      "포항": 1832,
+      "강릉": 2842,
+      "구리": 2500,
+      "창원내서": 2025,
+      "서울가락": 2008,
+      "청주": 3156
     },
     "브로콜리(녹색꽃양배추)": {
-      "안산": 2682,
-      "강릉": 3388,
-      "서울강서": 2306,
-      "대구북부": 2209,
-      "춘천": 3535,
       "순천": 2713,
-      "광주서부": 2444,
-      "청주": 2759,
-      "진주": 4795,
-      "대전오정": 2680,
-      "인천삼산": 2682,
+      "대구북부": 2209,
+      "원주": 2798,
       "광주각화": 1748,
-      "포항": 1814,
-      "창원내서": 1763,
-      "울산": 2701,
-      "대전노은": 4215,
-      "전주": 3219,
-      "정읍": 3475,
-      "충주": 3233,
-      "창원팔용": 1056,
-      "인천남촌": 2446,
       "수원": 3550,
-      "구리": 2870,
+      "전주": 3219,
+      "춘천": 3535,
+      "대전오정": 2680,
+      "대전노은": 4215,
+      "안산": 2682,
       "안양": 3175,
       "부산반여": 2887,
+      "창원팔용": 1056,
+      "광주서부": 2444,
       "익산": 1752,
-      "부산엄궁": 2313,
-      "서울가락": 2580,
+      "서울강서": 2306,
       "천안": 2210,
-      "원주": 2798
+      "정읍": 3475,
+      "울산": 2701,
+      "진주": 4795,
+      "충주": 3233,
+      "인천삼산": 2682,
+      "인천남촌": 2446,
+      "부산엄궁": 2313,
+      "포항": 1814,
+      "강릉": 3388,
+      "구리": 2870,
+      "창원내서": 1763,
+      "서울가락": 2580,
+      "청주": 2759
     },
     "부추": {
-      "안산": 8856,
-      "강릉": 28146,
-      "서울강서": 6736,
-      "대구북부": 5311,
-      "춘천": 8411,
       "순천": 4312,
-      "광주서부": 11148,
-      "청주": 21519,
-      "진주": 21070,
-      "대전오정": 17640,
-      "인천삼산": 7439,
+      "대구북부": 5311,
+      "원주": 4200,
       "광주각화": 4575,
-      "포항": 3800,
-      "창원내서": 17501,
-      "울산": 14909,
-      "대전노은": 23041,
-      "전주": 14660,
-      "정읍": 6508,
-      "충주": 8061,
-      "창원팔용": 19164,
-      "인천남촌": 5075,
       "수원": 8469,
-      "구리": 15474,
+      "전주": 14660,
+      "춘천": 8411,
+      "대전오정": 17640,
+      "대전노은": 23041,
+      "안산": 8856,
       "안양": 6720,
       "부산반여": 11772,
+      "창원팔용": 19164,
+      "광주서부": 11148,
       "익산": 4393,
-      "부산엄궁": 8779,
-      "서울가락": 12100,
+      "서울강서": 6748,
       "천안": 6300,
-      "원주": 4200
+      "정읍": 6508,
+      "울산": 14909,
+      "진주": 21070,
+      "충주": 8061,
+      "인천삼산": 7439,
+      "인천남촌": 5075,
+      "부산엄궁": 8779,
+      "포항": 3800,
+      "강릉": 28146,
+      "구리": 15474,
+      "창원내서": 17501,
+      "서울가락": 12100,
+      "청주": 21519
     },
     "느타리버섯": {
-      "안산": 3399,
-      "강릉": 3884,
-      "서울강서": 2852,
-      "대구북부": 4923,
-      "춘천": 4367,
       "순천": 3894,
-      "광주서부": 4252,
-      "청주": 2740,
-      "진주": 4288,
-      "대전오정": 2770,
-      "인천삼산": 2764,
+      "대구북부": 4923,
+      "원주": 2997,
       "광주각화": 3670,
-      "울산": 4406,
-      "대전노은": 2965,
-      "전주": 2598,
-      "정읍": 3265,
-      "충주": 2852,
-      "창원팔용": 4034,
-      "인천남촌": 2885,
       "수원": 2985,
-      "구리": 3249,
+      "전주": 2598,
+      "춘천": 4367,
+      "대전오정": 2770,
+      "대전노은": 2965,
+      "안산": 3399,
       "안양": 2784,
       "부산반여": 3979,
+      "창원팔용": 4034,
+      "광주서부": 4252,
       "익산": 3335,
-      "부산엄궁": 3395,
-      "서울가락": 3101,
+      "서울강서": 2852,
       "천안": 2526,
-      "원주": 2997
+      "정읍": 3265,
+      "울산": 4406,
+      "진주": 4288,
+      "충주": 2852,
+      "인천삼산": 2764,
+      "인천남촌": 2885,
+      "부산엄궁": 3395,
+      "강릉": 3884,
+      "구리": 3249,
+      "서울가락": 3101,
+      "청주": 2740
     }
   }
 }
