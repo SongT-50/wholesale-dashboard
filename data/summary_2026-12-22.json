@@ -58256,28 +58256,40 @@
           "trades": 105,
           "qty": 7510.5,
           "amount": 149809900,
-          "avg_price_kg": 18047
+          "avg_price_kg": 18047,
+          "price_change": {
+            "d1": 23.3
+          }
         },
         {
           "name": "감귤",
           "trades": 65,
           "qty": 42632.0,
           "amount": 120486500,
-          "avg_price_kg": 3375
+          "avg_price_kg": 3375,
+          "price_change": {
+            "d1": 26.4
+          }
         },
         {
           "name": "배",
           "trades": 44,
           "qty": 7020.0,
           "amount": 18499500,
-          "avg_price_kg": 2216
+          "avg_price_kg": 2216,
+          "price_change": {
+            "d1": -8.0
+          }
         },
         {
           "name": "만감",
           "trades": 31,
           "qty": 3702.0,
           "amount": 24580000,
-          "avg_price_kg": 6159
+          "avg_price_kg": 6159,
+          "price_change": {
+            "d1": 3.0
+          }
         },
         {
           "name": "느타리버섯",
@@ -58286,6 +58298,7 @@
           "amount": 12450100,
           "avg_price_kg": 3017,
           "price_change": {
+            "d1": -1.8,
             "w1": -46.0
           }
         },
@@ -58294,49 +58307,70 @@
           "trades": 25,
           "qty": 5210.0,
           "amount": 10519000,
-          "avg_price_kg": 2438
+          "avg_price_kg": 2438,
+          "price_change": {
+            "d1": -15.5
+          }
         },
         {
           "name": "새송이버섯",
           "trades": 25,
           "qty": 7636.0,
           "amount": 23800100,
-          "avg_price_kg": 3329
+          "avg_price_kg": 3329,
+          "price_change": {
+            "d1": 3.4
+          }
         },
         {
           "name": "떫은감",
           "trades": 18,
           "qty": 1366.5,
           "amount": 1909500,
-          "avg_price_kg": 1346
+          "avg_price_kg": 1346,
+          "price_change": {
+            "d1": -15.9
+          }
         },
         {
           "name": "방울토마토",
           "trades": 13,
           "qty": 1317.0,
           "amount": 7597000,
-          "avg_price_kg": 5523
+          "avg_price_kg": 5523,
+          "price_change": {
+            "d1": 1.0
+          }
         },
         {
           "name": "오이",
           "trades": 12,
           "qty": 800.0,
           "amount": 6209000,
-          "avg_price_kg": 6442
+          "avg_price_kg": 6442,
+          "price_change": {
+            "d1": 0.2
+          }
         },
         {
           "name": "사과",
           "trades": 11,
           "qty": 1050.0,
           "amount": 5010000,
-          "avg_price_kg": 4489
+          "avg_price_kg": 4489,
+          "price_change": {
+            "d1": 33.4
+          }
         },
         {
           "name": "곶감",
           "trades": 11,
           "qty": 311.3,
           "amount": 2607900,
-          "avg_price_kg": 8140
+          "avg_price_kg": 8140,
+          "price_change": {
+            "d1": -19.1
+          }
         },
         {
           "name": "표고버섯",
@@ -58345,6 +58379,7 @@
           "amount": 23637600,
           "avg_price_kg": 8823,
           "price_change": {
+            "d1": 93.8,
             "w1": -77.0
           }
         },
@@ -58362,6 +58397,7 @@
           "amount": 7328800,
           "avg_price_kg": 8881,
           "price_change": {
+            "d1": 24.1,
             "w1": -6.5
           }
         },
@@ -58370,7 +58406,10 @@
           "trades": 8,
           "qty": 823.0,
           "amount": 4100000,
-          "avg_price_kg": 4672
+          "avg_price_kg": 4672,
+          "price_change": {
+            "d1": -14.2
+          }
         },
         {
           "name": "팽이버섯",
@@ -58379,6 +58418,7 @@
           "amount": 14735000,
           "avg_price_kg": 3510,
           "price_change": {
+            "d1": 18.6,
             "w1": 56.0
           }
         },
@@ -58397,42 +58437,60 @@
           "trades": 7,
           "qty": 1350.0,
           "amount": 1230800,
-          "avg_price_kg": 871
+          "avg_price_kg": 871,
+          "price_change": {
+            "d1": -10.2
+          }
         },
         {
           "name": "참다래(키위)",
           "trades": 6,
           "qty": 1588.0,
           "amount": 5000000,
-          "avg_price_kg": 3882
+          "avg_price_kg": 3882,
+          "price_change": {
+            "d1": 33.2
+          }
         },
         {
           "name": "토마토",
           "trades": 6,
           "qty": 3645.0,
           "amount": 7286000,
-          "avg_price_kg": 1688
+          "avg_price_kg": 1688,
+          "price_change": {
+            "d1": 1.7
+          }
         },
         {
           "name": "호박",
           "trades": 5,
           "qty": 336.0,
           "amount": 1574000,
-          "avg_price_kg": 4250
+          "avg_price_kg": 4250,
+          "price_change": {
+            "d1": 21.6
+          }
         },
         {
           "name": "시금치",
           "trades": 5,
           "qty": 1182.25,
           "amount": 5888700,
-          "avg_price_kg": 4332
+          "avg_price_kg": 4332,
+          "price_change": {
+            "d1": 9.8
+          }
         },
         {
           "name": "깻잎",
           "trades": 5,
           "qty": 297.0,
           "amount": 5502800,
-          "avg_price_kg": 15971
+          "avg_price_kg": 15971,
+          "price_change": {
+            "d1": 10.0
+          }
         },
         {
           "name": "양배추",
@@ -58446,28 +58504,40 @@
           "trades": 5,
           "qty": 566.0,
           "amount": 5760000,
-          "avg_price_kg": 8349
+          "avg_price_kg": 8349,
+          "price_change": {
+            "d1": -23.0
+          }
         },
         {
           "name": "바나나",
           "trades": 4,
           "qty": 9529.0,
           "amount": 15006500,
-          "avg_price_kg": 1502
+          "avg_price_kg": 1502,
+          "price_change": {
+            "d1": -9.8
+          }
         },
         {
           "name": "상추",
           "trades": 4,
           "qty": 348.0,
           "amount": 4619700,
-          "avg_price_kg": 13203
+          "avg_price_kg": 13203,
+          "price_change": {
+            "d1": 13.0
+          }
         },
         {
           "name": "브로콜리(녹색꽃양배추)",
           "trades": 4,
           "qty": 1504.0,
           "amount": 3068300,
-          "avg_price_kg": 2003
+          "avg_price_kg": 2003,
+          "price_change": {
+            "d1": 15.2
+          }
         },
         {
           "name": "마",
@@ -58481,7 +58551,10 @@
           "trades": 4,
           "qty": 230.0,
           "amount": 955000,
-          "avg_price_kg": 4136
+          "avg_price_kg": 4136,
+          "price_change": {
+            "d1": 4.7
+          }
         },
         {
           "name": "멜론",
@@ -58495,63 +58568,90 @@
           "trades": 3,
           "qty": 160.0,
           "amount": 362000,
-          "avg_price_kg": 1378
+          "avg_price_kg": 1378,
+          "price_change": {
+            "d1": -24.8
+          }
         },
         {
           "name": "만가닥",
           "trades": 3,
           "qty": 1310.0,
           "amount": 3759500,
-          "avg_price_kg": 3050
+          "avg_price_kg": 3050,
+          "price_change": {
+            "d1": 7.2
+          }
         },
         {
           "name": "냉이",
           "trades": 3,
           "qty": 40.0,
           "amount": 463400,
-          "avg_price_kg": 11517
+          "avg_price_kg": 11517,
+          "price_change": {
+            "d1": -7.9
+          }
         },
         {
           "name": "배추",
           "trades": 2,
           "qty": 2048.0,
           "amount": 1707200,
-          "avg_price_kg": 700
+          "avg_price_kg": 700,
+          "price_change": {
+            "d1": -4.2
+          }
         },
         {
           "name": "쌈추",
           "trades": 2,
           "qty": 102.0,
           "amount": 1024500,
-          "avg_price_kg": 9900
+          "avg_price_kg": 9900,
+          "price_change": {
+            "d1": 3.9
+          }
         },
         {
           "name": "적채",
           "trades": 2,
           "qty": 264.0,
           "amount": 186600,
-          "avg_price_kg": 691
+          "avg_price_kg": 691,
+          "price_change": {
+            "d1": 16.3
+          }
         },
         {
           "name": "참나물",
           "trades": 2,
           "qty": 300.0,
           "amount": 1323500,
-          "avg_price_kg": 4322
+          "avg_price_kg": 4322,
+          "price_change": {
+            "d1": -25.6
+          }
         },
         {
           "name": "부추",
           "trades": 2,
           "qty": 924.0,
           "amount": 5670000,
-          "avg_price_kg": 6169
+          "avg_price_kg": 6169,
+          "price_change": {
+            "d1": 2.1
+          }
         },
         {
           "name": "홍고추",
           "trades": 2,
           "qty": 130.0,
           "amount": 547000,
-          "avg_price_kg": 3550
+          "avg_price_kg": 3550,
+          "price_change": {
+            "d1": -64.5
+          }
         },
         {
           "name": "감자",
@@ -58565,7 +58665,10 @@
           "trades": 1,
           "qty": 420.0,
           "amount": 672000,
-          "avg_price_kg": 1600
+          "avg_price_kg": 1600,
+          "price_change": {
+            "d1": 29.6
+          }
         },
         {
           "name": "치커리",
@@ -58586,49 +58689,70 @@
           "trades": 1,
           "qty": 64.0,
           "amount": 122800,
-          "avg_price_kg": 1919
+          "avg_price_kg": 1919,
+          "price_change": {
+            "d1": -11.4
+          }
         },
         {
           "name": "얼갈이배추",
           "trades": 1,
           "qty": 56.0,
           "amount": 58800,
-          "avg_price_kg": 1050
+          "avg_price_kg": 1050,
+          "price_change": {
+            "d1": -19.2
+          }
         },
         {
           "name": "동초",
           "trades": 1,
           "qty": 60.0,
           "amount": 330000,
-          "avg_price_kg": 5500
+          "avg_price_kg": 5500,
+          "price_change": {
+            "d1": 12.8
+          }
         },
         {
           "name": "취나물",
           "trades": 1,
           "qty": 28.0,
           "amount": 287000,
-          "avg_price_kg": 10250
+          "avg_price_kg": 10250,
+          "price_change": {
+            "d1": 2.5
+          }
         },
         {
           "name": "미나리",
           "trades": 1,
           "qty": 40.0,
           "amount": 464000,
-          "avg_price_kg": 11600
+          "avg_price_kg": 11600,
+          "price_change": {
+            "d1": 20.2
+          }
         },
         {
           "name": "알타리무",
           "trades": 1,
           "qty": 203.0,
           "amount": 92800,
-          "avg_price_kg": 457
+          "avg_price_kg": 457,
+          "price_change": {
+            "d1": -27.3
+          }
         },
         {
           "name": "대파",
           "trades": 1,
           "qty": 470.0,
           "amount": 752000,
-          "avg_price_kg": 1600
+          "avg_price_kg": 1600,
+          "price_change": {
+            "d1": 6.7
+          }
         },
         {
           "name": "도라지",
@@ -58642,56 +58766,80 @@
           "trades": 1,
           "qty": 276.0,
           "amount": 677000,
-          "avg_price_kg": 2453
+          "avg_price_kg": 2453,
+          "price_change": {
+            "d1": 1.0
+          }
         },
         {
           "name": "레몬",
           "trades": 1,
           "qty": 170.0,
           "amount": 623000,
-          "avg_price_kg": 3665
+          "avg_price_kg": 3665,
+          "price_change": {
+            "d1": 0.4
+          }
         },
         {
           "name": "석류",
           "trades": 1,
           "qty": 25.0,
           "amount": 279000,
-          "avg_price_kg": 11160
+          "avg_price_kg": 11160,
+          "price_change": {
+            "d1": -7.0
+          }
         },
         {
           "name": "아보카도",
           "trades": 1,
           "qty": 15.0,
           "amount": 81000,
-          "avg_price_kg": 5400
+          "avg_price_kg": 5400,
+          "price_change": {
+            "d1": 10.7
+          }
         },
         {
           "name": "망고",
           "trades": 1,
           "qty": 15.0,
           "amount": 234000,
-          "avg_price_kg": 15600
+          "avg_price_kg": 15600,
+          "price_change": {
+            "d1": 32.2
+          }
         },
         {
           "name": "체리",
           "trades": 1,
           "qty": 50.0,
           "amount": 971600,
-          "avg_price_kg": 19432
+          "avg_price_kg": 19432,
+          "price_change": {
+            "d1": -5.7
+          }
         },
         {
           "name": "용과",
           "trades": 1,
           "qty": 75.0,
           "amount": 355000,
-          "avg_price_kg": 4733
+          "avg_price_kg": 4733,
+          "price_change": {
+            "d1": 6.7
+          }
         },
         {
           "name": "블루베리",
           "trades": 1,
           "qty": 13.5,
           "amount": 398000,
-          "avg_price_kg": 29481
+          "avg_price_kg": 29481,
+          "price_change": {
+            "d1": -0.3
+          }
         }
       ],
       "origins": [
@@ -60827,6 +60975,10 @@
         ]
       },
       "price_change": {
+        "d1": {
+          "amount": -23.7,
+          "qty": -22.3
+        },
         "w1": {
           "amount": 14059.3,
           "qty": 48143.8
@@ -164097,56 +164249,88 @@
           "trades": 53,
           "qty": 3431.0,
           "amount": 17826100,
-          "avg_price_kg": 4989
+          "avg_price_kg": 4989,
+          "price_change": {
+            "d1": -14.8,
+            "w1": 230.4
+          }
         },
         {
           "name": "딸기",
           "trades": 21,
           "qty": 1116.0,
           "amount": 24551200,
-          "avg_price_kg": 19494
+          "avg_price_kg": 19494,
+          "price_change": {
+            "d1": 20.5,
+            "w1": 73.2
+          }
         },
         {
           "name": "감귤",
           "trades": 14,
           "qty": 7560.0,
           "amount": 17003500,
-          "avg_price_kg": 1911
+          "avg_price_kg": 1911,
+          "price_change": {
+            "d1": 5.4,
+            "w1": 23.4
+          }
         },
         {
           "name": "사과",
           "trades": 8,
           "qty": 960.0,
           "amount": 4351500,
-          "avg_price_kg": 3600
+          "avg_price_kg": 3600,
+          "price_change": {
+            "d1": 17.2,
+            "w1": 16.1
+          }
         },
         {
           "name": "쪽파",
           "trades": 7,
           "qty": 401.0,
           "amount": 1463500,
-          "avg_price_kg": 4500
+          "avg_price_kg": 4500,
+          "price_change": {
+            "d1": 7.6,
+            "w1": -14.7
+          }
         },
         {
           "name": "배",
           "trades": 6,
           "qty": 1350.0,
           "amount": 5753500,
-          "avg_price_kg": 3728
+          "avg_price_kg": 3728,
+          "price_change": {
+            "d1": 71.9,
+            "w1": 70.5
+          }
         },
         {
           "name": "시금치",
           "trades": 6,
           "qty": 766.0,
           "amount": 2113500,
-          "avg_price_kg": 4614
+          "avg_price_kg": 4614,
+          "price_change": {
+            "d1": 34.3,
+            "w1": 10.7
+          }
         },
         {
           "name": "떫은감",
           "trades": 5,
           "qty": 760.0,
           "amount": 947500,
-          "avg_price_kg": 1199
+          "avg_price_kg": 1199,
+          "price_change": {
+            "d1": -12.4,
+            "w1": -27.2
+          }
         },
         {
           "name": "수박",
@@ -164167,322 +164351,501 @@
           "trades": 4,
           "qty": 320.0,
           "amount": 717000,
-          "avg_price_kg": 2140
+          "avg_price_kg": 2140,
+          "price_change": {
+            "d1": -13.1,
+            "w1": 24.4
+          }
         },
         {
           "name": "얼갈이배추",
           "trades": 4,
           "qty": 166.0,
           "amount": 623200,
-          "avg_price_kg": 3321
+          "avg_price_kg": 3321,
+          "price_change": {
+            "d1": -4.0,
+            "w1": 8.7
+          }
         },
         {
           "name": "상추",
           "trades": 4,
           "qty": 232.0,
           "amount": 2950000,
-          "avg_price_kg": 11522
+          "avg_price_kg": 11522,
+          "price_change": {
+            "d1": 0.6,
+            "w1": 99.4
+          }
         },
         {
           "name": "깻잎",
           "trades": 4,
           "qty": 106.0,
           "amount": 2197600,
-          "avg_price_kg": 20619
+          "avg_price_kg": 20619,
+          "price_change": {
+            "d1": -0.7,
+            "w1": 100.5
+          }
         },
         {
           "name": "콜라비(순무양배추)",
           "trades": 4,
           "qty": 585.0,
           "amount": 466000,
-          "avg_price_kg": 807
+          "avg_price_kg": 807,
+          "price_change": {
+            "w1": -39.5
+          }
         },
         {
           "name": "대파",
           "trades": 4,
           "qty": 3100.0,
           "amount": 4825000,
-          "avg_price_kg": 1512
+          "avg_price_kg": 1512,
+          "price_change": {
+            "d1": -12.8,
+            "w1": -12.3
+          }
         },
         {
           "name": "바나나",
           "trades": 4,
           "qty": 585.0,
           "amount": 1030000,
-          "avg_price_kg": 1731
+          "avg_price_kg": 1731,
+          "price_change": {
+            "d1": -4.0,
+            "w1": 5.3
+          }
         },
         {
           "name": "단감",
           "trades": 3,
           "qty": 1170.0,
           "amount": 1711000,
-          "avg_price_kg": 1055
+          "avg_price_kg": 1055,
+          "price_change": {
+            "d1": -5.0,
+            "w1": -28.4
+          }
         },
         {
           "name": "호박",
           "trades": 3,
           "qty": 500.0,
           "amount": 2650000,
-          "avg_price_kg": 5889
+          "avg_price_kg": 5889,
+          "price_change": {
+            "d1": 15.7,
+            "w1": 35.4
+          }
         },
         {
           "name": "청경채",
           "trades": 3,
           "qty": 252.0,
           "amount": 2095000,
-          "avg_price_kg": 8812
+          "avg_price_kg": 8812,
+          "price_change": {
+            "d1": 27.9,
+            "w1": 21.8
+          }
         },
         {
           "name": "브로콜리(녹색꽃양배추)",
           "trades": 3,
           "qty": 232.0,
           "amount": 499500,
-          "avg_price_kg": 2142
+          "avg_price_kg": 2142,
+          "price_change": {
+            "d1": -4.8,
+            "w1": 26.4
+          }
         },
         {
           "name": "유채",
           "trades": 3,
           "qty": 208.0,
           "amount": 653500,
-          "avg_price_kg": 3125
+          "avg_price_kg": 3125,
+          "price_change": {
+            "d1": -2.6,
+            "w1": 21.0
+          }
         },
         {
           "name": "느타리버섯",
           "trades": 3,
           "qty": 250.0,
           "amount": 844600,
-          "avg_price_kg": 3513
+          "avg_price_kg": 3513,
+          "price_change": {
+            "d1": 18.8,
+            "w1": -7.5
+          }
         },
         {
           "name": "갓",
           "trades": 3,
           "qty": 132.0,
           "amount": 222500,
-          "avg_price_kg": 1532
+          "avg_price_kg": 1532,
+          "price_change": {
+            "d1": 5.7,
+            "w1": 22.9
+          }
         },
         {
           "name": "새송이버섯",
           "trades": 3,
           "qty": 98.0,
           "amount": 421500,
-          "avg_price_kg": 4394
+          "avg_price_kg": 4394,
+          "price_change": {
+            "d1": -1.0,
+            "w1": 28.3
+          }
         },
         {
           "name": "포도",
           "trades": 2,
           "qty": 260.0,
           "amount": 1619500,
-          "avg_price_kg": 6250
+          "avg_price_kg": 6250,
+          "price_change": {
+            "d1": 19.2,
+            "w1": 21.1
+          }
         },
         {
           "name": "배추",
           "trades": 2,
           "qty": 712.0,
           "amount": 721000,
-          "avg_price_kg": 1389
+          "avg_price_kg": 1389,
+          "price_change": {
+            "d1": 15.2,
+            "w1": 21.4
+          }
         },
         {
           "name": "부추",
           "trades": 2,
           "qty": 140.0,
           "amount": 1198000,
-          "avg_price_kg": 8883
+          "avg_price_kg": 8883,
+          "price_change": {
+            "d1": 8.6,
+            "w1": 0.7
+          }
         },
         {
           "name": "아욱",
           "trades": 2,
           "qty": 32.0,
           "amount": 134500,
-          "avg_price_kg": 4312
+          "avg_price_kg": 4312,
+          "price_change": {
+            "d1": 15.0,
+            "w1": 40.4
+          }
         },
         {
           "name": "풋고추",
           "trades": 2,
           "qty": 158.0,
           "amount": 2309000,
-          "avg_price_kg": 14678
+          "avg_price_kg": 14678,
+          "price_change": {
+            "d1": 7.2,
+            "w1": 66.7
+          }
         },
         {
           "name": "양배추",
           "trades": 2,
           "qty": 3050.0,
           "amount": 1378600,
-          "avg_price_kg": 474
+          "avg_price_kg": 474,
+          "price_change": {
+            "d1": -2.1,
+            "w1": -15.8
+          }
         },
         {
           "name": "우뭇가사리",
           "trades": 2,
           "qty": 184.0,
           "amount": 392000,
-          "avg_price_kg": 2500
+          "avg_price_kg": 2500,
+          "price_change": {
+            "d1": 42.9,
+            "w1": -4.8
+          }
         },
         {
           "name": "오이",
           "trades": 2,
           "qty": 155.0,
           "amount": 820000,
-          "avg_price_kg": 6870
+          "avg_price_kg": 6870,
+          "price_change": {
+            "d1": 22.2,
+            "w1": 57.2
+          }
         },
         {
           "name": "열무",
           "trades": 2,
           "qty": 140.0,
           "amount": 346000,
-          "avg_price_kg": 2550
+          "avg_price_kg": 2550,
+          "price_change": {
+            "d1": -12.1,
+            "w1": -31.4
+          }
         },
         {
           "name": "미나리",
           "trades": 2,
           "qty": 18.0,
           "amount": 155000,
-          "avg_price_kg": 9062
+          "avg_price_kg": 9062,
+          "price_change": {
+            "d1": -1.6,
+            "w1": -3.8
+          }
         },
         {
           "name": "근대",
           "trades": 2,
           "qty": 6.0,
           "amount": 60000,
-          "avg_price_kg": 11250
+          "avg_price_kg": 11250,
+          "price_change": {
+            "d1": 2.3,
+            "w1": 111.3
+          }
         },
         {
           "name": "당근",
           "trades": 2,
           "qty": 1490.0,
           "amount": 1009800,
-          "avg_price_kg": 835
+          "avg_price_kg": 835,
+          "price_change": {
+            "d1": -21.2,
+            "w1": -4.6
+          }
         },
         {
           "name": "마늘",
           "trades": 2,
           "qty": 130.0,
           "amount": 262200,
-          "avg_price_kg": 3027
+          "avg_price_kg": 3027,
+          "price_change": {
+            "d1": -55.3,
+            "w1": -54.8
+          }
         },
         {
           "name": "취나물",
           "trades": 2,
           "qty": 84.0,
           "amount": 383000,
-          "avg_price_kg": 4548
+          "avg_price_kg": 4548,
+          "price_change": {
+            "d1": -69.7,
+            "w1": 5.4
+          }
         },
         {
           "name": "표고버섯",
           "trades": 2,
           "qty": 22.0,
           "amount": 188000,
-          "avg_price_kg": 7556
+          "avg_price_kg": 7556,
+          "price_change": {
+            "d1": 26.5,
+            "w1": 55.6
+          }
         },
         {
           "name": "팽이버섯",
           "trades": 2,
           "qty": 160.0,
           "amount": 339000,
-          "avg_price_kg": 2250
+          "avg_price_kg": 2250,
+          "price_change": {
+            "d1": 13.0,
+            "w1": 8.3
+          }
         },
         {
           "name": "미역",
           "trades": 2,
           "qty": 180.0,
           "amount": 505000,
-          "avg_price_kg": 3104
+          "avg_price_kg": 3104,
+          "price_change": {
+            "d1": -7.3,
+            "w1": 2.0
+          }
         },
         {
           "name": "파래",
           "trades": 2,
           "qty": 44.0,
           "amount": 277500,
-          "avg_price_kg": 8326
+          "avg_price_kg": 8326,
+          "price_change": {
+            "d1": 85.0,
+            "w1": 87.3
+          }
         },
         {
           "name": "알타리무",
           "trades": 2,
           "qty": 600.0,
           "amount": 608000,
-          "avg_price_kg": 1010
+          "avg_price_kg": 1010,
+          "price_change": {
+            "d1": 12.2,
+            "w1": 10.4
+          }
         },
         {
           "name": "무",
           "trades": 2,
           "qty": 8380.0,
           "amount": 4692600,
-          "avg_price_kg": 561
+          "avg_price_kg": 561,
+          "price_change": {
+            "d1": -81.9,
+            "w1": -1.1
+          }
         },
         {
           "name": "무순",
           "trades": 2,
           "qty": 5.5,
           "amount": 36000,
-          "avg_price_kg": 7267
+          "avg_price_kg": 7267,
+          "price_change": {
+            "d1": 17.8
+          }
         },
         {
           "name": "꽈리고추",
           "trades": 1,
           "qty": 188.0,
           "amount": 2164000,
-          "avg_price_kg": 11511
+          "avg_price_kg": 11511,
+          "price_change": {
+            "d1": -13.1,
+            "w1": 10.9
+          }
         },
         {
           "name": "쑥",
           "trades": 1,
           "qty": 4.0,
           "amount": 26000,
-          "avg_price_kg": 6500
+          "avg_price_kg": 6500,
+          "price_change": {
+            "d1": -18.8
+          }
         },
         {
           "name": "콩",
           "trades": 1,
           "qty": 25.0,
           "amount": 260000,
-          "avg_price_kg": 10400
+          "avg_price_kg": 10400,
+          "price_change": {
+            "d1": 2.0,
+            "w1": 108.0
+          }
         },
         {
           "name": "가지",
           "trades": 1,
           "qty": 80.0,
           "amount": 380000,
-          "avg_price_kg": 4750
+          "avg_price_kg": 4750,
+          "price_change": {
+            "d1": -11.9,
+            "w1": -16.7
+          }
         },
         {
           "name": "봄동배추",
           "trades": 1,
           "qty": 180.0,
           "amount": 350000,
-          "avg_price_kg": 1944
+          "avg_price_kg": 1944,
+          "price_change": {
+            "d1": 8.0,
+            "w1": -11.2
+          }
         },
         {
           "name": "쑥갓",
           "trades": 1,
           "qty": 32.0,
           "amount": 153000,
-          "avg_price_kg": 4781
+          "avg_price_kg": 4781,
+          "price_change": {
+            "w1": 19.5
+          }
         },
         {
           "name": "냉이",
           "trades": 1,
           "qty": 44.0,
           "amount": 324000,
-          "avg_price_kg": 7364
+          "avg_price_kg": 7364,
+          "price_change": {
+            "d1": -18.7,
+            "w1": -9.4
+          }
         },
         {
           "name": "달래",
           "trades": 1,
           "qty": 72.0,
           "amount": 252000,
-          "avg_price_kg": 3500
+          "avg_price_kg": 3500,
+          "price_change": {
+            "d1": -1.2,
+            "w1": -38.6
+          }
         },
         {
           "name": "쌈추",
           "trades": 1,
           "qty": 2.0,
           "amount": 30000,
-          "avg_price_kg": 15000
+          "avg_price_kg": 15000,
+          "price_change": {
+            "d1": -11.8
+          }
         },
         {
           "name": "치커리",
           "trades": 1,
           "qty": 30.0,
           "amount": 205000,
-          "avg_price_kg": 6833
+          "avg_price_kg": 6833,
+          "price_change": {
+            "d1": 2.5,
+            "w1": 46.2
+          }
         },
         {
           "name": "셀러리(양미나리)",
@@ -164503,91 +164866,137 @@
           "trades": 1,
           "qty": 2.0,
           "amount": 38000,
-          "avg_price_kg": 19000
+          "avg_price_kg": 19000,
+          "price_change": {
+            "d1": 24.6,
+            "w1": 153.3
+          }
         },
         {
           "name": "비타민",
           "trades": 1,
           "qty": 2.0,
           "amount": 38000,
-          "avg_price_kg": 19000
+          "avg_price_kg": 19000,
+          "price_change": {
+            "d1": 15.2
+          }
         },
         {
           "name": "파프리카",
           "trades": 1,
           "qty": 20.0,
           "amount": 88000,
-          "avg_price_kg": 4400
+          "avg_price_kg": 4400,
+          "price_change": {
+            "d1": -9.6,
+            "w1": 17.5
+          }
         },
         {
           "name": "로메인",
           "trades": 1,
           "qty": 2.0,
           "amount": 26000,
-          "avg_price_kg": 13000
+          "avg_price_kg": 13000,
+          "price_change": {
+            "d1": 550.0,
+            "w1": 85.7
+          }
         },
         {
           "name": "참나물",
           "trades": 1,
           "qty": 76.0,
           "amount": 334000,
-          "avg_price_kg": 4395
+          "avg_price_kg": 4395,
+          "price_change": {
+            "d1": -2.3,
+            "w1": 12.7
+          }
         },
         {
           "name": "방풍나물",
           "trades": 1,
           "qty": 16.0,
           "amount": 48000,
-          "avg_price_kg": 3000
+          "avg_price_kg": 3000,
+          "price_change": {
+            "w1": -29.4
+          }
         },
         {
           "name": "양송이",
           "trades": 1,
           "qty": 12.0,
           "amount": 149000,
-          "avg_price_kg": 12417
+          "avg_price_kg": 12417,
+          "price_change": {
+            "d1": -0.7,
+            "w1": 5.7
+          }
         },
         {
           "name": "만가닥",
           "trades": 1,
           "qty": 2.0,
           "amount": 8500,
-          "avg_price_kg": 4250
+          "avg_price_kg": 4250,
+          "price_change": {
+            "d1": 6.2
+          }
         },
         {
           "name": "자연산송이",
           "trades": 1,
           "qty": 4.0,
           "amount": 48000,
-          "avg_price_kg": 12000
+          "avg_price_kg": 12000,
+          "price_change": {
+            "d1": -20.0,
+            "w1": 41.2
+          }
         },
         {
           "name": "고구마",
           "trades": 1,
           "qty": 350.0,
           "amount": 700000,
-          "avg_price_kg": 2000
+          "avg_price_kg": 2000,
+          "price_change": {
+            "d1": 46.0,
+            "w1": 52.9
+          }
         },
         {
           "name": "양파",
           "trades": 1,
           "qty": 3900.0,
           "amount": 5200000,
-          "avg_price_kg": 1333
+          "avg_price_kg": 1333,
+          "price_change": {
+            "d1": -3.8
+          }
         },
         {
           "name": "고수",
           "trades": 1,
           "qty": 4.0,
           "amount": 45000,
-          "avg_price_kg": 11250
+          "avg_price_kg": 11250,
+          "price_change": {
+            "d1": 19.8
+          }
         },
         {
           "name": "곶감",
           "trades": 1,
           "qty": 45.0,
           "amount": 360000,
-          "avg_price_kg": 8000
+          "avg_price_kg": 8000,
+          "price_change": {
+            "d1": 1.0
+          }
         },
         {
           "name": "용과",
@@ -164601,21 +165010,32 @@
           "trades": 1,
           "qty": 5.0,
           "amount": 40000,
-          "avg_price_kg": 8000
+          "avg_price_kg": 8000,
+          "price_change": {
+            "d1": 0.0,
+            "w1": 0.0
+          }
         },
         {
           "name": "양상추",
           "trades": 1,
           "qty": 240.0,
           "amount": 780000,
-          "avg_price_kg": 3250
+          "avg_price_kg": 3250,
+          "price_change": {
+            "d1": 4.0,
+            "w1": 13.0
+          }
         },
         {
           "name": "새싹",
           "trades": 1,
           "qty": 5.0,
           "amount": 50000,
-          "avg_price_kg": 10000
+          "avg_price_kg": 10000,
+          "price_change": {
+            "d1": 733.3
+          }
         }
       ],
       "origins": [
@@ -166027,6 +166447,16 @@
             "foreign": false
           }
         ]
+      },
+      "price_change": {
+        "d1": {
+          "amount": -33.1,
+          "qty": -44.6
+        },
+        "w1": {
+          "amount": 17.7,
+          "qty": -24.1
+        }
       }
     },
     {
@@ -168647,7 +169077,8 @@
           "amount": 67482500,
           "avg_price_kg": 17396,
           "price_change": {
-            "d1": 19.4
+            "d1": 19.4,
+            "w1": 81.7
           }
         },
         {
@@ -168657,7 +169088,8 @@
           "amount": 6152230,
           "avg_price_kg": 12282,
           "price_change": {
-            "d1": 4.9
+            "d1": 4.9,
+            "w1": 82.8
           }
         },
         {
@@ -168667,7 +169099,8 @@
           "amount": 2687250,
           "avg_price_kg": 12522,
           "price_change": {
-            "d1": 226.4
+            "d1": 226.4,
+            "w1": 143.9
           }
         },
         {
@@ -168677,7 +169110,8 @@
           "amount": 3109490,
           "avg_price_kg": 26422,
           "price_change": {
-            "d1": 19.3
+            "d1": 19.3,
+            "w1": 96.0
           }
         },
         {
@@ -168687,7 +169121,8 @@
           "amount": 1451200,
           "avg_price_kg": 2889,
           "price_change": {
-            "d1": -42.4
+            "d1": -42.4,
+            "w1": -24.1
           }
         },
         {
@@ -168697,7 +169132,8 @@
           "amount": 1036080,
           "avg_price_kg": 4108,
           "price_change": {
-            "d1": -4.6
+            "d1": -4.6,
+            "w1": -17.0
           }
         },
         {
@@ -168707,7 +169143,8 @@
           "amount": 1698500,
           "avg_price_kg": 2493,
           "price_change": {
-            "d1": 10.3
+            "d1": 10.3,
+            "w1": -5.1
           }
         },
         {
@@ -168717,7 +169154,8 @@
           "amount": 12852000,
           "avg_price_kg": 5208,
           "price_change": {
-            "d1": 6.2
+            "d1": 6.2,
+            "w1": 37.6
           }
         },
         {
@@ -168727,7 +169165,8 @@
           "amount": 34627000,
           "avg_price_kg": 2456,
           "price_change": {
-            "d1": 5.1
+            "d1": 5.1,
+            "w1": 7.0
           }
         },
         {
@@ -168737,7 +169176,8 @@
           "amount": 413700,
           "avg_price_kg": 5629,
           "price_change": {
-            "d1": -7.4
+            "d1": -7.4,
+            "w1": -63.0
           }
         },
         {
@@ -168747,7 +169187,8 @@
           "amount": 1877100,
           "avg_price_kg": 2420,
           "price_change": {
-            "d1": -1.9
+            "d1": -1.9,
+            "w1": 10.3
           }
         },
         {
@@ -168757,7 +169198,8 @@
           "amount": 1381090,
           "avg_price_kg": 5781,
           "price_change": {
-            "d1": -5.3
+            "d1": -5.3,
+            "w1": -21.5
           }
         },
         {
@@ -168767,7 +169209,8 @@
           "amount": 2113960,
           "avg_price_kg": 15270,
           "price_change": {
-            "d1": 33.4
+            "d1": 33.4,
+            "w1": 16.9
           }
         },
         {
@@ -168777,7 +169220,8 @@
           "amount": 4845200,
           "avg_price_kg": 2115,
           "price_change": {
-            "d1": -15.5
+            "d1": -15.5,
+            "w1": -8.1
           }
         },
         {
@@ -168787,7 +169231,8 @@
           "amount": 3759500,
           "avg_price_kg": 4679,
           "price_change": {
-            "d1": 4.3
+            "d1": 4.3,
+            "w1": -6.2
           }
         },
         {
@@ -168797,7 +169242,8 @@
           "amount": 3321200,
           "avg_price_kg": 4986,
           "price_change": {
-            "d1": 13.3
+            "d1": 13.3,
+            "w1": 21.3
           }
         },
         {
@@ -168807,7 +169253,8 @@
           "amount": 422150,
           "avg_price_kg": 6650,
           "price_change": {
-            "d1": 51.1
+            "d1": 51.1,
+            "w1": 39.8
           }
         },
         {
@@ -168817,7 +169264,8 @@
           "amount": 702030,
           "avg_price_kg": 13608,
           "price_change": {
-            "d1": 28.7
+            "d1": 28.7,
+            "w1": 10.0
           }
         },
         {
@@ -168827,7 +169275,8 @@
           "amount": 2845000,
           "avg_price_kg": 6886,
           "price_change": {
-            "d1": 2.2
+            "d1": 2.2,
+            "w1": 0.5
           }
         },
         {
@@ -168835,7 +169284,10 @@
           "trades": 4,
           "qty": 34.0,
           "amount": 505260,
-          "avg_price_kg": 16214
+          "avg_price_kg": 16214,
+          "price_change": {
+            "w1": 52.8
+          }
         },
         {
           "name": "갓",
@@ -168844,7 +169296,8 @@
           "amount": 114400,
           "avg_price_kg": 2860,
           "price_change": {
-            "d1": 4.6
+            "d1": 4.6,
+            "w1": 32.7
           }
         },
         {
@@ -168854,7 +169307,8 @@
           "amount": 509760,
           "avg_price_kg": 4352,
           "price_change": {
-            "d1": 11.9
+            "d1": 11.9,
+            "w1": 16.9
           }
         },
         {
@@ -168864,7 +169318,8 @@
           "amount": 1722000,
           "avg_price_kg": 9014,
           "price_change": {
-            "d1": -12.0
+            "d1": -12.0,
+            "w1": 17.2
           }
         },
         {
@@ -168874,7 +169329,8 @@
           "amount": 592860,
           "avg_price_kg": 3552,
           "price_change": {
-            "d1": 9.8
+            "d1": 9.8,
+            "w1": 24.0
           }
         },
         {
@@ -168884,7 +169340,8 @@
           "amount": 207820,
           "avg_price_kg": 1684,
           "price_change": {
-            "d1": 39.9
+            "d1": 39.9,
+            "w1": 5.2
           }
         },
         {
@@ -168894,7 +169351,8 @@
           "amount": 4795000,
           "avg_price_kg": 8402,
           "price_change": {
-            "d1": 36.3
+            "d1": 36.3,
+            "w1": -4.2
           }
         },
         {
@@ -168904,7 +169362,8 @@
           "amount": 630400,
           "avg_price_kg": 5253,
           "price_change": {
-            "d1": -37.2
+            "d1": -37.2,
+            "w1": 3.4
           }
         },
         {
@@ -168914,7 +169373,8 @@
           "amount": 226020,
           "avg_price_kg": 9545,
           "price_change": {
-            "d1": -43.6
+            "d1": -43.6,
+            "w1": 27.7
           }
         },
         {
@@ -168924,7 +169384,8 @@
           "amount": 187540,
           "avg_price_kg": 8229,
           "price_change": {
-            "d1": 4.2
+            "d1": 4.2,
+            "w1": -34.4
           }
         },
         {
@@ -168934,7 +169395,8 @@
           "amount": 153120,
           "avg_price_kg": 2170,
           "price_change": {
-            "d1": 11.8
+            "d1": 11.8,
+            "w1": -12.3
           }
         },
         {
@@ -168944,7 +169406,8 @@
           "amount": 110920,
           "avg_price_kg": 3019,
           "price_change": {
-            "d1": -26.9
+            "d1": -26.9,
+            "w1": -7.3
           }
         },
         {
@@ -168954,7 +169417,8 @@
           "amount": 42400,
           "avg_price_kg": 5938,
           "price_change": {
-            "d1": -1.7
+            "d1": -1.7,
+            "w1": 21.0
           }
         },
         {
@@ -168964,7 +169428,8 @@
           "amount": 173160,
           "avg_price_kg": 9360,
           "price_change": {
-            "d1": 69.9
+            "d1": 69.9,
+            "w1": -11.9
           }
         },
         {
@@ -168974,7 +169439,8 @@
           "amount": 7600000,
           "avg_price_kg": 1931,
           "price_change": {
-            "d1": -50.0
+            "d1": -50.0,
+            "w1": -16.3
           }
         },
         {
@@ -168984,7 +169450,8 @@
           "amount": 1659000,
           "avg_price_kg": 1257,
           "price_change": {
-            "d1": -21.7
+            "d1": -21.7,
+            "w1": -32.8
           }
         },
         {
@@ -168994,7 +169461,8 @@
           "amount": 911500,
           "avg_price_kg": 1741,
           "price_change": {
-            "d1": -33.2
+            "d1": -33.2,
+            "w1": -2.0
           }
         },
         {
@@ -169004,7 +169472,8 @@
           "amount": 87960,
           "avg_price_kg": 4595,
           "price_change": {
-            "d1": 62.7
+            "d1": 62.7,
+            "w1": 17.5
           }
         },
         {
@@ -169014,7 +169483,8 @@
           "amount": 2083200,
           "avg_price_kg": 7165,
           "price_change": {
-            "d1": -29.1
+            "d1": -29.1,
+            "w1": -5.4
           }
         },
         {
@@ -169024,7 +169494,8 @@
           "amount": 158340,
           "avg_price_kg": 2865,
           "price_change": {
-            "d1": 51.7
+            "d1": 51.7,
+            "w1": -31.3
           }
         },
         {
@@ -169034,7 +169505,8 @@
           "amount": 26582500,
           "avg_price_kg": 1640,
           "price_change": {
-            "d1": -13.7
+            "d1": -13.7,
+            "w1": 11.0
           }
         },
         {
@@ -169044,7 +169516,8 @@
           "amount": 4560000,
           "avg_price_kg": 1450,
           "price_change": {
-            "d1": -32.3
+            "d1": -32.3,
+            "w1": -32.6
           }
         },
         {
@@ -169054,7 +169527,8 @@
           "amount": 936000,
           "avg_price_kg": 3250,
           "price_change": {
-            "d1": -11.9
+            "d1": -11.9,
+            "w1": -3.4
           }
         },
         {
@@ -169064,7 +169538,8 @@
           "amount": 4030000,
           "avg_price_kg": 1686,
           "price_change": {
-            "d1": -5.0
+            "d1": -5.0,
+            "w1": -2.5
           }
         },
         {
@@ -169074,7 +169549,8 @@
           "amount": 126070,
           "avg_price_kg": 2500,
           "price_change": {
-            "d1": 16.4
+            "d1": 16.4,
+            "w1": 23.1
           }
         },
         {
@@ -169084,7 +169560,8 @@
           "amount": 224960,
           "avg_price_kg": 8592,
           "price_change": {
-            "d1": -3.0
+            "d1": -3.0,
+            "w1": -14.7
           }
         },
         {
@@ -169094,7 +169571,8 @@
           "amount": 84920,
           "avg_price_kg": 7359,
           "price_change": {
-            "d1": -2.6
+            "d1": -2.6,
+            "w1": -64.0
           }
         },
         {
@@ -169104,7 +169582,8 @@
           "amount": 156300,
           "avg_price_kg": 7294,
           "price_change": {
-            "d1": 14.0
+            "d1": 14.0,
+            "w1": 47.4
           }
         },
         {
@@ -169114,7 +169593,8 @@
           "amount": 115620,
           "avg_price_kg": 4818,
           "price_change": {
-            "d1": 0.0
+            "d1": 0.0,
+            "w1": -9.1
           }
         },
         {
@@ -169124,7 +169604,8 @@
           "amount": 194280,
           "avg_price_kg": 4857,
           "price_change": {
-            "d1": 0.7
+            "d1": 0.7,
+            "w1": -6.9
           }
         },
         {
@@ -169134,7 +169615,8 @@
           "amount": 587340,
           "avg_price_kg": 3955,
           "price_change": {
-            "d1": 20.7
+            "d1": 20.7,
+            "w1": 3.8
           }
         },
         {
@@ -169144,7 +169626,8 @@
           "amount": 314600,
           "avg_price_kg": 14727,
           "price_change": {
-            "d1": -16.9
+            "d1": -16.9,
+            "w1": 1.0
           }
         },
         {
@@ -169154,7 +169637,8 @@
           "amount": 151050,
           "avg_price_kg": 3776,
           "price_change": {
-            "d1": -0.6
+            "d1": -0.6,
+            "w1": -3.4
           }
         },
         {
@@ -169164,7 +169648,8 @@
           "amount": 516100,
           "avg_price_kg": 2280,
           "price_change": {
-            "d1": -0.7
+            "d1": -0.7,
+            "w1": 0.3
           }
         },
         {
@@ -169181,7 +169666,8 @@
           "amount": 32760,
           "avg_price_kg": 9360,
           "price_change": {
-            "d1": -62.8
+            "d1": -62.8,
+            "w1": -14.0
           }
         },
         {
@@ -169191,7 +169677,8 @@
           "amount": 3613000,
           "avg_price_kg": 2138,
           "price_change": {
-            "d1": -13.3
+            "d1": -13.3,
+            "w1": -19.9
           }
         },
         {
@@ -169221,7 +169708,8 @@
           "amount": 975900,
           "avg_price_kg": 500,
           "price_change": {
-            "d1": 59.2
+            "d1": 59.2,
+            "w1": 9.9
           }
         },
         {
@@ -169231,7 +169719,8 @@
           "amount": 140400,
           "avg_price_kg": 1755,
           "price_change": {
-            "d1": 15.2
+            "d1": 15.2,
+            "w1": -39.0
           }
         },
         {
@@ -169277,7 +169766,10 @@
           "trades": 1,
           "qty": 55.0,
           "amount": 280000,
-          "avg_price_kg": 5091
+          "avg_price_kg": 5091,
+          "price_change": {
+            "w1": 0.0
+          }
         },
         {
           "name": "블루베리",
@@ -169311,7 +169803,10 @@
           "trades": 1,
           "qty": 8.0,
           "amount": 131280,
-          "avg_price_kg": 16410
+          "avg_price_kg": 16410,
+          "price_change": {
+            "w1": 6.8
+          }
         },
         {
           "name": "당근",
@@ -169320,7 +169815,8 @@
           "amount": 837000,
           "avg_price_kg": 620,
           "price_change": {
-            "d1": 0.0
+            "d1": 0.0,
+            "w1": -4.6
           }
         },
         {
@@ -169328,14 +169824,20 @@
           "trades": 1,
           "qty": 20.0,
           "amount": 114620,
-          "avg_price_kg": 5731
+          "avg_price_kg": 5731,
+          "price_change": {
+            "w1": 0.0
+          }
         },
         {
           "name": "삼채",
           "trades": 1,
           "qty": 50.0,
           "amount": 450000,
-          "avg_price_kg": 9000
+          "avg_price_kg": 9000,
+          "price_change": {
+            "w1": 0.0
+          }
         },
         {
           "name": "꽈리고추",
@@ -169344,7 +169846,8 @@
           "amount": 156300,
           "avg_price_kg": 13025,
           "price_change": {
-            "d1": -1.7
+            "d1": -1.7,
+            "w1": 13.7
           }
         },
         {
@@ -169354,7 +169857,8 @@
           "amount": 35420,
           "avg_price_kg": 17710,
           "price_change": {
-            "d1": 5.5
+            "d1": 5.5,
+            "w1": 94.3
           }
         },
         {
@@ -169364,7 +169868,8 @@
           "amount": 41680,
           "avg_price_kg": 20840,
           "price_change": {
-            "d1": 42.9
+            "d1": 42.9,
+            "w1": -16.7
           }
         },
         {
@@ -169374,7 +169879,8 @@
           "amount": 33340,
           "avg_price_kg": 16670,
           "price_change": {
-            "d1": 37.2
+            "d1": 37.2,
+            "w1": 52.4
           }
         },
         {
@@ -169384,7 +169890,8 @@
           "amount": 18750,
           "avg_price_kg": 4688,
           "price_change": {
-            "d1": 0.0
+            "d1": 0.0,
+            "w1": -32.4
           }
         },
         {
@@ -169394,7 +169901,8 @@
           "amount": 35420,
           "avg_price_kg": 4428,
           "price_change": {
-            "d1": 13.3
+            "d1": 13.3,
+            "w1": -40.7
           }
         },
         {
@@ -169404,7 +169912,8 @@
           "amount": 491760,
           "avg_price_kg": 12294,
           "price_change": {
-            "d1": 26.1
+            "d1": 26.1,
+            "w1": 18.0
           }
         },
         {
@@ -169414,7 +169923,8 @@
           "amount": 625000,
           "avg_price_kg": 1786,
           "price_change": {
-            "d1": -11.6
+            "d1": -11.6,
+            "w1": -8.6
           }
         },
         {
@@ -169422,7 +169932,10 @@
           "trades": 1,
           "qty": 12.0,
           "amount": 59340,
-          "avg_price_kg": 4945
+          "avg_price_kg": 4945,
+          "price_change": {
+            "w1": -27.0
+          }
         },
         {
           "name": "새송이버섯",
@@ -169431,7 +169944,8 @@
           "amount": 156750,
           "avg_price_kg": 6029,
           "price_change": {
-            "d1": 54.7
+            "d1": 54.7,
+            "w1": 48.2
           }
         },
         {
@@ -169441,7 +169955,8 @@
           "amount": 328600,
           "avg_price_kg": 5477,
           "price_change": {
-            "d1": -5.7
+            "d1": -5.7,
+            "w1": 2.6
           }
         },
         {
@@ -169451,7 +169966,8 @@
           "amount": 249600,
           "avg_price_kg": 2080,
           "price_change": {
-            "d1": -30.1
+            "d1": -30.1,
+            "w1": -38.6
           }
         },
         {
@@ -169459,7 +169975,10 @@
           "trades": 1,
           "qty": 1.0,
           "amount": 15620,
-          "avg_price_kg": 15620
+          "avg_price_kg": 15620,
+          "price_change": {
+            "w1": -6.2
+          }
         }
       ],
       "origins": [
@@ -171584,6 +172103,10 @@
         "d1": {
           "amount": -21.4,
           "qty": -17.6
+        },
+        "w1": {
+          "amount": 20.9,
+          "qty": -9.7
         }
       }
     },
@@ -179975,7 +180498,10 @@
           "trades": 38,
           "qty": 1083.0,
           "amount": 20445000,
-          "avg_price_kg": 17840
+          "avg_price_kg": 17840,
+          "price_change": {
+            "d1": 17.9
+          }
         },
         {
           "name": "콜라비(순무양배추)",
@@ -179993,7 +180519,10 @@
           "trades": 12,
           "qty": 1320.0,
           "amount": 3506000,
-          "avg_price_kg": 2516
+          "avg_price_kg": 2516,
+          "price_change": {
+            "d1": -1.9
+          }
         },
         {
           "name": "시금치",
@@ -180032,14 +180561,20 @@
           "trades": 8,
           "qty": 3068.0,
           "amount": 6565000,
-          "avg_price_kg": 2118
+          "avg_price_kg": 2118,
+          "price_change": {
+            "d1": 23.6
+          }
         },
         {
           "name": "포도",
           "trades": 7,
           "qty": 398.5,
           "amount": 1517000,
-          "avg_price_kg": 3917
+          "avg_price_kg": 3917,
+          "price_change": {
+            "d1": -10.5
+          }
         },
         {
           "name": "얼갈이배추",
@@ -180048,7 +180583,7 @@
           "amount": 3604400,
           "avg_price_kg": 2139,
           "price_change": {
-            "d1": -21.0,
+            "d1": 3.5,
             "w1": -5.4
           }
         },
@@ -180074,7 +180609,10 @@
           "trades": 5,
           "qty": 11865.0,
           "amount": 32993500,
-          "avg_price_kg": 2865
+          "avg_price_kg": 2865,
+          "price_change": {
+            "d1": 33.6
+          }
         },
         {
           "name": "오이",
@@ -180103,7 +180641,10 @@
           "trades": 4,
           "qty": 735.0,
           "amount": 3597000,
-          "avg_price_kg": 6468
+          "avg_price_kg": 6468,
+          "price_change": {
+            "d1": 15.2
+          }
         },
         {
           "name": "상추",
@@ -180205,7 +180746,10 @@
           "trades": 2,
           "qty": 43.0,
           "amount": 383000,
-          "avg_price_kg": 9433
+          "avg_price_kg": 9433,
+          "price_change": {
+            "d1": -15.7
+          }
         },
         {
           "name": "꽈리고추",
@@ -180271,7 +180815,10 @@
           "trades": 2,
           "qty": 756.0,
           "amount": 1821000,
-          "avg_price_kg": 2215
+          "avg_price_kg": 2215,
+          "price_change": {
+            "d1": -9.1
+          }
         },
         {
           "name": "망고",
@@ -181768,8 +182315,8 @@
       },
       "price_change": {
         "d1": {
-          "amount": 20.1,
-          "qty": -38.6
+          "amount": -36.5,
+          "qty": -56.0
         },
         "w1": {
           "amount": 243.0,
@@ -204145,6 +204692,7 @@
           "amount": 7828000,
           "avg_price_kg": 2640,
           "price_change": {
+            "d1": 1.8,
             "w1": 17.8
           }
         },
@@ -204155,6 +204703,7 @@
           "amount": 4267000,
           "avg_price_kg": 5246,
           "price_change": {
+            "d1": -9.3,
             "w1": -20.5
           }
         },
@@ -204165,6 +204714,7 @@
           "amount": 777400,
           "avg_price_kg": 1973,
           "price_change": {
+            "d1": 2.5,
             "w1": 70.7
           }
         },
@@ -204192,6 +204742,7 @@
           "amount": 1658100,
           "avg_price_kg": 16365,
           "price_change": {
+            "d1": 21.2,
             "w1": 76.2
           }
         },
@@ -204202,6 +204753,7 @@
           "amount": 112510,
           "avg_price_kg": 1172,
           "price_change": {
+            "d1": 4.4,
             "w1": -16.5
           }
         },
@@ -204212,6 +204764,7 @@
           "amount": 141880,
           "avg_price_kg": 4219,
           "price_change": {
+            "d1": 9.8,
             "w1": 5.7
           }
         },
@@ -204222,6 +204775,7 @@
           "amount": 66670,
           "avg_price_kg": 4167,
           "price_change": {
+            "d1": 10.9,
             "w1": 33.0
           }
         },
@@ -204232,6 +204786,7 @@
           "amount": 26610,
           "avg_price_kg": 700,
           "price_change": {
+            "d1": 0.0,
             "w1": -34.9
           }
         },
@@ -204242,6 +204797,7 @@
           "amount": 81910,
           "avg_price_kg": 3042,
           "price_change": {
+            "d1": -3.4,
             "w1": -23.5
           }
         },
@@ -204252,6 +204808,7 @@
           "amount": 855460,
           "avg_price_kg": 12682,
           "price_change": {
+            "d1": 284.4,
             "w1": 68.4
           }
         },
@@ -204267,7 +204824,10 @@
           "trades": 2,
           "qty": 22.0,
           "amount": 48430,
-          "avg_price_kg": 2211
+          "avg_price_kg": 2211,
+          "price_change": {
+            "d1": 5.0
+          }
         },
         {
           "name": "느타리버섯",
@@ -204276,6 +204836,7 @@
           "amount": 38940,
           "avg_price_kg": 4948,
           "price_change": {
+            "d1": 7.9,
             "w1": 56.6
           }
         },
@@ -204286,6 +204847,7 @@
           "amount": 924000,
           "avg_price_kg": 1923,
           "price_change": {
+            "d1": 8.7,
             "w1": 8.7
           }
         },
@@ -204296,6 +204858,7 @@
           "amount": 297000,
           "avg_price_kg": 487,
           "price_change": {
+            "d1": -1.2,
             "w1": -14.4
           }
         },
@@ -204316,6 +204879,7 @@
           "amount": 552300,
           "avg_price_kg": 2510,
           "price_change": {
+            "d1": 96.4,
             "w1": -1.2
           }
         },
@@ -204326,6 +204890,7 @@
           "amount": 12900,
           "avg_price_kg": 29,
           "price_change": {
+            "d1": -98.8,
             "w1": -98.8
           }
         },
@@ -204354,7 +204919,10 @@
           "trades": 1,
           "qty": 10.0,
           "amount": 110570,
-          "avg_price_kg": 11057
+          "avg_price_kg": 11057,
+          "price_change": {
+            "d1": 13.4
+          }
         },
         {
           "name": "배추",
@@ -204363,6 +204931,7 @@
           "amount": 262170,
           "avg_price_kg": 1456,
           "price_change": {
+            "d1": 47.7,
             "w1": 56.2
           }
         },
@@ -204373,6 +204942,7 @@
           "amount": 55810,
           "avg_price_kg": 13952,
           "price_change": {
+            "d1": 57.3,
             "w1": 231.2
           }
         },
@@ -204383,6 +204953,7 @@
           "amount": 86340,
           "avg_price_kg": 7195,
           "price_change": {
+            "d1": 24.2,
             "w1": 9.3
           }
         },
@@ -204393,6 +204964,7 @@
           "amount": 281430,
           "avg_price_kg": 10051,
           "price_change": {
+            "d1": -64.7,
             "w1": -61.1
           }
         },
@@ -204403,6 +204975,7 @@
           "amount": 18960,
           "avg_price_kg": 1580,
           "price_change": {
+            "d1": -1.2,
             "w1": -2.0
           }
         },
@@ -204427,6 +205000,7 @@
           "amount": 649660,
           "avg_price_kg": 13535,
           "price_change": {
+            "d1": 83.3,
             "w1": -58.1
           }
         },
@@ -204442,7 +205016,10 @@
           "trades": 1,
           "qty": 10.0,
           "amount": 10760,
-          "avg_price_kg": 1076
+          "avg_price_kg": 1076,
+          "price_change": {
+            "d1": 0.0
+          }
         },
         {
           "name": "양상추",
@@ -204451,6 +205028,7 @@
           "amount": 27380,
           "avg_price_kg": 3422,
           "price_change": {
+            "d1": 0.0,
             "w1": 34.0
           }
         },
@@ -204459,7 +205037,10 @@
           "trades": 1,
           "qty": 2.0,
           "amount": 13980,
-          "avg_price_kg": 6990
+          "avg_price_kg": 6990,
+          "price_change": {
+            "d1": 8.3
+          }
         },
         {
           "name": "브로콜리(녹색꽃양배추)",
@@ -204468,6 +205049,7 @@
           "amount": 83880,
           "avg_price_kg": 3495,
           "price_change": {
+            "d1": 3.5,
             "w1": 23.8
           }
         },
@@ -204478,6 +205060,7 @@
           "amount": 65290,
           "avg_price_kg": 1451,
           "price_change": {
+            "d1": -6.0,
             "w1": 14.9
           }
         },
@@ -204495,6 +205078,7 @@
           "amount": 162190,
           "avg_price_kg": 5792,
           "price_change": {
+            "d1": 3.6,
             "w1": 29.4
           }
         },
@@ -204505,6 +205089,7 @@
           "amount": 130570,
           "avg_price_kg": 6528,
           "price_change": {
+            "d1": -21.8,
             "w1": -31.1
           }
         },
@@ -204515,6 +205100,7 @@
           "amount": 30120,
           "avg_price_kg": 1882,
           "price_change": {
+            "d1": -23.5,
             "w1": 0.0
           }
         },
@@ -204525,6 +205111,7 @@
           "amount": 61100,
           "avg_price_kg": 2037,
           "price_change": {
+            "d1": 0.7,
             "w1": 5.2
           }
         },
@@ -204535,6 +205122,7 @@
           "amount": 162440,
           "avg_price_kg": 4275,
           "price_change": {
+            "d1": 24.9,
             "w1": 11.5
           }
         },
@@ -204552,6 +205140,7 @@
           "amount": 37920,
           "avg_price_kg": 2370,
           "price_change": {
+            "d1": 11.4,
             "w1": -18.3
           }
         },
@@ -204562,6 +205151,7 @@
           "amount": 13690,
           "avg_price_kg": 3422,
           "price_change": {
+            "d1": -8.1,
             "w1": -7.1
           }
         },
@@ -204572,6 +205162,7 @@
           "amount": 22740,
           "avg_price_kg": 5685,
           "price_change": {
+            "d1": 0.0,
             "w1": 649.0
           }
         },
@@ -204582,6 +205173,7 @@
           "amount": 150000,
           "avg_price_kg": 2500,
           "price_change": {
+            "d1": 0.0,
             "w1": 0.0
           }
         },
@@ -204592,6 +205184,7 @@
           "amount": 60000,
           "avg_price_kg": 4000,
           "price_change": {
+            "d1": 0.0,
             "w1": 5.3
           }
         },
@@ -204602,6 +205195,7 @@
           "amount": 31600,
           "avg_price_kg": 790,
           "price_change": {
+            "d1": 22.3,
             "w1": 0.1
           }
         },
@@ -204612,6 +205206,7 @@
           "amount": 322220,
           "avg_price_kg": 9764,
           "price_change": {
+            "d1": 47.1,
             "w1": 6.6
           }
         },
@@ -204639,6 +205234,7 @@
           "amount": 204350,
           "avg_price_kg": 10218,
           "price_change": {
+            "d1": 0.0,
             "w1": 26.6
           }
         },
@@ -204649,6 +205245,7 @@
           "amount": 30120,
           "avg_price_kg": 3765,
           "price_change": {
+            "d1": 16.6,
             "w1": -6.6
           }
         },
@@ -204657,21 +205254,30 @@
           "trades": 1,
           "qty": 4.0,
           "amount": 24740,
-          "avg_price_kg": 6185
+          "avg_price_kg": 6185,
+          "price_change": {
+            "d1": -9.6
+          }
         },
         {
           "name": "미나리",
           "trades": 1,
           "qty": 20.0,
           "amount": 106320,
-          "avg_price_kg": 5316
+          "avg_price_kg": 5316,
+          "price_change": {
+            "d1": 46.0
+          }
         },
         {
           "name": "쪽파",
           "trades": 1,
           "qty": 2.0,
           "amount": 4300,
-          "avg_price_kg": 2150
+          "avg_price_kg": 2150,
+          "price_change": {
+            "d1": 2.1
+          }
         }
       ],
       "origins": [
@@ -205337,6 +205943,10 @@
         ]
       },
       "price_change": {
+        "d1": {
+          "amount": 0.2,
+          "qty": -4.5
+        },
         "w1": {
           "amount": 75.4,
           "qty": 23.3
@@ -207884,21 +208494,30 @@
           "trades": 4,
           "qty": 87.2,
           "amount": 753000,
-          "avg_price_kg": 7396
+          "avg_price_kg": 7396,
+          "price_change": {
+            "w1": 25.4
+          }
         },
         {
           "name": "딸기",
           "trades": 3,
           "qty": 1009.0,
           "amount": 16153500,
-          "avg_price_kg": 14500
+          "avg_price_kg": 14500,
+          "price_change": {
+            "w1": 14.5
+          }
         },
         {
           "name": "사과",
           "trades": 2,
           "qty": 750.0,
           "amount": 3364000,
-          "avg_price_kg": 3885
+          "avg_price_kg": 3885,
+          "price_change": {
+            "w1": -13.3
+          }
         },
         {
           "name": "단감",
@@ -207912,7 +208531,10 @@
           "trades": 2,
           "qty": 70.0,
           "amount": 224500,
-          "avg_price_kg": 2419
+          "avg_price_kg": 2419,
+          "price_change": {
+            "w1": 61.3
+          }
         },
         {
           "name": "호박",
@@ -207933,28 +208555,40 @@
           "trades": 2,
           "qty": 180.0,
           "amount": 2140800,
-          "avg_price_kg": 10271
+          "avg_price_kg": 10271,
+          "price_change": {
+            "w1": 25.0
+          }
         },
         {
           "name": "감귤",
           "trades": 2,
           "qty": 6775.0,
           "amount": 17100000,
-          "avg_price_kg": 2508
+          "avg_price_kg": 2508,
+          "price_change": {
+            "w1": 16.4
+          }
         },
         {
           "name": "유자",
           "trades": 2,
           "qty": 60.0,
           "amount": 90000,
-          "avg_price_kg": 2438
+          "avg_price_kg": 2438,
+          "price_change": {
+            "w1": -64.1
+          }
         },
         {
           "name": "시금치",
           "trades": 2,
           "qty": 60.0,
           "amount": 267000,
-          "avg_price_kg": 5312
+          "avg_price_kg": 5312,
+          "price_change": {
+            "w1": 62.7
+          }
         },
         {
           "name": "배",
@@ -207968,28 +208602,40 @@
           "trades": 1,
           "qty": 170.0,
           "amount": 105000,
-          "avg_price_kg": 618
+          "avg_price_kg": 618,
+          "price_change": {
+            "w1": -19.4
+          }
         },
         {
           "name": "바나나",
           "trades": 1,
           "qty": 767.0,
           "amount": 1435000,
-          "avg_price_kg": 1871
+          "avg_price_kg": 1871,
+          "price_change": {
+            "w1": 7.8
+          }
         },
         {
           "name": "파인애플",
           "trades": 1,
           "qty": 168.0,
           "amount": 392000,
-          "avg_price_kg": 2333
+          "avg_price_kg": 2333,
+          "price_change": {
+            "w1": 16.7
+          }
         },
         {
           "name": "레몬",
           "trades": 1,
           "qty": 68.0,
           "amount": 168000,
-          "avg_price_kg": 2471
+          "avg_price_kg": 2471,
+          "price_change": {
+            "w1": 0.0
+          }
         },
         {
           "name": "오렌지",
@@ -208031,7 +208677,10 @@
           "trades": 1,
           "qty": 100.0,
           "amount": 120000,
-          "avg_price_kg": 1200
+          "avg_price_kg": 1200,
+          "price_change": {
+            "w1": 41.2
+          }
         },
         {
           "name": "얼갈이배추",
@@ -208045,7 +208694,10 @@
           "trades": 1,
           "qty": 4360.0,
           "amount": 2052000,
-          "avg_price_kg": 471
+          "avg_price_kg": 471,
+          "price_change": {
+            "w1": -7.3
+          }
         },
         {
           "name": "미나리",
@@ -208059,14 +208711,20 @@
           "trades": 1,
           "qty": 16.0,
           "amount": 112000,
-          "avg_price_kg": 7000
+          "avg_price_kg": 7000,
+          "price_change": {
+            "w1": 9.8
+          }
         },
         {
           "name": "깻잎",
           "trades": 1,
           "qty": 30.0,
           "amount": 245833,
-          "avg_price_kg": 8194
+          "avg_price_kg": 8194,
+          "price_change": {
+            "w1": 337.0
+          }
         },
         {
           "name": "쑥갓",
@@ -208087,7 +208745,10 @@
           "trades": 1,
           "qty": 30.0,
           "amount": 2083,
-          "avg_price_kg": 69
+          "avg_price_kg": 69,
+          "price_change": {
+            "w1": 0.0
+          }
         },
         {
           "name": "고수",
@@ -208101,14 +208762,20 @@
           "trades": 1,
           "qty": 4320.0,
           "amount": 2079000,
-          "avg_price_kg": 481
+          "avg_price_kg": 481,
+          "price_change": {
+            "w1": 56.7
+          }
         },
         {
           "name": "양파",
           "trades": 1,
           "qty": 1500.0,
           "amount": 2140000,
-          "avg_price_kg": 1427
+          "avg_price_kg": 1427,
+          "price_change": {
+            "w1": -0.9
+          }
         },
         {
           "name": "대파",
@@ -208122,7 +208789,10 @@
           "trades": 1,
           "qty": 30.0,
           "amount": 146875,
-          "avg_price_kg": 4896
+          "avg_price_kg": 4896,
+          "price_change": {
+            "w1": -22.0
+          }
         },
         {
           "name": "꽈리고추",
@@ -208136,7 +208806,10 @@
           "trades": 1,
           "qty": 30.0,
           "amount": 296875,
-          "avg_price_kg": 9896
+          "avg_price_kg": 9896,
+          "price_change": {
+            "w1": -54.8
+          }
         },
         {
           "name": "브로콜리(녹색꽃양배추)",
@@ -208150,14 +208823,20 @@
           "trades": 1,
           "qty": 30.0,
           "amount": 39583,
-          "avg_price_kg": 1319
+          "avg_price_kg": 1319,
+          "price_change": {
+            "w1": -42.9
+          }
         },
         {
           "name": "새싹",
           "trades": 1,
           "qty": 150.0,
           "amount": 98436,
-          "avg_price_kg": 656
+          "avg_price_kg": 656,
+          "price_change": {
+            "w1": -36.9
+          }
         },
         {
           "name": "양송이",
@@ -208178,7 +208857,10 @@
           "trades": 1,
           "qty": 28.0,
           "amount": 115500,
-          "avg_price_kg": 4125
+          "avg_price_kg": 4125,
+          "price_change": {
+            "w1": 324.4
+          }
         }
       ],
       "origins": [
@@ -208718,6 +209400,12 @@
             "foreign": false
           }
         ]
+      },
+      "price_change": {
+        "w1": {
+          "amount": 36.3,
+          "qty": -14.3
+        }
       }
     },
     {
