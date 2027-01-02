@@ -1,0 +1,3662 @@
+{
+  "date": "2027-01-01",
+  "total_trades": 524,
+  "total_amount": 341398906,
+  "total_qty": 103798.89999999997,
+  "corp_count": 1,
+  "market_count": 1,
+  "corporations": [
+    {
+      "corp": "익산원협(공)",
+      "market": "익산",
+      "market_code": "350301",
+      "lat": 35.9588,
+      "lng": 126.9548,
+      "trades": 524,
+      "total_qty": 103798.89999999997,
+      "total_amount": 341398906,
+      "products": [
+        {
+          "name": "고구마",
+          "trades": 28,
+          "qty": 3410.0,
+          "amount": 4947554,
+          "avg_price_kg": 1525,
+          "price_change": {
+            "m1": -17.2
+          }
+        },
+        {
+          "name": "마늘",
+          "trades": 20,
+          "qty": 2304.0,
+          "amount": 15358648,
+          "avg_price_kg": 6518,
+          "price_change": {
+            "m1": -14.7
+          }
+        },
+        {
+          "name": "풋고추",
+          "trades": 16,
+          "qty": 512.5,
+          "amount": 5270129,
+          "avg_price_kg": 11316,
+          "price_change": {
+            "m1": 119.3
+          }
+        },
+        {
+          "name": "만감",
+          "trades": 15,
+          "qty": 1336.0,
+          "amount": 7246500,
+          "avg_price_kg": 5213,
+          "price_change": {
+            "m1": 40.3
+          }
+        },
+        {
+          "name": "방울토마토",
+          "trades": 15,
+          "qty": 711.0,
+          "amount": 3483000,
+          "avg_price_kg": 4416,
+          "price_change": {
+            "m1": 35.0
+          }
+        },
+        {
+          "name": "상추",
+          "trades": 15,
+          "qty": 1060.0,
+          "amount": 19717087,
+          "avg_price_kg": 16419,
+          "price_change": {
+            "m1": 294.3
+          }
+        },
+        {
+          "name": "당근",
+          "trades": 14,
+          "qty": 4120.0,
+          "amount": 8962228,
+          "avg_price_kg": 2359,
+          "price_change": {
+            "m1": 25.5
+          }
+        },
+        {
+          "name": "딸기",
+          "trades": 13,
+          "qty": 4655.0,
+          "amount": 61876200,
+          "avg_price_kg": 8852,
+          "price_change": {
+            "m1": -34.3
+          }
+        },
+        {
+          "name": "호박",
+          "trades": 13,
+          "qty": 790.5,
+          "amount": 2619968,
+          "avg_price_kg": 4636,
+          "price_change": {
+            "m1": 89.8
+          }
+        },
+        {
+          "name": "배추",
+          "trades": 13,
+          "qty": 2636.0,
+          "amount": 2707233,
+          "avg_price_kg": 1507,
+          "price_change": {
+            "m1": 118.7
+          }
+        },
+        {
+          "name": "양파",
+          "trades": 13,
+          "qty": 10552.0,
+          "amount": 14477140,
+          "avg_price_kg": 1384,
+          "price_change": {
+            "m1": 0.9
+          }
+        },
+        {
+          "name": "양상추",
+          "trades": 13,
+          "qty": 523.95,
+          "amount": 1959562,
+          "avg_price_kg": 17346,
+          "price_change": {
+            "m1": 82.4
+          }
+        },
+        {
+          "name": "파프리카",
+          "trades": 13,
+          "qty": 382.0,
+          "amount": 1948342,
+          "avg_price_kg": 8262,
+          "price_change": {
+            "m1": 139.9
+          }
+        },
+        {
+          "name": "느타리버섯",
+          "trades": 13,
+          "qty": 600.0,
+          "amount": 2720558,
+          "avg_price_kg": 5149,
+          "price_change": {
+            "m1": 54.4
+          }
+        },
+        {
+          "name": "시금치",
+          "trades": 12,
+          "qty": 2683.0,
+          "amount": 11843776,
+          "avg_price_kg": 4933,
+          "price_change": {
+            "m1": 50.4
+          }
+        },
+        {
+          "name": "생강",
+          "trades": 12,
+          "qty": 352.0,
+          "amount": 2268032,
+          "avg_price_kg": 7262,
+          "price_change": {
+            "m1": 21.7
+          }
+        },
+        {
+          "name": "새송이버섯",
+          "trades": 12,
+          "qty": 646.0,
+          "amount": 2981194,
+          "avg_price_kg": 4112,
+          "price_change": {
+            "m1": 20.6
+          }
+        },
+        {
+          "name": "사과",
+          "trades": 11,
+          "qty": 1300.0,
+          "amount": 6106000,
+          "avg_price_kg": 5166,
+          "price_change": {
+            "m1": -18.0
+          }
+        },
+        {
+          "name": "파래",
+          "trades": 11,
+          "qty": 142.25,
+          "amount": 1217541,
+          "avg_price_kg": 13240,
+          "price_change": {
+            "m1": -3.7
+          }
+        },
+        {
+          "name": "곶감",
+          "trades": 9,
+          "qty": 317.7,
+          "amount": 2636000,
+          "avg_price_kg": 9024,
+          "price_change": {
+            "m1": -17.6
+          }
+        },
+        {
+          "name": "오이",
+          "trades": 9,
+          "qty": 790.0,
+          "amount": 5042900,
+          "avg_price_kg": 6602,
+          "price_change": {
+            "m1": 170.9
+          }
+        },
+        {
+          "name": "미나리",
+          "trades": 9,
+          "qty": 419.0,
+          "amount": 4320689,
+          "avg_price_kg": 16278,
+          "price_change": {
+            "m1": 99.9
+          }
+        },
+        {
+          "name": "부추",
+          "trades": 9,
+          "qty": 610.3,
+          "amount": 6138152,
+          "avg_price_kg": 24902,
+          "price_change": {
+            "m1": 466.9
+          }
+        },
+        {
+          "name": "쪽파",
+          "trades": 9,
+          "qty": 572.0,
+          "amount": 2606702,
+          "avg_price_kg": 12261,
+          "price_change": {
+            "m1": 246.6
+          }
+        },
+        {
+          "name": "양배추",
+          "trades": 8,
+          "qty": 8060.0,
+          "amount": 2826800,
+          "avg_price_kg": 365,
+          "price_change": {
+            "m1": -36.7
+          }
+        },
+        {
+          "name": "깻잎",
+          "trades": 8,
+          "qty": 200.0,
+          "amount": 5648101,
+          "avg_price_kg": 30239,
+          "price_change": {
+            "m1": 152.4
+          }
+        },
+        {
+          "name": "무",
+          "trades": 8,
+          "qty": 9490.0,
+          "amount": 3979400,
+          "avg_price_kg": 453,
+          "price_change": {
+            "m1": -66.3
+          }
+        },
+        {
+          "name": "바나나",
+          "trades": 8,
+          "qty": 2509.0,
+          "amount": 4680000,
+          "avg_price_kg": 1856,
+          "price_change": {
+            "m1": 18.4
+          }
+        },
+        {
+          "name": "도라지",
+          "trades": 8,
+          "qty": 69.0,
+          "amount": 387504,
+          "avg_price_kg": 7040,
+          "price_change": {
+            "m1": 57.6
+          }
+        },
+        {
+          "name": "양송이",
+          "trades": 7,
+          "qty": 44.0,
+          "amount": 583561,
+          "avg_price_kg": 11888,
+          "price_change": {
+            "m1": -3.5
+          }
+        },
+        {
+          "name": "감귤",
+          "trades": 6,
+          "qty": 29690.0,
+          "amount": 88383900,
+          "avg_price_kg": 2665,
+          "price_change": {
+            "m1": 36.2
+          }
+        },
+        {
+          "name": "대파",
+          "trades": 6,
+          "qty": 4282.0,
+          "amount": 6023070,
+          "avg_price_kg": 1854,
+          "price_change": {
+            "m1": 54.8
+          }
+        },
+        {
+          "name": "쑥갓",
+          "trades": 5,
+          "qty": 468.0,
+          "amount": 2065215,
+          "avg_price_kg": 4660,
+          "price_change": {
+            "m1": 98.0
+          }
+        },
+        {
+          "name": "근대",
+          "trades": 5,
+          "qty": 90.0,
+          "amount": 665053,
+          "avg_price_kg": 12266,
+          "price_change": {
+            "m1": 240.3
+          }
+        },
+        {
+          "name": "달래",
+          "trades": 5,
+          "qty": 32.0,
+          "amount": 303951,
+          "avg_price_kg": 11434,
+          "price_change": {
+            "m1": -15.9
+          }
+        },
+        {
+          "name": "고수",
+          "trades": 5,
+          "qty": 26.799999999999997,
+          "amount": 425871,
+          "avg_price_kg": 33208,
+          "price_change": {
+            "m1": -25.9
+          }
+        },
+        {
+          "name": "브로콜리(녹색꽃양배추)",
+          "trades": 5,
+          "qty": 296.0,
+          "amount": 838912,
+          "avg_price_kg": 2721,
+          "price_change": {
+            "m1": 55.3
+          }
+        },
+        {
+          "name": "팽이버섯",
+          "trades": 5,
+          "qty": 520.0,
+          "amount": 1245890,
+          "avg_price_kg": 2390,
+          "price_change": {
+            "m1": 24.3
+          }
+        },
+        {
+          "name": "콩나물",
+          "trades": 5,
+          "qty": 768.5,
+          "amount": 895530,
+          "avg_price_kg": 1568,
+          "price_change": {
+            "m1": 8.7
+          }
+        },
+        {
+          "name": "홍고추",
+          "trades": 5,
+          "qty": 55.5,
+          "amount": 420558,
+          "avg_price_kg": 7290,
+          "price_change": {
+            "m1": 25.7
+          }
+        },
+        {
+          "name": "꽈리고추",
+          "trades": 4,
+          "qty": 136.0,
+          "amount": 1722409,
+          "avg_price_kg": 12416,
+          "price_change": {
+            "m1": 163.1
+          }
+        },
+        {
+          "name": "청경채",
+          "trades": 4,
+          "qty": 174.0,
+          "amount": 2027096,
+          "avg_price_kg": 14300,
+          "price_change": {
+            "m1": 251.5
+          }
+        },
+        {
+          "name": "피망(단고추)",
+          "trades": 4,
+          "qty": 55.0,
+          "amount": 990555,
+          "avg_price_kg": 20767,
+          "price_change": {
+            "m1": 165.4
+          }
+        },
+        {
+          "name": "셀러리(양미나리)",
+          "trades": 4,
+          "qty": 75.0,
+          "amount": 136611,
+          "avg_price_kg": 4003,
+          "price_change": {
+            "m1": -2.3
+          }
+        },
+        {
+          "name": "감자",
+          "trades": 3,
+          "qty": 970.0,
+          "amount": 1720673,
+          "avg_price_kg": 2401,
+          "price_change": {
+            "m1": 39.2
+          }
+        },
+        {
+          "name": "냉이",
+          "trades": 3,
+          "qty": 150.0,
+          "amount": 974000,
+          "avg_price_kg": 7005,
+          "price_change": {
+            "m1": 25.0
+          }
+        },
+        {
+          "name": "취나물",
+          "trades": 3,
+          "qty": 13.0,
+          "amount": 114363,
+          "avg_price_kg": 14965
+        },
+        {
+          "name": "표고버섯",
+          "trades": 3,
+          "qty": 92.0,
+          "amount": 522766,
+          "avg_price_kg": 5470,
+          "price_change": {
+            "m1": -0.4
+          }
+        },
+        {
+          "name": "파인애플",
+          "trades": 3,
+          "qty": 564.0,
+          "amount": 1498000,
+          "avg_price_kg": 2817,
+          "price_change": {
+            "m1": -13.3
+          }
+        },
+        {
+          "name": "파세리(향미나리)",
+          "trades": 3,
+          "qty": 6.5,
+          "amount": 110249,
+          "avg_price_kg": 17533
+        },
+        {
+          "name": "가지",
+          "trades": 2,
+          "qty": 90.0,
+          "amount": 631030,
+          "avg_price_kg": 7013,
+          "price_change": {
+            "m1": 77.3
+          }
+        },
+        {
+          "name": "봄동배추",
+          "trades": 2,
+          "qty": 325.0,
+          "amount": 500193,
+          "avg_price_kg": 2061
+        },
+        {
+          "name": "갓",
+          "trades": 2,
+          "qty": 260.0,
+          "amount": 443440,
+          "avg_price_kg": 1461,
+          "price_change": {
+            "m1": -24.7
+          }
+        },
+        {
+          "name": "아욱",
+          "trades": 2,
+          "qty": 148.0,
+          "amount": 837164,
+          "avg_price_kg": 5287,
+          "price_change": {
+            "m1": 90.3
+          }
+        },
+        {
+          "name": "돗나물",
+          "trades": 2,
+          "qty": 120.0,
+          "amount": 256780,
+          "avg_price_kg": 2095,
+          "price_change": {
+            "m1": -7.3
+          }
+        },
+        {
+          "name": "연근",
+          "trades": 2,
+          "qty": 120.0,
+          "amount": 255581,
+          "avg_price_kg": 2619,
+          "price_change": {
+            "m1": -49.6
+          }
+        },
+        {
+          "name": "고사리",
+          "trades": 2,
+          "qty": 4.5,
+          "amount": 167600,
+          "avg_price_kg": 33920,
+          "price_change": {
+            "m1": 748.0
+          }
+        },
+        {
+          "name": "마",
+          "trades": 2,
+          "qty": 120.0,
+          "amount": 408441,
+          "avg_price_kg": 4611,
+          "price_change": {
+            "m1": -56.7
+          }
+        },
+        {
+          "name": "절임식품",
+          "trades": 2,
+          "qty": 400.0,
+          "amount": 1335000,
+          "avg_price_kg": 3175
+        },
+        {
+          "name": "참다래(키위)",
+          "trades": 2,
+          "qty": 109.0,
+          "amount": 850000,
+          "avg_price_kg": 7671,
+          "price_change": {
+            "m1": 5.9
+          }
+        },
+        {
+          "name": "레몬",
+          "trades": 2,
+          "qty": 97.0,
+          "amount": 400000,
+          "avg_price_kg": 4006,
+          "price_change": {
+            "m1": 42.5
+          }
+        },
+        {
+          "name": "망고",
+          "trades": 2,
+          "qty": 10.0,
+          "amount": 120000,
+          "avg_price_kg": 12000,
+          "price_change": {
+            "m1": 100.0
+          }
+        },
+        {
+          "name": "얼갈이배추",
+          "trades": 2,
+          "qty": 28.0,
+          "amount": 166165,
+          "avg_price_kg": 6002,
+          "price_change": {
+            "m1": 109.8
+          }
+        },
+        {
+          "name": "열무",
+          "trades": 2,
+          "qty": 126.0,
+          "amount": 649569,
+          "avg_price_kg": 5049,
+          "price_change": {
+            "m1": 103.3
+          }
+        },
+        {
+          "name": "숙주나물",
+          "trades": 2,
+          "qty": 397.0,
+          "amount": 528890,
+          "avg_price_kg": 1442,
+          "price_change": {
+            "m1": -1.2
+          }
+        },
+        {
+          "name": "우엉대",
+          "trades": 2,
+          "qty": 38.0,
+          "amount": 116635,
+          "avg_price_kg": 5317,
+          "price_change": {
+            "m1": -6.3
+          }
+        },
+        {
+          "name": "무순",
+          "trades": 2,
+          "qty": 37.85,
+          "amount": 310092,
+          "avg_price_kg": 7820,
+          "price_change": {
+            "m1": -0.5
+          }
+        },
+        {
+          "name": "쌈추",
+          "trades": 2,
+          "qty": 12.0,
+          "amount": 220913,
+          "avg_price_kg": 18264,
+          "price_change": {
+            "m1": 90.1
+          }
+        },
+        {
+          "name": "적채",
+          "trades": 2,
+          "qty": 24.0,
+          "amount": 30576,
+          "avg_price_kg": 1511,
+          "price_change": {
+            "m1": 4.1
+          }
+        },
+        {
+          "name": "참나물",
+          "trades": 2,
+          "qty": 88.0,
+          "amount": 785084,
+          "avg_price_kg": 8242,
+          "price_change": {
+            "m1": 122.0
+          }
+        },
+        {
+          "name": "더덕",
+          "trades": 2,
+          "qty": 3.0,
+          "amount": 101163,
+          "avg_price_kg": 33721,
+          "price_change": {
+            "m1": 14.1
+          }
+        },
+        {
+          "name": "새싹",
+          "trades": 2,
+          "qty": 9.4,
+          "amount": 102768,
+          "avg_price_kg": 11667,
+          "price_change": {
+            "m1": -0.3
+          }
+        },
+        {
+          "name": "미역",
+          "trades": 2,
+          "qty": 354.0,
+          "amount": 938836,
+          "avg_price_kg": 2494,
+          "price_change": {
+            "m1": -12.2
+          }
+        },
+        {
+          "name": "떫은감",
+          "trades": 1,
+          "qty": 190.0,
+          "amount": 249000,
+          "avg_price_kg": 1311,
+          "price_change": {
+            "m1": 65.9
+          }
+        },
+        {
+          "name": "고구마순",
+          "trades": 1,
+          "qty": 1.0,
+          "amount": 25000,
+          "avg_price_kg": 25000
+        },
+        {
+          "name": "고들빼기",
+          "trades": 1,
+          "qty": 2.0,
+          "amount": 10000,
+          "avg_price_kg": 5000,
+          "price_change": {
+            "m1": -45.7
+          }
+        },
+        {
+          "name": "토란대",
+          "trades": 1,
+          "qty": 0.8,
+          "amount": 26000,
+          "avg_price_kg": 32500
+        },
+        {
+          "name": "쑥",
+          "trades": 1,
+          "qty": 0.5,
+          "amount": 5000,
+          "avg_price_kg": 10000
+        },
+        {
+          "name": "자몽",
+          "trades": 1,
+          "qty": 16.0,
+          "amount": 50000,
+          "avg_price_kg": 3125
+        },
+        {
+          "name": "아보카도",
+          "trades": 1,
+          "qty": 55.0,
+          "amount": 220000,
+          "avg_price_kg": 4000,
+          "price_change": {
+            "m1": -38.7
+          }
+        },
+        {
+          "name": "체리",
+          "trades": 1,
+          "qty": 5.0,
+          "amount": 70000,
+          "avg_price_kg": 14000,
+          "price_change": {
+            "m1": 40.0
+          }
+        },
+        {
+          "name": "용과",
+          "trades": 1,
+          "qty": 5.0,
+          "amount": 36000,
+          "avg_price_kg": 7200,
+          "price_change": {
+            "m1": 80.0
+          }
+        },
+        {
+          "name": "블루베리",
+          "trades": 1,
+          "qty": 1.5,
+          "amount": 45000,
+          "avg_price_kg": 30000,
+          "price_change": {
+            "m1": 2.3
+          }
+        },
+        {
+          "name": "머위대",
+          "trades": 1,
+          "qty": 4.0,
+          "amount": 30937,
+          "avg_price_kg": 7734
+        },
+        {
+          "name": "우엉",
+          "trades": 1,
+          "qty": 3.0,
+          "amount": 11391,
+          "avg_price_kg": 3797,
+          "price_change": {
+            "m1": 3.0
+          }
+        },
+        {
+          "name": "겨자",
+          "trades": 1,
+          "qty": 8.0,
+          "amount": 147975,
+          "avg_price_kg": 18497,
+          "price_change": {
+            "m1": 226.0
+          }
+        },
+        {
+          "name": "치커리",
+          "trades": 1,
+          "qty": 66.0,
+          "amount": 978246,
+          "avg_price_kg": 14822,
+          "price_change": {
+            "m1": 414.8
+          }
+        },
+        {
+          "name": "케일",
+          "trades": 1,
+          "qty": 8.0,
+          "amount": 163722,
+          "avg_price_kg": 20465,
+          "price_change": {
+            "m1": 204.4
+          }
+        },
+        {
+          "name": "비트(붉은사탕무우)",
+          "trades": 1,
+          "qty": 20.0,
+          "amount": 42340,
+          "avg_price_kg": 2117,
+          "price_change": {
+            "m1": 33.1
+          }
+        },
+        {
+          "name": "칼리플라워(꽃양배추)",
+          "trades": 1,
+          "qty": 16.0,
+          "amount": 69152,
+          "avg_price_kg": 4322,
+          "price_change": {
+            "m1": 72.9
+          }
+        },
+        {
+          "name": "아스파라거스",
+          "trades": 1,
+          "qty": 1.0,
+          "amount": 36871,
+          "avg_price_kg": 36871,
+          "price_change": {
+            "m1": 45.4
+          }
+        },
+        {
+          "name": "레드쉬",
+          "trades": 1,
+          "qty": 0.2,
+          "amount": 3174,
+          "avg_price_kg": 15870
+        },
+        {
+          "name": "비타민",
+          "trades": 1,
+          "qty": 4.0,
+          "amount": 82386,
+          "avg_price_kg": 20596,
+          "price_change": {
+            "m1": 93.2
+          }
+        },
+        {
+          "name": "식용허브",
+          "trades": 1,
+          "qty": 0.15,
+          "amount": 10251,
+          "avg_price_kg": 68340,
+          "price_change": {
+            "m1": 18.0
+          }
+        },
+        {
+          "name": "로메인",
+          "trades": 1,
+          "qty": 14.0,
+          "amount": 163408,
+          "avg_price_kg": 11672
+        },
+        {
+          "name": "유채",
+          "trades": 1,
+          "qty": 52.0,
+          "amount": 211094,
+          "avg_price_kg": 4060,
+          "price_change": {
+            "m1": -0.9
+          }
+        },
+        {
+          "name": "수삼",
+          "trades": 1,
+          "qty": 0.5,
+          "amount": 24210,
+          "avg_price_kg": 48420,
+          "price_change": {
+            "m1": -21.6
+          }
+        },
+        {
+          "name": "참당귀",
+          "trades": 1,
+          "qty": 11.0,
+          "amount": 486442,
+          "avg_price_kg": 44222,
+          "price_change": {
+            "m1": 160.7
+          }
+        },
+        {
+          "name": "다시마",
+          "trades": 1,
+          "qty": 20.0,
+          "amount": 42340,
+          "avg_price_kg": 2117
+        },
+        {
+          "name": "우뭇가사리",
+          "trades": 1,
+          "qty": 108.0,
+          "amount": 353374,
+          "avg_price_kg": 3272,
+          "price_change": {
+            "m1": -25.0
+          }
+        },
+        {
+          "name": "곡물제조",
+          "trades": 1,
+          "qty": 4.0,
+          "amount": 4500,
+          "avg_price_kg": 1125,
+          "price_change": {
+            "m1": 0.0
+          }
+        }
+      ],
+      "origins": [
+        {
+          "name": "서울 송파구 가락1동  가락농수산물시장",
+          "trades": 194,
+          "qty": 4626.899999999998,
+          "amount": 29221456
+        },
+        {
+          "name": "전북특별자치도 익산시 익산우체국사서함",
+          "trades": 156,
+          "qty": 27868.9,
+          "amount": 83206450
+        },
+        {
+          "name": "전북특별자치도 익산시 목천동",
+          "trades": 60,
+          "qty": 17681.0,
+          "amount": 99298300
+        },
+        {
+          "name": "전남광주통합특별시",
+          "trades": 19,
+          "qty": 3522.0,
+          "amount": 12372500
+        },
+        {
+          "name": "전북특별자치도 김제시 공덕면",
+          "trades": 14,
+          "qty": 1002.5,
+          "amount": 3546700
+        },
+        {
+          "name": "전북특별자치도 완주군 삼례읍  우석대학교",
+          "trades": 12,
+          "qty": 913.5,
+          "amount": 2412000
+        },
+        {
+          "name": "-",
+          "trades": 8,
+          "qty": 2885.0,
+          "amount": 7619500
+        },
+        {
+          "name": "전남광주통합특별시 여수시 돌산읍 우두리 청솔1차아파트",
+          "trades": 7,
+          "qty": 502.0,
+          "amount": 2231200
+        },
+        {
+          "name": "전북특별자치도 익산시",
+          "trades": 6,
+          "qty": 189.0,
+          "amount": 848000
+        },
+        {
+          "name": "강원특별자치도 평창군 용평면 장평리",
+          "trades": 5,
+          "qty": 4300.0,
+          "amount": 1339100
+        },
+        {
+          "name": "경남 마산시 구암동",
+          "trades": 3,
+          "qty": 149.1,
+          "amount": 1090000
+        },
+        {
+          "name": "전북특별자치도 정읍시 정읍우체국사서함",
+          "trades": 3,
+          "qty": 148.0,
+          "amount": 901500
+        },
+        {
+          "name": "전북특별자치도 완주군 봉동읍 장기리",
+          "trades": 3,
+          "qty": 124.0,
+          "amount": 2102500
+        },
+        {
+          "name": "제주특별자치도 제주시",
+          "trades": 3,
+          "qty": 6000.0,
+          "amount": 6741000
+        },
+        {
+          "name": "전북특별자치도 전주시 덕진구 동산동",
+          "trades": 3,
+          "qty": 260.0,
+          "amount": 329000
+        },
+        {
+          "name": "전북특별자치도 김제시 순동",
+          "trades": 3,
+          "qty": 205.0,
+          "amount": 443100
+        },
+        {
+          "name": "전남광주통합특별시 남구 주월1동1180∼1190",
+          "trades": 2,
+          "qty": 3660.0,
+          "amount": 1445700
+        },
+        {
+          "name": "충남 서천군 마산면 가양리",
+          "trades": 2,
+          "qty": 212.0,
+          "amount": 742000
+        },
+        {
+          "name": "전북특별자치도 김제시 백구면 반월리",
+          "trades": 2,
+          "qty": 144.0,
+          "amount": 1067000
+        },
+        {
+          "name": "전북특별자치도 김제시 교동",
+          "trades": 2,
+          "qty": 300.0,
+          "amount": 135000
+        },
+        {
+          "name": "경상남도 합천군",
+          "trades": 2,
+          "qty": 2640.0,
+          "amount": 3821000
+        },
+        {
+          "name": "제주특별자치도 제주시 제주우체국사서함",
+          "trades": 1,
+          "qty": 20080.0,
+          "amount": 63309900
+        },
+        {
+          "name": "제주특별자치도 남제주군 남원읍",
+          "trades": 1,
+          "qty": 4120.0,
+          "amount": 8627000
+        },
+        {
+          "name": "제주특별자치도 서귀포시 서귀동250∼293",
+          "trades": 1,
+          "qty": 1130.0,
+          "amount": 2655500
+        },
+        {
+          "name": "충남 보령시 보령우체국사서함",
+          "trades": 1,
+          "qty": 42.0,
+          "amount": 360000
+        },
+        {
+          "name": "전북특별자치도 군산시 옥산면",
+          "trades": 1,
+          "qty": 50.0,
+          "amount": 350000
+        },
+        {
+          "name": "전북특별자치도 김제시 용지면 구암리",
+          "trades": 1,
+          "qty": 48.0,
+          "amount": 972000
+        },
+        {
+          "name": "충남 서천군 장항읍 창선리",
+          "trades": 1,
+          "qty": 24.0,
+          "amount": 408000
+        },
+        {
+          "name": "전북특별자치도 전주시 덕진구 서노송동",
+          "trades": 1,
+          "qty": 124.0,
+          "amount": 434000
+        },
+        {
+          "name": "전북특별자치도 군산시 임피면  호원대학교",
+          "trades": 1,
+          "qty": 28.0,
+          "amount": 101500
+        },
+        {
+          "name": "전북특별자치도 완주군 경천면",
+          "trades": 1,
+          "qty": 10.0,
+          "amount": 280000
+        },
+        {
+          "name": "전북특별자치도 김제시 용지면",
+          "trades": 1,
+          "qty": 20.0,
+          "amount": 453000
+        },
+        {
+          "name": "전남광주통합특별시 여수시 여수우체국사서함",
+          "trades": 1,
+          "qty": 240.0,
+          "amount": 420000
+        },
+        {
+          "name": "충남 서천군 종천면 낭평리",
+          "trades": 1,
+          "qty": 100.0,
+          "amount": 210000
+        },
+        {
+          "name": "전남광주통합특별시 나주시 노안면",
+          "trades": 1,
+          "qty": 300.0,
+          "amount": 720000
+        },
+        {
+          "name": "전북특별자치도 전주시 덕진구 송천동2가",
+          "trades": 1,
+          "qty": 150.0,
+          "amount": 1185000
+        }
+      ],
+      "product_origins": {
+        "고구마": [
+          {
+            "name": "전북특별자치도 김제시 공덕면",
+            "trades": 10,
+            "qty": 860.0,
+            "lat": 35.8034,
+            "lng": 126.8809,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시 목천동",
+            "trades": 8,
+            "qty": 1320.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 6,
+            "qty": 830.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 김제시 교동",
+            "trades": 2,
+            "qty": 300.0,
+            "lat": 35.8034,
+            "lng": 126.8809,
+            "foreign": false
+          },
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 2,
+            "qty": 100.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "감귤": [
+          {
+            "name": "제주특별자치도 제주시 제주우체국사서함",
+            "trades": 1,
+            "qty": 20080.0,
+            "lat": 33.5097,
+            "lng": 126.5219,
+            "foreign": false
+          },
+          {
+            "name": "제주특별자치도 남제주군 남원읍",
+            "trades": 1,
+            "qty": 4120.0,
+            "lat": 33.489,
+            "lng": 126.4983,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 1,
+            "qty": 2735.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "제주특별자치도 서귀포시 서귀동250∼293",
+            "trades": 1,
+            "qty": 1130.0,
+            "lat": 33.2541,
+            "lng": 126.56,
+            "foreign": false
+          }
+        ],
+        "대파": [
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 3,
+            "qty": 2892.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시 목천동",
+            "trades": 2,
+            "qty": 1380.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 1,
+            "qty": 10.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "감자": [
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 2,
+            "qty": 910.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 1,
+            "qty": 60.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "사과": [
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 7,
+            "qty": 940.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시 목천동",
+            "trades": 4,
+            "qty": 360.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          }
+        ],
+        "떫은감": [
+          {
+            "name": "전북특별자치도 익산시 목천동",
+            "trades": 1,
+            "qty": 190.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          }
+        ],
+        "곶감": [
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 4,
+            "qty": 106.6,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "경남 마산시 구암동",
+            "trades": 3,
+            "qty": 149.1,
+            "lat": 35.4606,
+            "lng": 128.2132,
+            "foreign": false
+          },
+          {
+            "name": "충남 보령시 보령우체국사서함",
+            "trades": 1,
+            "qty": 42.0,
+            "lat": 36.3334,
+            "lng": 126.6129,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시",
+            "trades": 1,
+            "qty": 20.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          }
+        ],
+        "만감": [
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 15,
+            "qty": 1336.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          }
+        ],
+        "딸기": [
+          {
+            "name": "전북특별자치도 익산시 목천동",
+            "trades": 6,
+            "qty": 4452.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 4,
+            "qty": 192.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시",
+            "trades": 3,
+            "qty": 11.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          }
+        ],
+        "방울토마토": [
+          {
+            "name": "전북특별자치도 익산시 목천동",
+            "trades": 7,
+            "qty": 179.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 5,
+            "qty": 384.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 정읍시 정읍우체국사서함",
+            "trades": 3,
+            "qty": 148.0,
+            "lat": 35.5699,
+            "lng": 126.856,
+            "foreign": false
+          }
+        ],
+        "오이": [
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 4,
+            "qty": 170.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시 목천동",
+            "trades": 2,
+            "qty": 100.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          }
+        ],
+        "호박": [
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 6,
+            "qty": 366.5,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 3,
+            "qty": 44.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시 목천동",
+            "trades": 2,
+            "qty": 160.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "전남광주통합특별시",
+            "trades": 2,
+            "qty": 220.0,
+            "lat": 0,
+            "lng": 0,
+            "foreign": false
+          }
+        ],
+        "가지": [
+          {
+            "name": "전북특별자치도 군산시 옥산면",
+            "trades": 1,
+            "qty": 50.0,
+            "lat": 35.9676,
+            "lng": 126.7369,
+            "foreign": false
+          },
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 1,
+            "qty": 40.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "배추": [
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 8,
+            "qty": 2464.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 5,
+            "qty": 172.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "봄동배추": [
+          {
+            "name": "전남광주통합특별시",
+            "trades": 1,
+            "qty": 280.0,
+            "lat": 0,
+            "lng": 0,
+            "foreign": false
+          },
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 1,
+            "qty": 45.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "양배추": [
+          {
+            "name": "강원특별자치도 평창군 용평면 장평리",
+            "trades": 5,
+            "qty": 4300.0,
+            "lat": 37.3709,
+            "lng": 128.3903,
+            "foreign": false
+          },
+          {
+            "name": "전남광주통합특별시 남구 주월1동1180∼1190",
+            "trades": 2,
+            "qty": 3660.0,
+            "lat": 0,
+            "lng": 0,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 1,
+            "qty": 100.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          }
+        ],
+        "상추": [
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 5,
+            "qty": 200.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 완주군 봉동읍 장기리",
+            "trades": 3,
+            "qty": 124.0,
+            "lat": 35.9044,
+            "lng": 127.162,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시 목천동",
+            "trades": 3,
+            "qty": 552.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 김제시 용지면 구암리",
+            "trades": 1,
+            "qty": 48.0,
+            "lat": 35.8034,
+            "lng": 126.8809,
+            "foreign": false
+          },
+          {
+            "name": "충남 서천군 장항읍 창선리",
+            "trades": 1,
+            "qty": 24.0,
+            "lat": 36.0801,
+            "lng": 126.6916,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 김제시 공덕면",
+            "trades": 1,
+            "qty": 108.0,
+            "lat": 35.8034,
+            "lng": 126.8809,
+            "foreign": false
+          },
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 1,
+            "qty": 4.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "시금치": [
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 4,
+            "qty": 1123.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 3,
+            "qty": 132.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          },
+          {
+            "name": "충남 서천군 마산면 가양리",
+            "trades": 1,
+            "qty": 200.0,
+            "lat": 36.0801,
+            "lng": 126.6916,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 전주시 덕진구 서노송동",
+            "trades": 1,
+            "qty": 124.0,
+            "lat": 35.8242,
+            "lng": 127.148,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시 목천동",
+            "trades": 1,
+            "qty": 884.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 군산시 임피면  호원대학교",
+            "trades": 1,
+            "qty": 28.0,
+            "lat": 35.9676,
+            "lng": 126.7369,
+            "foreign": false
+          },
+          {
+            "name": "전남광주통합특별시",
+            "trades": 1,
+            "qty": 192.0,
+            "lat": 0,
+            "lng": 0,
+            "foreign": false
+          }
+        ],
+        "미나리": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 5,
+            "qty": 68.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 2,
+            "qty": 173.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "전남광주통합특별시",
+            "trades": 1,
+            "qty": 28.0,
+            "lat": 0,
+            "lng": 0,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 전주시 덕진구 송천동2가",
+            "trades": 1,
+            "qty": 150.0,
+            "lat": 35.8242,
+            "lng": 127.148,
+            "foreign": false
+          }
+        ],
+        "부추": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 5,
+            "qty": 10.3,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 2,
+            "qty": 324.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시 목천동",
+            "trades": 1,
+            "qty": 76.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "전남광주통합특별시",
+            "trades": 1,
+            "qty": 200.0,
+            "lat": 0,
+            "lng": 0,
+            "foreign": false
+          }
+        ],
+        "깻잎": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 3,
+            "qty": 32.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 2,
+            "qty": 46.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 완주군 경천면",
+            "trades": 1,
+            "qty": 10.0,
+            "lat": 35.9044,
+            "lng": 127.162,
+            "foreign": false
+          },
+          {
+            "name": "전남광주통합특별시",
+            "trades": 1,
+            "qty": 92.0,
+            "lat": 0,
+            "lng": 0,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 김제시 용지면",
+            "trades": 1,
+            "qty": 20.0,
+            "lat": 35.8034,
+            "lng": 126.8809,
+            "foreign": false
+          }
+        ],
+        "쑥갓": [
+          {
+            "name": "전북특별자치도 익산시 목천동",
+            "trades": 1,
+            "qty": 188.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 1,
+            "qty": 184.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 김제시 공덕면",
+            "trades": 1,
+            "qty": 28.0,
+            "lat": 35.8034,
+            "lng": 126.8809,
+            "foreign": false
+          },
+          {
+            "name": "전남광주통합특별시",
+            "trades": 1,
+            "qty": 40.0,
+            "lat": 0,
+            "lng": 0,
+            "foreign": false
+          },
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 1,
+            "qty": 28.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "갓": [
+          {
+            "name": "전남광주통합특별시 여수시 여수우체국사서함",
+            "trades": 1,
+            "qty": 240.0,
+            "lat": 34.7604,
+            "lng": 127.6622,
+            "foreign": false
+          },
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 1,
+            "qty": 20.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "근대": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 3,
+            "qty": 48.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시 목천동",
+            "trades": 1,
+            "qty": 40.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 1,
+            "qty": 2.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          }
+        ],
+        "아욱": [
+          {
+            "name": "전북특별자치도 익산시 목천동",
+            "trades": 1,
+            "qty": 136.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 1,
+            "qty": 12.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "냉이": [
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 2,
+            "qty": 126.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시",
+            "trades": 1,
+            "qty": 24.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          }
+        ],
+        "고구마순": [
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 1,
+            "qty": 1.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          }
+        ],
+        "달래": [
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 2,
+            "qty": 6.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 2,
+            "qty": 14.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          },
+          {
+            "name": "전남광주통합특별시",
+            "trades": 1,
+            "qty": 12.0,
+            "lat": 0,
+            "lng": 0,
+            "foreign": false
+          }
+        ],
+        "고들빼기": [
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 1,
+            "qty": 2.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          }
+        ],
+        "토란대": [
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 1,
+            "qty": 0.8,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          }
+        ],
+        "돗나물": [
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 1,
+            "qty": 80.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 1,
+            "qty": 40.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "쑥": [
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 1,
+            "qty": 0.5,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          }
+        ],
+        "고수": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 4,
+            "qty": 10.799999999999999,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 1,
+            "qty": 16.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          }
+        ],
+        "무": [
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 4,
+            "qty": 4320.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시 목천동",
+            "trades": 2,
+            "qty": 850.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "제주특별자치도 제주시",
+            "trades": 2,
+            "qty": 4320.0,
+            "lat": 33.5097,
+            "lng": 126.5219,
+            "foreign": false
+          }
+        ],
+        "당근": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 7,
+            "qty": 210.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 3,
+            "qty": 1490.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "제주특별자치도 제주시",
+            "trades": 1,
+            "qty": 1680.0,
+            "lat": 33.5097,
+            "lng": 126.5219,
+            "foreign": false
+          }
+        ],
+        "연근": [
+          {
+            "name": "전북특별자치도 익산시 목천동",
+            "trades": 1,
+            "qty": 105.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 1,
+            "qty": 15.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "양파": [
+          {
+            "name": "전북특별자치도 익산시 목천동",
+            "trades": 8,
+            "qty": 5892.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 2,
+            "qty": 1900.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "경상남도 합천군",
+            "trades": 2,
+            "qty": 2640.0,
+            "lat": 35.5661,
+            "lng": 128.1659,
+            "foreign": false
+          },
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 1,
+            "qty": 120.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "쪽파": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 3,
+            "qty": 22.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시 목천동",
+            "trades": 2,
+            "qty": 90.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 2,
+            "qty": 226.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "충남 서천군 종천면 낭평리",
+            "trades": 1,
+            "qty": 100.0,
+            "lat": 36.0801,
+            "lng": 126.6916,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시",
+            "trades": 1,
+            "qty": 134.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          }
+        ],
+        "풋고추": [
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 7,
+            "qty": 275.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 5,
+            "qty": 79.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 김제시 백구면 반월리",
+            "trades": 2,
+            "qty": 144.0,
+            "lat": 35.8034,
+            "lng": 126.8809,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 김제시 공덕면",
+            "trades": 1,
+            "qty": 2.5,
+            "lat": 35.8034,
+            "lng": 126.8809,
+            "foreign": false
+          },
+          {
+            "name": "충남 서천군 마산면 가양리",
+            "trades": 1,
+            "qty": 12.0,
+            "lat": 36.0801,
+            "lng": 126.6916,
+            "foreign": false
+          }
+        ],
+        "꽈리고추": [
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 2,
+            "qty": 52.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 김제시 공덕면",
+            "trades": 1,
+            "qty": 4.0,
+            "lat": 35.8034,
+            "lng": 126.8809,
+            "foreign": false
+          },
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 1,
+            "qty": 80.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "생강": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 9,
+            "qty": 65.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시 목천동",
+            "trades": 2,
+            "qty": 137.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 1,
+            "qty": 150.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          }
+        ],
+        "양상추": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 9,
+            "qty": 253.95,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 전주시 덕진구 동산동",
+            "trades": 3,
+            "qty": 260.0,
+            "lat": 35.8242,
+            "lng": 127.148,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 1,
+            "qty": 10.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          }
+        ],
+        "브로콜리(녹색꽃양배추)": [
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 4,
+            "qty": 200.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 1,
+            "qty": 96.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "파프리카": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 10,
+            "qty": 177.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 김제시 순동",
+            "trades": 3,
+            "qty": 205.0,
+            "lat": 35.8034,
+            "lng": 126.8809,
+            "foreign": false
+          }
+        ],
+        "취나물": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 2,
+            "qty": 12.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 1,
+            "qty": 1.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          }
+        ],
+        "고사리": [
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 2,
+            "qty": 4.5,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          }
+        ],
+        "마": [
+          {
+            "name": "전북특별자치도 익산시 목천동",
+            "trades": 1,
+            "qty": 100.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 1,
+            "qty": 20.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "느타리버섯": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 7,
+            "qty": 360.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 4,
+            "qty": 150.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시 목천동",
+            "trades": 2,
+            "qty": 90.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          }
+        ],
+        "양송이": [
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 5,
+            "qty": 32.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 2,
+            "qty": 12.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "표고버섯": [
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 2,
+            "qty": 64.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 1,
+            "qty": 28.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "팽이버섯": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 3,
+            "qty": 195.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          },
+          {
+            "name": "전남광주통합특별시 나주시 노안면",
+            "trades": 1,
+            "qty": 300.0,
+            "lat": 35.0157,
+            "lng": 126.7108,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 1,
+            "qty": 25.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          }
+        ],
+        "새송이버섯": [
+          {
+            "name": "전남광주통합특별시 여수시 돌산읍 우두리 청솔1차아파트",
+            "trades": 7,
+            "qty": 502.0,
+            "lat": 34.7604,
+            "lng": 127.6622,
+            "foreign": false
+          },
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 3,
+            "qty": 68.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 2,
+            "qty": 76.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          }
+        ],
+        "절임식품": [
+          {
+            "name": "전북특별자치도 익산시 목천동",
+            "trades": 2,
+            "qty": 400.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          }
+        ],
+        "마늘": [
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 10,
+            "qty": 2185.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 10,
+            "qty": 119.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "참다래(키위)": [
+          {
+            "name": "전북특별자치도 완주군 삼례읍  우석대학교",
+            "trades": 1,
+            "qty": 58.0,
+            "lat": 35.9044,
+            "lng": 127.162,
+            "foreign": false
+          },
+          {
+            "name": "전남광주통합특별시",
+            "trades": 1,
+            "qty": 51.0,
+            "lat": 0,
+            "lng": 0,
+            "foreign": false
+          }
+        ],
+        "바나나": [
+          {
+            "name": "전북특별자치도 완주군 삼례읍  우석대학교",
+            "trades": 4,
+            "qty": 793.0,
+            "lat": 35.9044,
+            "lng": 127.162,
+            "foreign": false
+          },
+          {
+            "name": "전남광주통합특별시",
+            "trades": 4,
+            "qty": 1716.0,
+            "lat": 0,
+            "lng": 0,
+            "foreign": false
+          }
+        ],
+        "파인애플": [
+          {
+            "name": "전남광주통합특별시",
+            "trades": 2,
+            "qty": 540.0,
+            "lat": 0,
+            "lng": 0,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 완주군 삼례읍  우석대학교",
+            "trades": 1,
+            "qty": 24.0,
+            "lat": 35.9044,
+            "lng": 127.162,
+            "foreign": false
+          }
+        ],
+        "레몬": [
+          {
+            "name": "전남광주통합특별시",
+            "trades": 1,
+            "qty": 80.0,
+            "lat": 0,
+            "lng": 0,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 완주군 삼례읍  우석대학교",
+            "trades": 1,
+            "qty": 17.0,
+            "lat": 35.9044,
+            "lng": 127.162,
+            "foreign": false
+          }
+        ],
+        "자몽": [
+          {
+            "name": "전남광주통합특별시",
+            "trades": 1,
+            "qty": 16.0,
+            "lat": 0,
+            "lng": 0,
+            "foreign": false
+          }
+        ],
+        "아보카도": [
+          {
+            "name": "전남광주통합특별시",
+            "trades": 1,
+            "qty": 55.0,
+            "lat": 0,
+            "lng": 0,
+            "foreign": false
+          }
+        ],
+        "망고": [
+          {
+            "name": "전북특별자치도 완주군 삼례읍  우석대학교",
+            "trades": 2,
+            "qty": 10.0,
+            "lat": 35.9044,
+            "lng": 127.162,
+            "foreign": false
+          }
+        ],
+        "체리": [
+          {
+            "name": "전북특별자치도 완주군 삼례읍  우석대학교",
+            "trades": 1,
+            "qty": 5.0,
+            "lat": 35.9044,
+            "lng": 127.162,
+            "foreign": false
+          }
+        ],
+        "용과": [
+          {
+            "name": "전북특별자치도 완주군 삼례읍  우석대학교",
+            "trades": 1,
+            "qty": 5.0,
+            "lat": 35.9044,
+            "lng": 127.162,
+            "foreign": false
+          }
+        ],
+        "블루베리": [
+          {
+            "name": "전북특별자치도 완주군 삼례읍  우석대학교",
+            "trades": 1,
+            "qty": 1.5,
+            "lat": 35.9044,
+            "lng": 127.162,
+            "foreign": false
+          }
+        ],
+        "얼갈이배추": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 2,
+            "qty": 28.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "열무": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 2,
+            "qty": 126.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "콩나물": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 3,
+            "qty": 192.5,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 2,
+            "qty": 576.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          }
+        ],
+        "숙주나물": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 1,
+            "qty": 77.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 1,
+            "qty": 320.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          }
+        ],
+        "머위대": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 1,
+            "qty": 4.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "청경채": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 3,
+            "qty": 150.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 1,
+            "qty": 24.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          }
+        ],
+        "우엉대": [
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 1,
+            "qty": 8.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          },
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 1,
+            "qty": 30.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "무순": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 2,
+            "qty": 37.85,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "쌈추": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 2,
+            "qty": 12.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "우엉": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 1,
+            "qty": 3.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "홍고추": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 4,
+            "qty": 25.5,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 1,
+            "qty": 30.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          }
+        ],
+        "겨자": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 1,
+            "qty": 8.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "피망(단고추)": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 4,
+            "qty": 55.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "치커리": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 1,
+            "qty": 66.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "셀러리(양미나리)": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 4,
+            "qty": 75.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "적채": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 1,
+            "qty": 8.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 1,
+            "qty": 16.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          }
+        ],
+        "케일": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 1,
+            "qty": 8.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "파세리(향미나리)": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 3,
+            "qty": 6.5,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "비트(붉은사탕무우)": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 1,
+            "qty": 20.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "칼리플라워(꽃양배추)": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 1,
+            "qty": 16.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "아스파라거스": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 1,
+            "qty": 1.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "레드쉬": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 1,
+            "qty": 0.2,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "비타민": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 1,
+            "qty": 4.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "식용허브": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 1,
+            "qty": 0.15,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "로메인": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 1,
+            "qty": 14.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "참나물": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 1,
+            "qty": 72.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 1,
+            "qty": 16.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          }
+        ],
+        "도라지": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 7,
+            "qty": 65.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          },
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 1,
+            "qty": 4.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          }
+        ],
+        "더덕": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 2,
+            "qty": 3.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "새싹": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 2,
+            "qty": 9.4,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "유채": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 1,
+            "qty": 52.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "수삼": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 1,
+            "qty": 0.5,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "참당귀": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 1,
+            "qty": 11.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "다시마": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 1,
+            "qty": 20.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "미역": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 2,
+            "qty": 354.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "우뭇가사리": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 1,
+            "qty": 108.0,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "파래": [
+          {
+            "name": "서울 송파구 가락1동  가락농수산물시장",
+            "trades": 11,
+            "qty": 142.25,
+            "lat": 37.5665,
+            "lng": 126.978,
+            "foreign": false
+          }
+        ],
+        "곡물제조": [
+          {
+            "name": "전북특별자치도 익산시 익산우체국사서함",
+            "trades": 1,
+            "qty": 4.0,
+            "lat": 35.9483,
+            "lng": 126.9576,
+            "foreign": false
+          }
+        ]
+      },
+      "price_change": {
+        "m1": {
+          "amount": 36.4,
+          "qty": -19.5
+        }
+      }
+    }
+  ],
+  "markets": [
+    {
+      "market": "익산",
+      "trades": 524,
+      "total_qty": 103798.89999999997,
+      "total_amount": 341398906,
+      "corp_count": 1
+    }
+  ],
+  "flows": [
+    {
+      "origin": "서울 송파구 가락1동  가락농수산물시장",
+      "origin_lat": 37.5665,
+      "origin_lng": 126.978,
+      "dest_corp": "익산원협(공)",
+      "dest_market": "익산",
+      "dest_lat": 35.9588,
+      "dest_lng": 126.9548,
+      "trades": 194,
+      "qty": 4626.899999999998,
+      "amount": 29221456,
+      "foreign": false
+    },
+    {
+      "origin": "전북특별자치도 익산시 익산우체국사서함",
+      "origin_lat": 35.9483,
+      "origin_lng": 126.9576,
+      "dest_corp": "익산원협(공)",
+      "dest_market": "익산",
+      "dest_lat": 35.9588,
+      "dest_lng": 126.9548,
+      "trades": 156,
+      "qty": 27868.9,
+      "amount": 83206450,
+      "foreign": false
+    },
+    {
+      "origin": "전북특별자치도 익산시 목천동",
+      "origin_lat": 35.9483,
+      "origin_lng": 126.9576,
+      "dest_corp": "익산원협(공)",
+      "dest_market": "익산",
+      "dest_lat": 35.9588,
+      "dest_lng": 126.9548,
+      "trades": 60,
+      "qty": 17681.0,
+      "amount": 99298300,
+      "foreign": false
+    },
+    {
+      "origin": "전남광주통합특별시",
+      "origin_lat": 0,
+      "origin_lng": 0,
+      "dest_corp": "익산원협(공)",
+      "dest_market": "익산",
+      "dest_lat": 35.9588,
+      "dest_lng": 126.9548,
+      "trades": 19,
+      "qty": 3522.0,
+      "amount": 12372500,
+      "foreign": false
+    },
+    {
+      "origin": "전북특별자치도 김제시 공덕면",
+      "origin_lat": 35.8034,
+      "origin_lng": 126.8809,
+      "dest_corp": "익산원협(공)",
+      "dest_market": "익산",
+      "dest_lat": 35.9588,
+      "dest_lng": 126.9548,
+      "trades": 14,
+      "qty": 1002.5,
+      "amount": 3546700,
+      "foreign": false
+    },
+    {
+      "origin": "전북특별자치도 완주군 삼례읍  우석대학교",
+      "origin_lat": 35.9044,
+      "origin_lng": 127.162,
+      "dest_corp": "익산원협(공)",
+      "dest_market": "익산",
+      "dest_lat": 35.9588,
+      "dest_lng": 126.9548,
+      "trades": 12,
+      "qty": 913.5,
+      "amount": 2412000,
+      "foreign": false
+    },
+    {
+      "origin": "전남광주통합특별시 여수시 돌산읍 우두리 청솔1차아파트",
+      "origin_lat": 34.7604,
+      "origin_lng": 127.6622,
+      "dest_corp": "익산원협(공)",
+      "dest_market": "익산",
+      "dest_lat": 35.9588,
+      "dest_lng": 126.9548,
+      "trades": 7,
+      "qty": 502.0,
+      "amount": 2231200,
+      "foreign": false
+    },
+    {
+      "origin": "전북특별자치도 익산시",
+      "origin_lat": 35.9483,
+      "origin_lng": 126.9576,
+      "dest_corp": "익산원협(공)",
+      "dest_market": "익산",
+      "dest_lat": 35.9588,
+      "dest_lng": 126.9548,
+      "trades": 6,
+      "qty": 189.0,
+      "amount": 848000,
+      "foreign": false
+    },
+    {
+      "origin": "강원특별자치도 평창군 용평면 장평리",
+      "origin_lat": 37.3709,
+      "origin_lng": 128.3903,
+      "dest_corp": "익산원협(공)",
+      "dest_market": "익산",
+      "dest_lat": 35.9588,
+      "dest_lng": 126.9548,
+      "trades": 5,
+      "qty": 4300.0,
+      "amount": 1339100,
+      "foreign": false
+    },
+    {
+      "origin": "경남 마산시 구암동",
+      "origin_lat": 35.4606,
+      "origin_lng": 128.2132,
+      "dest_corp": "익산원협(공)",
+      "dest_market": "익산",
+      "dest_lat": 35.9588,
+      "dest_lng": 126.9548,
+      "trades": 3,
+      "qty": 149.1,
+      "amount": 1090000,
+      "foreign": false
+    },
+    {
+      "origin": "전북특별자치도 정읍시 정읍우체국사서함",
+      "origin_lat": 35.5699,
+      "origin_lng": 126.856,
+      "dest_corp": "익산원협(공)",
+      "dest_market": "익산",
+      "dest_lat": 35.9588,
+      "dest_lng": 126.9548,
+      "trades": 3,
+      "qty": 148.0,
+      "amount": 901500,
+      "foreign": false
+    },
+    {
+      "origin": "전북특별자치도 완주군 봉동읍 장기리",
+      "origin_lat": 35.9044,
+      "origin_lng": 127.162,
+      "dest_corp": "익산원협(공)",
+      "dest_market": "익산",
+      "dest_lat": 35.9588,
+      "dest_lng": 126.9548,
+      "trades": 3,
+      "qty": 124.0,
+      "amount": 2102500,
+      "foreign": false
+    },
+    {
+      "origin": "제주특별자치도 제주시",
+      "origin_lat": 33.5097,
+      "origin_lng": 126.5219,
+      "dest_corp": "익산원협(공)",
+      "dest_market": "익산",
+      "dest_lat": 35.9588,
+      "dest_lng": 126.9548,
+      "trades": 3,
+      "qty": 6000.0,
+      "amount": 6741000,
+      "foreign": false
+    },
+    {
+      "origin": "전북특별자치도 전주시 덕진구 동산동",
+      "origin_lat": 35.8242,
+      "origin_lng": 127.148,
+      "dest_corp": "익산원협(공)",
+      "dest_market": "익산",
+      "dest_lat": 35.9588,
+      "dest_lng": 126.9548,
+      "trades": 3,
+      "qty": 260.0,
+      "amount": 329000,
+      "foreign": false
+    },
+    {
+      "origin": "전북특별자치도 김제시 순동",
+      "origin_lat": 35.8034,
+      "origin_lng": 126.8809,
+      "dest_corp": "익산원협(공)",
+      "dest_market": "익산",
+      "dest_lat": 35.9588,
+      "dest_lng": 126.9548,
+      "trades": 3,
+      "qty": 205.0,
+      "amount": 443100,
+      "foreign": false
+    },
+    {
+      "origin": "전남광주통합특별시 남구 주월1동1180∼1190",
+      "origin_lat": 0,
+      "origin_lng": 0,
+      "dest_corp": "익산원협(공)",
+      "dest_market": "익산",
+      "dest_lat": 35.9588,
+      "dest_lng": 126.9548,
+      "trades": 2,
+      "qty": 3660.0,
+      "amount": 1445700,
+      "foreign": false
+    },
+    {
+      "origin": "충남 서천군 마산면 가양리",
+      "origin_lat": 36.0801,
+      "origin_lng": 126.6916,
+      "dest_corp": "익산원협(공)",
+      "dest_market": "익산",
+      "dest_lat": 35.9588,
+      "dest_lng": 126.9548,
+      "trades": 2,
+      "qty": 212.0,
+      "amount": 742000,
+      "foreign": false
+    },
+    {
+      "origin": "전북특별자치도 김제시 백구면 반월리",
+      "origin_lat": 35.8034,
+      "origin_lng": 126.8809,
+      "dest_corp": "익산원협(공)",
+      "dest_market": "익산",
+      "dest_lat": 35.9588,
+      "dest_lng": 126.9548,
+      "trades": 2,
+      "qty": 144.0,
+      "amount": 1067000,
+      "foreign": false
+    },
+    {
+      "origin": "전북특별자치도 김제시 교동",
+      "origin_lat": 35.8034,
+      "origin_lng": 126.8809,
+      "dest_corp": "익산원협(공)",
+      "dest_market": "익산",
+      "dest_lat": 35.9588,
+      "dest_lng": 126.9548,
+      "trades": 2,
+      "qty": 300.0,
+      "amount": 135000,
+      "foreign": false
+    },
+    {
+      "origin": "경상남도 합천군",
+      "origin_lat": 35.5661,
+      "origin_lng": 128.1659,
+      "dest_corp": "익산원협(공)",
+      "dest_market": "익산",
+      "dest_lat": 35.9588,
+      "dest_lng": 126.9548,
+      "trades": 2,
+      "qty": 2640.0,
+      "amount": 3821000,
+      "foreign": false
+    },
+    {
+      "origin": "제주특별자치도 제주시 제주우체국사서함",
+      "origin_lat": 33.5097,
+      "origin_lng": 126.5219,
+      "dest_corp": "익산원협(공)",
+      "dest_market": "익산",
+      "dest_lat": 35.9588,
+      "dest_lng": 126.9548,
+      "trades": 1,
+      "qty": 20080.0,
+      "amount": 63309900,
+      "foreign": false
+    },
+    {
+      "origin": "제주특별자치도 남제주군 남원읍",
+      "origin_lat": 33.489,
+      "origin_lng": 126.4983,
+      "dest_corp": "익산원협(공)",
+      "dest_market": "익산",
+      "dest_lat": 35.9588,
+      "dest_lng": 126.9548,
+      "trades": 1,
+      "qty": 4120.0,
+      "amount": 8627000,
+      "foreign": false
+    },
+    {
+      "origin": "제주특별자치도 서귀포시 서귀동250∼293",
+      "origin_lat": 33.2541,
+      "origin_lng": 126.56,
+      "dest_corp": "익산원협(공)",
+      "dest_market": "익산",
+      "dest_lat": 35.9588,
+      "dest_lng": 126.9548,
+      "trades": 1,
+      "qty": 1130.0,
+      "amount": 2655500,
+      "foreign": false
+    },
+    {
+      "origin": "충남 보령시 보령우체국사서함",
+      "origin_lat": 36.3334,
+      "origin_lng": 126.6129,
+      "dest_corp": "익산원협(공)",
+      "dest_market": "익산",
+      "dest_lat": 35.9588,
+      "dest_lng": 126.9548,
+      "trades": 1,
+      "qty": 42.0,
+      "amount": 360000,
+      "foreign": false
+    },
+    {
+      "origin": "전북특별자치도 군산시 옥산면",
+      "origin_lat": 35.9676,
+      "origin_lng": 126.7369,
+      "dest_corp": "익산원협(공)",
+      "dest_market": "익산",
+      "dest_lat": 35.9588,
+      "dest_lng": 126.9548,
+      "trades": 1,
+      "qty": 50.0,
+      "amount": 350000,
+      "foreign": false
+    },
+    {
+      "origin": "전북특별자치도 김제시 용지면 구암리",
+      "origin_lat": 35.8034,
+      "origin_lng": 126.8809,
+      "dest_corp": "익산원협(공)",
+      "dest_market": "익산",
+      "dest_lat": 35.9588,
+      "dest_lng": 126.9548,
+      "trades": 1,
+      "qty": 48.0,
+      "amount": 972000,
+      "foreign": false
+    },
+    {
+      "origin": "충남 서천군 장항읍 창선리",
+      "origin_lat": 36.0801,
+      "origin_lng": 126.6916,
+      "dest_corp": "익산원협(공)",
+      "dest_market": "익산",
+      "dest_lat": 35.9588,
+      "dest_lng": 126.9548,
+      "trades": 1,
+      "qty": 24.0,
+      "amount": 408000,
+      "foreign": false
+    },
+    {
+      "origin": "전북특별자치도 전주시 덕진구 서노송동",
+      "origin_lat": 35.8242,
+      "origin_lng": 127.148,
+      "dest_corp": "익산원협(공)",
+      "dest_market": "익산",
+      "dest_lat": 35.9588,
+      "dest_lng": 126.9548,
+      "trades": 1,
+      "qty": 124.0,
+      "amount": 434000,
+      "foreign": false
+    },
+    {
+      "origin": "전북특별자치도 군산시 임피면  호원대학교",
+      "origin_lat": 35.9676,
+      "origin_lng": 126.7369,
+      "dest_corp": "익산원협(공)",
+      "dest_market": "익산",
+      "dest_lat": 35.9588,
+      "dest_lng": 126.9548,
+      "trades": 1,
+      "qty": 28.0,
+      "amount": 101500,
+      "foreign": false
+    },
+    {
+      "origin": "전북특별자치도 완주군 경천면",
+      "origin_lat": 35.9044,
+      "origin_lng": 127.162,
+      "dest_corp": "익산원협(공)",
+      "dest_market": "익산",
+      "dest_lat": 35.9588,
+      "dest_lng": 126.9548,
+      "trades": 1,
+      "qty": 10.0,
+      "amount": 280000,
+      "foreign": false
+    },
+    {
+      "origin": "전북특별자치도 김제시 용지면",
+      "origin_lat": 35.8034,
+      "origin_lng": 126.8809,
+      "dest_corp": "익산원협(공)",
+      "dest_market": "익산",
+      "dest_lat": 35.9588,
+      "dest_lng": 126.9548,
+      "trades": 1,
+      "qty": 20.0,
+      "amount": 453000,
+      "foreign": false
+    },
+    {
+      "origin": "전남광주통합특별시 여수시 여수우체국사서함",
+      "origin_lat": 34.7604,
+      "origin_lng": 127.6622,
+      "dest_corp": "익산원협(공)",
+      "dest_market": "익산",
+      "dest_lat": 35.9588,
+      "dest_lng": 126.9548,
+      "trades": 1,
+      "qty": 240.0,
+      "amount": 420000,
+      "foreign": false
+    },
+    {
+      "origin": "충남 서천군 종천면 낭평리",
+      "origin_lat": 36.0801,
+      "origin_lng": 126.6916,
+      "dest_corp": "익산원협(공)",
+      "dest_market": "익산",
+      "dest_lat": 35.9588,
+      "dest_lng": 126.9548,
+      "trades": 1,
+      "qty": 100.0,
+      "amount": 210000,
+      "foreign": false
+    },
+    {
+      "origin": "전남광주통합특별시 나주시 노안면",
+      "origin_lat": 35.0157,
+      "origin_lng": 126.7108,
+      "dest_corp": "익산원협(공)",
+      "dest_market": "익산",
+      "dest_lat": 35.9588,
+      "dest_lng": 126.9548,
+      "trades": 1,
+      "qty": 300.0,
+      "amount": 720000,
+      "foreign": false
+    },
+    {
+      "origin": "전북특별자치도 전주시 덕진구 송천동2가",
+      "origin_lat": 35.8242,
+      "origin_lng": 127.148,
+      "dest_corp": "익산원협(공)",
+      "dest_market": "익산",
+      "dest_lat": 35.9588,
+      "dest_lng": 126.9548,
+      "trades": 1,
+      "qty": 150.0,
+      "amount": 1185000,
+      "foreign": false
+    }
+  ],
+  "price_map": {
+    "고구마": {
+      "익산": 1525
+    },
+    "마늘": {
+      "익산": 6518
+    },
+    "풋고추": {
+      "익산": 11316
+    },
+    "만감": {
+      "익산": 5213
+    },
+    "방울토마토": {
+      "익산": 4416
+    },
+    "상추": {
+      "익산": 16419
+    },
+    "당근": {
+      "익산": 2359
+    },
+    "딸기": {
+      "익산": 8852
+    },
+    "호박": {
+      "익산": 4636
+    },
+    "배추": {
+      "익산": 1507
+    },
+    "양파": {
+      "익산": 1384
+    },
+    "양상추": {
+      "익산": 17346
+    },
+    "파프리카": {
+      "익산": 8262
+    },
+    "느타리버섯": {
+      "익산": 5149
+    },
+    "시금치": {
+      "익산": 4933
+    },
+    "생강": {
+      "익산": 7262
+    },
+    "새송이버섯": {
+      "익산": 4112
+    },
+    "사과": {
+      "익산": 5166
+    },
+    "파래": {
+      "익산": 13240
+    },
+    "곶감": {
+      "익산": 9024
+    },
+    "오이": {
+      "익산": 6602
+    },
+    "미나리": {
+      "익산": 16278
+    },
+    "부추": {
+      "익산": 24902
+    },
+    "쪽파": {
+      "익산": 12261
+    },
+    "양배추": {
+      "익산": 365
+    },
+    "깻잎": {
+      "익산": 30239
+    },
+    "무": {
+      "익산": 453
+    },
+    "바나나": {
+      "익산": 1856
+    },
+    "도라지": {
+      "익산": 7040
+    },
+    "양송이": {
+      "익산": 11888
+    }
+  }
+}
